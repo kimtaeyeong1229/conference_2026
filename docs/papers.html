@@ -3,13 +3,13 @@
 <title data-ko="2026년 논문 지도 | AI 학회 2026">2026 paper map | AI Conferences 2026</title>
 <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');if(l==='ko')document.documentElement.lang='ko'}catch(e){if(/[?&]lang=ko/.test(location.search))document.documentElement.lang='ko'}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0e15'/%3E%3Ccircle cx='11' cy='19' r='5' fill='%23f0a35a'/%3E%3Ccircle cx='21' cy='12' r='4' fill='%23338ced'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=f5a2dfeb"></head><body>
+<link rel="stylesheet" href="style.css?v=e831bec1"></head><body>
 <main class="wrap"><h1><span data-l="en">2026 paper map</span><span data-l="ko" lang="ko">2026년 논문 지도</span></h1><p class="lede"><span data-l="en">Papers with similar content sit close together. Drag to move, zoom with the wheel or two fingers, and click a dot to open a paper.</span><span data-l="ko" lang="ko">내용이 비슷한 논문끼리 가까이 있습니다. 끌어서 움직이고, 휠이나 두 손가락으로 확대하고, 점을 눌러 논문을 여세요.</span></p>
 <div class="bar"><input type="search" id="q" placeholder="Search titles" data-ko-placeholder="제목 검색 (영어)" aria-label="Search titles" data-ko-aria-label="제목 검색" style="flex:1 1 220px"><select id="v" aria-label="Venue" data-ko-aria-label="학회"></select><select id="t" aria-label="Topic" data-ko-aria-label="주제"></select><button class="btn" id="reset" style="padding:7px 16px"><span data-l="en">Reset</span><span data-l="ko" lang="ko">초기화</span></button><span class="muted" id="n" role="status"></span></div>
 <div class="explore"><div class="mapw"><canvas id="map" aria-label="Paper map. The same papers can be chosen from the list beside it." data-ko-aria-label="논문 지도. 같은 논문을 옆 목록에서도 고를 수 있다."></canvas><div class="z"><button id="zi" aria-label="Zoom in" data-ko-aria-label="확대">+</button><button id="zo" aria-label="Zoom out" data-ko-aria-label="축소">−</button></div><div id="lg"></div></div>
 <div><div id="detail"></div><ul class="plist" id="list"></ul><button class="btn" id="more" style="margin-top:14px"><span data-l="en">Show more</span><span data-l="ko" lang="ko">더 보기</span></button></div></div></main>
 <script type="module">
-import {$,el,t,papers,site,chrome,PaperMap,loadMap,loadPapers,topicLabels,mapLegend,tip,ML,fmt} from './app.js?v=1a589d0f';
+import {$,el,t,papers,site,chrome,PaperMap,loadMap,loadPapers,topicLabels,mapLegend,tip,ML,fmt} from './app.js?v=9dac8634';
 chrome();
 const [S,d]=await Promise.all([site(),loadMap()]); let P=null;
 $('#lg').append(mapLegend(S));

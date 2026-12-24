@@ -3,11 +3,11 @@
 <title data-ko="투고 규칙 비교 | AI 학회 2026">Submission rules | AI Conferences 2026</title>
 <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');if(l==='ko')document.documentElement.lang='ko'}catch(e){if(/[?&]lang=ko/.test(location.search))document.documentElement.lang='ko'}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0e15'/%3E%3Ccircle cx='11' cy='19' r='5' fill='%23f0a35a'/%3E%3Ccircle cx='21' cy='12' r='4' fill='%23338ced'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=f5a2dfeb"></head><body>
+<link rel="stylesheet" href="style.css?v=e831bec1"></head><body>
 <main class="wrap"><h1><span data-l="en">Submission rules compared</span><span data-l="ko" lang="ko">투고 규칙 비교</span></h1><p class="lede"><span data-l="en">Based on official 2027 announcements. Where nothing has been announced yet, the most recent rule is shown with its year.</span><span data-l="ko" lang="ko">2027년 공식 안내를 기준으로 정리했습니다. 아직 공지되지 않은 내용은 가장 최근 회차의 규칙을 연도와 함께 적었습니다.</span></p>
 <div class="bar pills" id="k"></div><div class="bar"><div class="pills" id="f"></div></div><div id="b"></div></main>
 <script type="module">
-import {$,el,t,site,chrome,RF,ruleList} from './app.js?v=1a589d0f';
+import {$,el,t,site,chrome,RF,ruleList} from './app.js?v=9dac8634';
 chrome();const S=await site();let k=RF[location.hash.slice(1)]?location.hash.slice(1):'author_limits',f='';
 function draw(){const P=(a,on,go)=>a.map(([x,n])=>el('button',{class:'pill','aria-pressed':x===on?'true':'false',onclick:()=>go(x)},n));
  $('#k').replaceChildren(...P(Object.entries(RF),k,x=>{k=x;history.replaceState(null,'','#'+k);draw()}));$('#f').replaceChildren(...P([['',t('All fields','모든 분야')],...S.fields],f,x=>{f=x;draw()}));

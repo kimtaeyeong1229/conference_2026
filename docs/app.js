@@ -190,8 +190,8 @@ export class PaperMap {
     if (cv.width !== W * D | 0 || cv.height !== H * D | 0) { cv.width = W * D | 0; cv.height = H * D | 0; }
     ctx.setTransform(D, 0, 0, D, 0, 0); ctx.clearRect(0, 0, W, H);
     const r = Math.min(5, (d.n > 8000 ? .85 : 1.5) * Math.sqrt(this.k) * Math.max(.8, Math.min(W, H) / 600));
-    const pass = (test, col, a, q) => { ctx.globalAlpha = a; const g = new Map(); for (let i = 0; i < d.n; i++) if (test(i)) { const [x, y] = this.xy(i); if (x < -5 || y < -5 || x > W + 5 || y > H + 5) continue; const c = col || this.f[d.v[i]]; if (!g.has(c)) g.set(c, new Path2D()); const p = g.get(c); p.moveTo(x + q, y); p.arc(x, y, q, 0, 6.3); } for (const [c, p] of g) { ctx.fillStyle = c; ctx.fill(p); } };
-    if (this.on) { pass(i => !this.on[i], '#5b6478', .35, r * .8); pass(i => this.on[i], null, .95, r * 1.25); } else pass(() => true, null, .72, r);
+    const pass = (test, col, a, q) => { ctx.globalAlpha = a; const g = new Map(); for (let i = 0; i < d.n; i++) if (test(i)) { const [x, y] = this.xy(i); if (x < -5 || y < -5 || x > W + 5 || y > H + 5) continue; const c = col || (this.ft ? this.ft[d.t[i]] : this.f[d.v[i]]); if (!g.has(c)) g.set(c, new Path2D()); const p = g.get(c); p.moveTo(x + q, y); p.arc(x, y, q, 0, 6.3); } for (const [c, p] of g) { ctx.fillStyle = c; ctx.fill(p); } };
+    if (this.on) { pass(i => !this.on[i], '#5b6478', .35, r * .8); pass(i => this.on[i], null, .95, r * (this.big || 1.25)); } else pass(() => true, null, .72, r);
     ctx.globalAlpha = 1;
     if (this.sel >= 0) { const [x, y] = this.xy(this.sel); ctx.beginPath(); ctx.arc(x, y, r + 6, 0, 6.3); ctx.strokeStyle = '#fff'; ctx.lineWidth = 2.5; ctx.stroke(); }
     if (this.labels) {

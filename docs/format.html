@@ -3,14 +3,14 @@
 <title data-ko="논문 포맷 비교 | AI 학회 2026">Paper formats | AI Conferences 2026</title>
 <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');if(l==='ko')document.documentElement.lang='ko'}catch(e){if(/[?&]lang=ko/.test(location.search))document.documentElement.lang='ko'}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0e15'/%3E%3Ccircle cx='11' cy='19' r='5' fill='%23f0a35a'/%3E%3Ccircle cx='21' cy='12' r='4' fill='%23338ced'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=f5a2dfeb"></head><body>
+<link rel="stylesheet" href="style.css?v=e831bec1"></head><body>
 <main class="wrap"><h1><span data-l="en">Paper formats compared</span><span data-l="ko" lang="ko">학회별 논문 포맷 비교</span></h1><p class="lede"><span data-l="en">Dots are medians, pale bars the middle half, thin lines the 10–90% range. For 2022–2025 we sampled about 300 papers per venue and year (400–500 for AAAI; all of RSS). For 2026 we used every paper we could download.</span><span data-l="ko" lang="ko">점은 중앙값, 옅은 막대는 가운데 절반, 가는 선은 10~90% 범위입니다. 2022~2025년은 학회마다 약 300편(AAAI는 400~500편, RSS는 전체)을 무작위로 뽑았고, 2026년은 내려받은 논문 전체입니다.</span></p>
 <div class="bar"><div class="pills" id="y"></div><select id="f" aria-label="Field" data-ko-aria-label="분야"></select></div><div class="mg"><span class="muted"><span data-l="en">Main text</span><span data-l="ko" lang="ko">본문</span></span><div class="pills" id="m"></div><span class="muted"><span data-l="en">Appendix</span><span data-l="ko" lang="ko">부록</span></span><div class="pills" id="ma"></div></div><div class="card"><h2 style="font-size:21px" id="h"></h2><div class="scroll" id="c"></div></div>
 <h2 style="margin-top:56px"><span data-l="en">Medians by year</span><span data-l="ko" lang="ko">연도별 중앙값</span></h2><p class="muted" id="tn"></p><div class="scroll" id="t"></div>
 <h2 style="margin-top:56px"><span data-l="en">Length by section</span><span data-l="ko" lang="ko">섹션별 분량</span></h2><p class="muted" id="sn"></p><div class="scroll" id="s"></div>
 <h2 style="margin-top:56px"><span data-l="en">How much it varies by topic</span><span data-l="ko" lang="ko">주제에 따라 얼마나 다른가</span></h2><p class="muted" id="gn"></p><div class="scroll" id="g"></div></main>
 <script type="module">
-import {onTurn,$,el,t,yr,dist,site,chrome,rangeChart,ML,fmt,YRS} from './app.js?v=1a589d0f';
+import {onTurn,$,el,t,yr,dist,site,chrome,rangeChart,ML,fmt,YRS} from './app.js?v=9dac8634';
 chrome();const S=await site();let y=2026,m='words',f='';
 $('#f').append(el('option',{value:''},t('All fields','모든 분야')),...S.fields.map(([k,n])=>el('option',{value:k},n)));$('#f').onchange=e=>{f=e.target.value;draw()};
 function draw(){const btn=(x,on,go)=>el('button',{class:'pill','aria-pressed':on?'true':'false',onclick:go},x),A=m.startsWith('app_'),sep=(v,q)=>A&&(S.supp[v]||[]).includes(q)&&S.stats[v]?.[q]?.source!=='arXiv',D=(v,q)=>sep(v,q)?null:dist(S.stats[v]?.[q],m);

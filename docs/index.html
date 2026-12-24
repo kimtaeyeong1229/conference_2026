@@ -4,7 +4,7 @@
 
 <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');if(l==='ko')document.documentElement.lang='ko'}catch(e){if(/[?&]lang=ko/.test(location.search))document.documentElement.lang='ko'}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0e15'/%3E%3Ccircle cx='11' cy='19' r='5' fill='%23f0a35a'/%3E%3Ccircle cx='21' cy='12' r='4' fill='%23338ced'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=f5a2dfeb"></head><body>
+<link rel="stylesheet" href="style.css?v=e831bec1"></head><body>
 <main>
 <header class="hero"><canvas id="hero" aria-label="2026 paper map. Each dot is one paper." data-ko-aria-label="2026년 논문 지도. 점 하나가 논문 한 편이다."></canvas>
 <div class="in"><p class="eyebrow"><span data-l="en">Machine learning · Vision · NLP · Speech · Robotics</span><span data-l="ko" lang="ko">머신러닝 · 컴퓨터비전 · 자연어처리 · 음성 · 로봇</span></p><h1><span data-l="en">Where and how to submit in AI</span><span data-l="ko" lang="ko">2026년 AI 학회, 어디에 어떻게 낼까</span></h1>
@@ -19,7 +19,7 @@
 <section><h2><span data-l="en">Go to a venue</span><span data-l="ko" lang="ko">학회로 바로 가기</span></h2><p class="lede"><span data-l="en">19 venues by field. The number is how many 2026 papers are on the map.</span><span data-l="ko" lang="ko">분야별로 나눈 19개 학회입니다. 숫자는 지도에 담긴 2026년 논문 수입니다.</span></p><div class="parts" id="parts"></div></section>
 </main>
 <script type="module">
-import {$,el,t,KO,site,chrome,PaperMap,loadMap,topicLabels,mapLegend,rangeChart,yearStrip,stripLegend,ymd,range,papers,onTurn} from './app.js?v=1a589d0f';
+import {$,el,t,KO,site,chrome,PaperMap,loadMap,topicLabels,mapLegend,rangeChart,yearStrip,stripLegend,ymd,range,papers,onTurn} from './app.js?v=9dac8634';
 chrome(true);
 const S=await site(), N=v=>S.stats[v]?.[2026]?.used||0, tot=S.order.reduce((a,v)=>a+N(v),0);
 document.querySelectorAll('.cnt').forEach(e=>e.textContent=papers(tot));
