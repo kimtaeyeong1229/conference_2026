@@ -1,0 +1,446 @@
+[
+{
+"title": "ACID: Action-Conditional Implicit Visual Dynamics for Deformable Object Manipulation",
+"url": "https://www.roboticsproceedings.org/rss18/p001.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p001.pdf",
+"id": "RSS2022-00001"
+},
+{
+"title": "KernelGPA: A Deformable SLAM Back-end",
+"url": "https://www.roboticsproceedings.org/rss18/p002.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p002.pdf",
+"id": "RSS2022-00002"
+},
+{
+"title": "Occupancy-SLAM: Simultaneously Optimizing Robot Poses and Continuous Occupancy Map",
+"url": "https://www.roboticsproceedings.org/rss18/p003.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p003.pdf",
+"id": "RSS2022-00003"
+},
+{
+"title": "Resilient Multi-Sensor Exploration of Multifarious Environments with a Team of Aerial Robots",
+"url": "https://www.roboticsproceedings.org/rss18/p004.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p004.pdf",
+"id": "RSS2022-00004"
+},
+{
+"title": "CURL: Continuous, Ultra-compact Representation for LiDAR",
+"url": "https://www.roboticsproceedings.org/rss18/p005.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p005.pdf",
+"id": "RSS2022-00005"
+},
+{
+"title": "SEER: Unsupervised and sample-efficient environment specialization of image descriptors",
+"url": "https://www.roboticsproceedings.org/rss18/p006.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p006.pdf",
+"id": "RSS2022-00006"
+},
+{
+"title": "Equivariant Transporter Network",
+"url": "https://www.roboticsproceedings.org/rss18/p007.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p007.pdf",
+"id": "RSS2022-00007"
+},
+{
+"title": "RoboCraft: Learning to See, Simulate, and Shape Elasto-Plastic Objects with Graph Networks",
+"url": "https://www.roboticsproceedings.org/rss18/p008.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p008.pdf",
+"id": "RSS2022-00008"
+},
+{
+"title": "Play it by Ear: Learning Skills amidst Occlusion through Audio-Visual Imitation Learning",
+"url": "https://www.roboticsproceedings.org/rss18/p009.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p009.pdf",
+"id": "RSS2022-00009"
+},
+{
+"title": "The Surprising Effectiveness of Representation Learning for Visual Imitation",
+"url": "https://www.roboticsproceedings.org/rss18/p010.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p010.pdf",
+"id": "RSS2022-00010"
+},
+{
+"title": "Mesh-based Dynamics with Occlusion Reasoning for Cloth Manipulation",
+"url": "https://www.roboticsproceedings.org/rss18/p011.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p011.pdf",
+"id": "RSS2022-00011"
+},
+{
+"title": "iSDF: Real-Time Neural Signed Distance Fields for Robot Perception",
+"url": "https://www.roboticsproceedings.org/rss18/p012.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p012.pdf",
+"id": "RSS2022-00012"
+},
+{
+"title": "POCD: Probabilistic Object-Level Change Detection and Volumetric Mapping in Semi-Static Scenes",
+"url": "https://www.roboticsproceedings.org/rss18/p013.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p013.pdf",
+"id": "RSS2022-00013"
+},
+{
+"title": "PropEM-L: Radio Propagation Environment Modeling and Learning for Communication-Aware Multi-Robot Exploration",
+"url": "https://www.roboticsproceedings.org/rss18/p014.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p014.pdf",
+"id": "RSS2022-00014"
+},
+{
+"title": "DICP: Doppler Iterative Closest Point Algorithm",
+"url": "https://www.roboticsproceedings.org/rss18/p015.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p015.pdf",
+"id": "RSS2022-00015"
+},
+{
+"title": "Iterative Residual Policy for Goal-Conditioned Dynamic Manipulation of Deformable Objects",
+"url": "https://www.roboticsproceedings.org/rss18/p016.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p016.pdf",
+"id": "RSS2022-00016"
+},
+{
+"title": "DextAIRity: Deformable Manipulation Can be a Breeze",
+"url": "https://www.roboticsproceedings.org/rss18/p017.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p017.pdf",
+"id": "RSS2022-00017"
+},
+{
+"title": "FlowBot3D: Learning 3D Articulation Flow to Manipulate Articulated Objects",
+"url": "https://www.roboticsproceedings.org/rss18/p018.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p018.pdf",
+"id": "RSS2022-00018"
+},
+{
+"title": "ViKiNG: Vision-Based Kilometer-Scale Navigation with Geographic Hints",
+"url": "https://www.roboticsproceedings.org/rss18/p019.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p019.pdf",
+"id": "RSS2022-00019"
+},
+{
+"title": "MIRROR: Differentiable Deep Social Projection for Assistive Human-Robot Communication",
+"url": "https://www.roboticsproceedings.org/rss18/p020.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p020.pdf",
+"id": "RSS2022-00020"
+},
+{
+"title": "Human Motion Control of Quadrupedal Robots using Deep Reinforcement Learning",
+"url": "https://www.roboticsproceedings.org/rss18/p021.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p021.pdf",
+"id": "RSS2022-00021"
+},
+{
+"title": "Rapid Locomotion via Reinforcement Learning",
+"url": "https://www.roboticsproceedings.org/rss18/p022.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p022.pdf",
+"id": "RSS2022-00022"
+},
+{
+"title": "Robotic Telekinesis: Learning a Robotic Hand Imitator by Watching Humans on YouTube",
+"url": "https://www.roboticsproceedings.org/rss18/p023.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p023.pdf",
+"id": "RSS2022-00023"
+},
+{
+"title": "Underwater Robot-To-Human Communication Via Motion: Implementation and Full-Loop Human Interface Evaluation",
+"url": "https://www.roboticsproceedings.org/rss18/p024.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p024.pdf",
+"id": "RSS2022-00024"
+},
+{
+"title": "Gaze Complements Control Input for Goal Prediction During Assisted Teleoperation",
+"url": "https://www.roboticsproceedings.org/rss18/p025.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p025.pdf",
+"id": "RSS2022-00025"
+},
+{
+"title": "Human-to-Robot Imitation in the Wild",
+"url": "https://www.roboticsproceedings.org/rss18/p026.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p026.pdf",
+"id": "RSS2022-00026"
+},
+{
+"title": "Variational Inference MPC using Normalizing Flows and Out-of-Distribution Projection",
+"url": "https://www.roboticsproceedings.org/rss18/p027.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p027.pdf",
+"id": "RSS2022-00027"
+},
+{
+"title": "Negative Result for Learning from Demonstration: Challenges for End-Users Teaching Robots with Task And Motion Planning Abstractions",
+"url": "https://www.roboticsproceedings.org/rss18/p028.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p028.pdf",
+"id": "RSS2022-00028"
+},
+{
+"title": "A Learning-based Iterative Control Framework for Controlling a Robot Arm with Pneumatic Artificial Muscles",
+"url": "https://www.roboticsproceedings.org/rss18/p029.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p029.pdf",
+"id": "RSS2022-00029"
+},
+{
+"title": "Distributed Optimisation and Deconstruction of Bridges by Self-Assembling Robots",
+"url": "https://www.roboticsproceedings.org/rss18/p030.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p030.pdf",
+"id": "RSS2022-00030"
+},
+{
+"title": "Data Augmentation for Manipulation",
+"url": "https://www.roboticsproceedings.org/rss18/p031.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p031.pdf",
+"id": "RSS2022-00031"
+},
+{
+"title": "Embodied Multi-Agent Task Planning from Ambiguous Instruction",
+"url": "https://www.roboticsproceedings.org/rss18/p032.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p032.pdf",
+"id": "RSS2022-00032"
+},
+{
+"title": "Bridging Model-based Safety and Model-free Reinforcement Learning through System Identification of Low Dimensional Linear Models",
+"url": "https://www.roboticsproceedings.org/rss18/p033.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p033.pdf",
+"id": "RSS2022-00033"
+},
+{
+"title": "Autonomously Untangling Long Cables",
+"url": "https://www.roboticsproceedings.org/rss18/p034.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p034.pdf",
+"id": "RSS2022-00034"
+},
+{
+"title": "Factory: Fast Contact for Robotic Assembly",
+"url": "https://www.roboticsproceedings.org/rss18/p035.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p035.pdf",
+"id": "RSS2022-00035"
+},
+{
+"title": "Fundamental Performance Limits for Sensor-Based Robot Control and Policy Learning",
+"url": "https://www.roboticsproceedings.org/rss18/p036.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p036.pdf",
+"id": "RSS2022-00036"
+},
+{
+"title": "Certifiable Robot Design Optimization using Differentiable Programming",
+"url": "https://www.roboticsproceedings.org/rss18/p037.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p037.pdf",
+"id": "RSS2022-00037"
+},
+{
+"title": "Collocation Methods for Second Order Systems",
+"url": "https://www.roboticsproceedings.org/rss18/p038.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p038.pdf",
+"id": "RSS2022-00038"
+},
+{
+"title": "Collision Detection Accelerated: An Optimization Perspective",
+"url": "https://www.roboticsproceedings.org/rss18/p039.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p039.pdf",
+"id": "RSS2022-00039"
+},
+{
+"title": "PROX-QP: Yet another Quadratic Programming Solver for Robotics and beyond",
+"url": "https://www.roboticsproceedings.org/rss18/p040.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p040.pdf",
+"id": "RSS2022-00040"
+},
+{
+"title": "SymForce: Symbolic Computation and Code Generation for Robotics",
+"url": "https://www.roboticsproceedings.org/rss18/p041.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p041.pdf",
+"id": "RSS2022-00041"
+},
+{
+"title": "Failure Prediction with Statistical Guarantees for Vision-Based Robot Control",
+"url": "https://www.roboticsproceedings.org/rss18/p042.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p042.pdf",
+"id": "RSS2022-00042"
+},
+{
+"title": "Proxima: An Approach for Time or Accuracy Budgeted Collision Proximity Queries",
+"url": "https://www.roboticsproceedings.org/rss18/p043.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p043.pdf",
+"id": "RSS2022-00043"
+},
+{
+"title": "You Only Demonstrate Once: Category-Level Manipulation from Single Visual Demonstration",
+"url": "https://www.roboticsproceedings.org/rss18/p044.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p044.pdf",
+"id": "RSS2022-00044"
+},
+{
+"title": "DiPCAN: Distilling Privileged Information for Crowd-Aware Navigation",
+"url": "https://www.roboticsproceedings.org/rss18/p045.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p045.pdf",
+"id": "RSS2022-00045"
+},
+{
+"title": "Parameterized Differential Dynamic Programming",
+"url": "https://www.roboticsproceedings.org/rss18/p046.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p046.pdf",
+"id": "RSS2022-00046"
+},
+{
+"title": "AK: Attentive Kernel for Information Gathering",
+"url": "https://www.roboticsproceedings.org/rss18/p047.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p047.pdf",
+"id": "RSS2022-00047"
+},
+{
+"title": "SVAM: Saliency-guided Visual Attention Modeling by Autonomous Underwater Robot",
+"url": "https://www.roboticsproceedings.org/rss18/p048.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p048.pdf",
+"id": "RSS2022-00048"
+},
+{
+"title": "TNS: Terrain Traversability Mapping and Navigation System for Autonomous Excavators",
+"url": "https://www.roboticsproceedings.org/rss18/p049.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p049.pdf",
+"id": "RSS2022-00049"
+},
+{
+"title": "Hydra: A Real-time Spatial Perception System for 3D Scene Graph Construction and Optimization",
+"url": "https://www.roboticsproceedings.org/rss18/p050.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p050.pdf",
+"id": "RSS2022-00050"
+},
+{
+"title": "Learning Mixed Strategies in Trajectory Games",
+"url": "https://www.roboticsproceedings.org/rss18/p051.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p051.pdf",
+"id": "RSS2022-00051"
+},
+{
+"title": "A Local Optimization Framework for Multi-Objective Ergodic Search",
+"url": "https://www.roboticsproceedings.org/rss18/p052.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p052.pdf",
+"id": "RSS2022-00052"
+},
+{
+"title": "Multi-Robot Adversarial Resilience using Control Barrier Functions",
+"url": "https://www.roboticsproceedings.org/rss18/p053.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p053.pdf",
+"id": "RSS2022-00053"
+},
+{
+"title": "FaDIV-Syn: Fast Depth-Independent View Synthesis using Soft Masks and Implicit Blending",
+"url": "https://www.roboticsproceedings.org/rss18/p054.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p054.pdf",
+"id": "RSS2022-00054"
+},
+{
+"title": "Decentralized Safe Multi-agent Stochastic Optimal Control using Deep FBSDEs and ADMM",
+"url": "https://www.roboticsproceedings.org/rss18/p055.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p055.pdf",
+"id": "RSS2022-00055"
+},
+{
+"title": "CALI: Coarse-to-Fine ALIgnments Based Unsupervised Domain Adaptation of Traversability Prediction for Deployable Autonomous Navigation",
+"url": "https://www.roboticsproceedings.org/rss18/p056.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p056.pdf",
+"id": "RSS2022-00056"
+},
+{
+"title": "Sub-1.5 Time-Optimal Multi-Robot Path Planning on Grids in Polynomial Time",
+"url": "https://www.roboticsproceedings.org/rss18/p057.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p057.pdf",
+"id": "RSS2022-00057"
+},
+{
+"title": "Conflict-Based Steiner Search for Multi-Agent Combinatorial Path Finding",
+"url": "https://www.roboticsproceedings.org/rss18/p058.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p058.pdf",
+"id": "RSS2022-00058"
+},
+{
+"title": "Traversing Supervisor Problem: An Approximately Optimal Approach to Multi-Robot Assistance",
+"url": "https://www.roboticsproceedings.org/rss18/p059.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p059.pdf",
+"id": "RSS2022-00059"
+},
+{
+"title": "Cooperative Multi-Agent Trajectory Generation with Modular Bayesian Optimization",
+"url": "https://www.roboticsproceedings.org/rss18/p060.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p060.pdf",
+"id": "RSS2022-00060"
+},
+{
+"title": "Meta Value Learning for Fast Policy-Centric Optimal Motion Planning",
+"url": "https://www.roboticsproceedings.org/rss18/p061.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p061.pdf",
+"id": "RSS2022-00061"
+},
+{
+"title": "Soft Robots Learn to Crawl: Jointly Optimizing Design and Control with Sim-to-Real Transfer",
+"url": "https://www.roboticsproceedings.org/rss18/p062.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p062.pdf",
+"id": "RSS2022-00062"
+},
+{
+"title": "Bridge Data: Boosting Generalization of Robotic Skills with Cross-Domain Datasets",
+"url": "https://www.roboticsproceedings.org/rss18/p063.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p063.pdf",
+"id": "RSS2022-00063"
+},
+{
+"title": "Invariance Through Latent Alignment",
+"url": "https://www.roboticsproceedings.org/rss18/p064.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p064.pdf",
+"id": "RSS2022-00064"
+},
+{
+"title": "Correcting Robot Plans with Natural Language Feedback",
+"url": "https://www.roboticsproceedings.org/rss18/p065.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p065.pdf",
+"id": "RSS2022-00065"
+},
+{
+"title": "End-to-End Learning of Hybrid Inverse Dynamics Models for Precise and Compliant Impedance Control",
+"url": "https://www.roboticsproceedings.org/rss18/p066.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p066.pdf",
+"id": "RSS2022-00066"
+},
+{
+"title": "FuseBot: RF-Visual Mechanical Search",
+"url": "https://www.roboticsproceedings.org/rss18/p067.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p067.pdf",
+"id": "RSS2022-00067"
+},
+{
+"title": "Learning Interpretable, High-Performing Policies for Autonomous Driving",
+"url": "https://www.roboticsproceedings.org/rss18/p068.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p068.pdf",
+"id": "RSS2022-00068"
+},
+{
+"title": "Learning Forward Dynamics Model and Informed Trajectory Sampler for Safe Quadruped Navigation",
+"url": "https://www.roboticsproceedings.org/rss18/p069.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p069.pdf",
+"id": "RSS2022-00069"
+},
+{
+"title": "Action Conditioned Tactile Prediction: case study on slip prediction",
+"url": "https://www.roboticsproceedings.org/rss18/p070.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p070.pdf",
+"id": "RSS2022-00070"
+},
+{
+"title": "Sample Efficient Grasp Learning Using Equivariant Models",
+"url": "https://www.roboticsproceedings.org/rss18/p071.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p071.pdf",
+"id": "RSS2022-00071"
+},
+{
+"title": "Understanding Dynamic Tactile Sensing for Liquid Property Estimation",
+"url": "https://www.roboticsproceedings.org/rss18/p072.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p072.pdf",
+"id": "RSS2022-00072"
+},
+{
+"title": "Aerial Layouting: Design and Control of a Compliant and Actuated End-Effector for Precise In-flight Marking on Ceilings",
+"url": "https://www.roboticsproceedings.org/rss18/p073.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p073.pdf",
+"id": "RSS2022-00073"
+},
+{
+"title": "Adaptive Manipulation of Conductive, Nonmagnetic Objects via a Continuous Model of Magnetically Induced Force and Torque",
+"url": "https://www.roboticsproceedings.org/rss18/p074.html",
+"pdf": "https://www.roboticsproceedings.org/rss18/p074.pdf",
+"id": "RSS2022-00074"
+}
+]

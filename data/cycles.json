@@ -2446,5 +2446,314 @@
     "rate_source": null
    }
   ]
+ },
+ "RSS": {
+  "field": "RO",
+  "full": "Robotics: Science and Systems",
+  "score": 0.2,
+  "freq": "매년",
+  "editions": [
+   {
+    "year": 2022,
+    "start": "2022-06-27",
+    "end": "2022-07-01",
+    "date": "June 27 - July 1, 2022",
+    "place": "New York City, USA (Hybrid)",
+    "link": "https://roboticsconference.org/2022/",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2022-01-28",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2022-01-28",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 232,
+    "accepted": 74,
+    "rate": 0.31896551724137934,
+    "rate_source": "https://roboticsfoundation.org/conferences/"
+   },
+   {
+    "year": 2023,
+    "start": "2023-07-10",
+    "end": "2023-07-14",
+    "date": "July 10-14, 2023",
+    "place": "Daegu, Republic of Korea",
+    "link": "https://roboticsconference.org/2023/",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2023-02-03",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2023-02-03",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 333,
+    "accepted": 112,
+    "rate": 0.33633633633633636,
+    "rate_source": "https://roboticsfoundation.org/conferences/"
+   },
+   {
+    "year": 2024,
+    "start": "2024-07-15",
+    "end": "2024-07-19",
+    "date": "July 15-19, 2024",
+    "place": "Delft, Netherlands",
+    "link": "https://roboticsconference.org/2024/",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2024-02-02",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2024-02-02",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 423,
+    "accepted": 135,
+    "rate": 0.3191489361702128,
+    "rate_source": "https://roboticsfoundation.org/conferences/"
+   },
+   {
+    "year": 2025,
+    "start": "2025-06-21",
+    "end": "2025-06-25",
+    "date": "June 21-25, 2025",
+    "place": "Los Angeles, California, USA",
+    "link": "https://roboticsconference.org/2025/",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2025-01-24",
+      "abstract": "2025-01-17",
+      "note": "Initial semi-complete paper required; title, abstract and authors become final"
+     }
+    ],
+    "submit": "2025-01-24",
+    "abstract": "2025-01-17",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 594,
+    "accepted": 163,
+    "rate": 0.27441077441077444,
+    "rate_source": "https://roboticsfoundation.org/conferences/"
+   },
+   {
+    "year": 2026,
+    "start": "2026-07-13",
+    "end": "2026-07-17",
+    "date": "July 13-17, 2026",
+    "place": "Sydney, Australia",
+    "link": "https://roboticsconference.org/2026/",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2026-01-30",
+      "abstract": "2026-01-23",
+      "note": ""
+     }
+    ],
+    "submit": "2026-01-30",
+    "abstract": "2026-01-23",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   },
+   {
+    "year": 2027,
+    "start": "2027-07-06",
+    "end": "2027-07-11",
+    "date": "July 6-11, 2027",
+    "place": "Athens, Greece",
+    "link": "https://roboticsconference.org/",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2026-12-04",
+      "abstract": "",
+      "note": "Stage 1: initial 6-page extended abstract submission"
+     }
+    ],
+    "submit": "2026-12-04",
+    "abstract": "",
+    "rebuttal": "2027-02-12",
+    "decision": "2027-04-30",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   }
+  ]
+ },
+ "IROS": {
+  "field": "RO",
+  "full": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
+  "score": 0.2,
+  "freq": "매년",
+  "editions": [
+   {
+    "year": 2022,
+    "start": "2022-10-23",
+    "end": "2022-10-26",
+    "date": "October 23-26, 2022",
+    "place": "Kyoto, Japan (Hybrid)",
+    "link": "https://iros2022.org/",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2022-02-24",
+      "abstract": "",
+      "note": "RA-L with IROS option"
+     },
+     {
+      "date": "2022-03-01",
+      "abstract": "",
+      "note": "Conference papers"
+     }
+    ],
+    "submit": "2022-03-01",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 3579,
+    "accepted": 1716,
+    "rate": 0.479463537300922,
+    "rate_source": "https://iros2022.org/cms/wp-content/uploads/2022/10/IROS2022_ConferenceDigest_Web.pdf"
+   },
+   {
+    "year": 2023,
+    "start": "2023-10-02",
+    "end": "2023-10-04",
+    "date": "October 2-4, 2023",
+    "place": "Detroit, Michigan, USA",
+    "link": "https://2023.ieee-iros.org/",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2023-03-02",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2023-03-02",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 2760,
+    "accepted": 1196,
+    "rate": 0.43333333333333335,
+    "rate_source": "https://ieeexplore.ieee.org/document/10557219"
+   },
+   {
+    "year": 2024,
+    "start": "2024-10-15",
+    "end": "2024-10-18",
+    "date": "October 15-18, 2024",
+    "place": "Abu Dhabi, UAE",
+    "link": "http://iros2024-abudhabi.org/",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2024-03-15",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2024-03-15",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   },
+   {
+    "year": 2025,
+    "start": "2025-10-21",
+    "end": "2025-10-23",
+    "date": "October 21-23, 2025",
+    "place": "Hangzhou, China",
+    "link": "http://www.iros25.org/",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2025-03-01",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2025-03-01",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 4306,
+    "accepted": 1991,
+    "rate": 0.4623780771017185,
+    "rate_source": "https://ieeexplore.ieee.org/document/11246706"
+   },
+   {
+    "year": 2026,
+    "start": "2026-09-27",
+    "end": "2026-10-01",
+    "date": "September 27 - October 1, 2026",
+    "place": "Pittsburgh, PA, USA",
+    "link": "https://2026.ieee-iros.org/",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2026-03-02",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2026-03-02",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   },
+   {
+    "year": 2027,
+    "start": "2027-09-27",
+    "end": "2027-10-01",
+    "date": "September 27 - October 1, 2027",
+    "place": "Florence, Italy",
+    "link": "https://2027.ieee-iros.org/",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2027-03-01",
+      "abstract": "",
+      "note": "Paper submission deadline: March 1, 2027; exact cutoff time and timezone not specified on the official IEEE RAS event page"
+     }
+    ],
+    "submit": "2027-03-01",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   }
+  ]
  }
 }

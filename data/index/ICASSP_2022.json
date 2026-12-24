@@ -12675,5 +12675,1380 @@
 "pages": 5,
 "id": "ICASSP2022-01709",
 "arxiv": "2111.04734"
+},
+{
+"title": "Generalized Sliced Probability Metrics",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746016",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01710",
+"added": 1
+},
+{
+"title": "Extending the Use of MDL for High-Dimensional Problems: Variable Selection, Robust Fitting, and Additive Modeling",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746206",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2201/2201.11171v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01711",
+"added": 1,
+"arxiv": "2201.11171"
+},
+{
+"title": "Recognition Of Silently Spoken Word From Eeg Signals Using Dense Attention Network (DAN)",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746241",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01712",
+"added": 1
+},
+{
+"title": "Explainable Artificial Intelligence for Authorship Attribution on Social Media",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746262",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01713",
+"added": 1
+},
+{
+"title": "Dual-Branch Attention-In-Attention Transformer for Single-Channel Speech Enhancement",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746273",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2110/2110.06467v5.pdf",
+"pages": 5,
+"id": "ICASSP2022-01714",
+"added": 1,
+"arxiv": "2110.06467"
+},
+{
+"title": "Learning to Enhance or Not: Neural Network-Based Switching of Enhanced and Observed Signals for Overlapping Speech Recognition",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746347",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2201/2201.03881v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01715",
+"added": 1,
+"arxiv": "2201.03881"
+},
+{
+"title": "Large-Scale Independent Component Analysis By Speeding Up Lie Group Techniques",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746444",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01716",
+"added": 1
+},
+{
+"title": "Co-Attention-Guided Bilinear Model for Echo-Based Depth Estimation",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746476",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01717",
+"added": 1
+},
+{
+"title": "Repetition Assessment for Speech and Language Disorders: A Study of the Logopenic Variant of Primary Progressive Aphasia",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746627",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01718",
+"added": 1
+},
+{
+"title": "Speech Enhancement for Low Bit Rate Speech Codec",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746670",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01719",
+"added": 1
+},
+{
+"title": "Recurrent Design of Probing Waveform for Sparse Bayesian Learning Based DOA Estimation",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746708",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01720",
+"added": 1
+},
+{
+"title": "Neural Collapse in Deep Homogeneous Classifiers and The Role of Weight Decay",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746778",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01721",
+"added": 1
+},
+{
+"title": "Self-Supervised Learning Method Using Multiple Sampling Strategies for General-Purpose Audio Representation",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746798",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01722",
+"added": 1
+},
+{
+"title": "Technical Program Chairs’ Welcome",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746816",
+"pdf": null,
+"pages": null,
+"id": "ICASSP2022-01723",
+"added": 1
+},
+{
+"title": "Multimodal Evaluation Method for Sound Event Detection",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746906",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01724",
+"added": 1
+},
+{
+"title": "Fine-Tuning Wav2Vec2 for Speaker Recognition",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746952",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2109/2109.15053v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01725",
+"added": 1,
+"arxiv": "2109.15053"
+},
+{
+"title": "Exploiting Annotators’ Typed Description of Emotion Perception to Maximize Utilization of Ratings for Speech Emotion Recognition",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746990",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01726",
+"added": 1
+},
+{
+"title": "Boundary-Aware Bias Loss for Transformer-Based Aerial Image Segmentation Model",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747074",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01727",
+"added": 1
+},
+{
+"title": "Towards Low-Distortion Multi-Channel Speech Enhancement: The ESPNET-Se Submission to the L3DAS22 Challenge",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747146",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2202/2202.12298v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01728",
+"added": 1,
+"arxiv": "2202.12298"
+},
+{
+"title": "Dynamic Sliding Window for Realtime Denoising Networks",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747168",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01729",
+"added": 1
+},
+{
+"title": "Attentional Gated Res2net for Multivariate Time Series Classification",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747189",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01730",
+"added": 1
+},
+{
+"title": "Joint Normality Test Via Two-Dimensional Projection",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747195",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2110/2110.03927v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01731",
+"added": 1,
+"arxiv": "2110.03927"
+},
+{
+"title": "Integrating Dependency Tree into Self-Attention for Sentence Representation",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747221",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.05918v3.pdf",
+"pages": 5,
+"id": "ICASSP2022-01732",
+"added": 1,
+"arxiv": "2203.05918"
+},
+{
+"title": "A Dilated Residual Vision Transformer for Atrial Fibrillation Detection from Stacked Time-Frequency ECG Representations",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747258",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01733",
+"added": 1
+},
+{
+"title": "Self Supervised Representation Learning with Deep Clustering for Acoustic Unit Discovery from Raw Speech",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747259",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01734",
+"added": 1
+},
+{
+"title": "Fostering The Robustness Of White-Box Deep Neural Network Watermarks By Neuron Alignment",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747416",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2112/2112.14108v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01735",
+"added": 1,
+"arxiv": "2112.14108"
+},
+{
+"title": "Music Enhancement via Image Translation and Vocoding",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747454",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2204/2204.13289v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01736",
+"added": 1,
+"arxiv": "2204.13289"
+},
+{
+"title": "Text2Poster: Laying Out Stylized Texts on Retrieved Images",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747465",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01737",
+"added": 1
+},
+{
+"title": "Selective Multi-Task Learning For Speech Emotion Recognition Using Corpora Of Different Styles",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747466",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01738",
+"added": 1
+},
+{
+"title": "Superresolution and Segmentation of OCT Scans Using Multi-Stage Adversarial Guided Attention Training",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747498",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.05277v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01739",
+"added": 1,
+"arxiv": "2206.05277"
+},
+{
+"title": "Speech Recognition Using Biologically-Inspired Neural Networks",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747499",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01740",
+"added": 1
+},
+{
+"title": "Memory-Based Message Passing: Decoupling the Message for Propagation from Discrimination",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747635",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01741",
+"added": 1
+},
+{
+"title": "Sentiment-Aware Automatic Speech Recognition Pre-Training for Enhanced Speech Emotion Recognition",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747637",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2201/2201.11826v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01742",
+"added": 1,
+"arxiv": "2201.11826"
+},
+{
+"title": "Quantifying Discriminability between NMF Bases",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747659",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01743",
+"added": 1
+},
+{
+"title": "Incremental User Embedding Modeling for Personalized Text Classification",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747689",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2202/2202.06369v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01744",
+"added": 1,
+"arxiv": "2202.06369"
+},
+{
+"title": "Underwater Image Enhancement Via Learning Water Type Desensitized Representations",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747758",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2102/2102.00676v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01745",
+"added": 1,
+"arxiv": "2102.00676"
+},
+{
+"title": "A General Framework For Incomplete Cross-Modal Retrieval With Missing Labels And Missing Modalities",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747813",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01746",
+"added": 1
+},
+{
+"title": "Multi-Scale Refinement Network Based Acoustic Echo Cancellation",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747891",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01747",
+"added": 1
+},
+{
+"title": "Csenet: Complex Squeeze-and-Excitation Network for Speech Depression Level Prediction",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746011",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01748",
+"added": 1
+},
+{
+"title": "Learning-Based Resource Allocation with Dynamic Data Rate Constraints",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746019",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01749",
+"added": 1
+},
+{
+"title": "Selective Mutual Learning: An Efficient Approach for Single Channel Speech Separation",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746022",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01750",
+"added": 1
+},
+{
+"title": "Joint Unsupervised and Supervised Training for Multilingual ASR",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746038",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2111/2111.08137v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01751",
+"added": 1,
+"arxiv": "2111.08137"
+},
+{
+"title": "Local Information Modeling with Self-Attention for Speaker Verification",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746050",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01752",
+"added": 1
+},
+{
+"title": "The PCG-AIID System for L3DAS22 Challenge: MIMO and MISO Convolutional Recurrent Network for Multi Channel Speech Enhancement and Speech Recognition",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746055",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2202/2202.10017v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01753",
+"added": 1,
+"arxiv": "2202.10017"
+},
+{
+"title": "Watermarking Images in Self-Supervised Latent Spaces",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746058",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2112/2112.09581v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01754",
+"added": 1,
+"arxiv": "2112.09581"
+},
+{
+"title": "Joint Dual-Domain Matrix Factorization for ECG Biometric Recognition",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746066",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01755",
+"added": 1
+},
+{
+"title": "Learning Continuous Representation of Audio for Arbitrary Scale Super Resolution",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746083",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2111/2111.00195v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01756",
+"added": 1,
+"arxiv": "2111.00195"
+},
+{
+"title": "On the Importance of Different Frequency Bins for Speaker Verification",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746084",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01757",
+"added": 1
+},
+{
+"title": "A Multitask Learning Framework for Speaker Change Detection with Content Information from Unsupervised Speech Decomposition",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746116",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01758",
+"added": 1
+},
+{
+"title": "A Method For Estimating The Grouping Of Participants In Classroom Group Work Using Only Audio Information",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746121",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01759",
+"added": 1
+},
+{
+"title": "Human Emotion Recognition Using Multi-Modal Biological Signals Based On Time Lag-Considered Correlation Maximization",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746128",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01760",
+"added": 1
+},
+{
+"title": "Signal Recovery from Inconsistent Nonlinear Observations",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746145",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01761",
+"added": 1
+},
+{
+"title": "Joint Far- and Near-End Speech Intelligibility Enhancement Based on the Approximated Speech Intelligibility Index",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746170",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2111/2111.07759v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01762",
+"added": 1,
+"arxiv": "2111.07759"
+},
+{
+"title": "Towards Interpreting Deep Learning Models to Understand Loss of Speech Intelligibility in Speech Disorders Step 2: Contribution of the Emergence of Phonetic Traits",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746198",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01763",
+"added": 1
+},
+{
+"title": "Local-Global Feature Aggregation for Light Field Image Super-Resolution",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746199",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01764",
+"added": 1
+},
+{
+"title": "Investigation of Robustness of Hubert Features from Different Layers to Domain, Accent and Language Variations",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746250",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01765",
+"added": 1
+},
+{
+"title": "Modeling of Pre-Trained Neural Network Embeddings Learned From Raw Waveform for COVID-19 Infection Detection",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746271",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01766",
+"added": 1
+},
+{
+"title": "Joint Global-Local Alignment for Domain Adaptive Semantic Segmentation",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746274",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01767",
+"added": 1
+},
+{
+"title": "Spain-Net: Spatially-Informed Stereophonic Music Source Separation",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746277",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2202/2202.07523v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01768",
+"added": 1,
+"arxiv": "2202.07523"
+},
+{
+"title": "On Synchronization of Wireless Acoustic Sensor Networks in the Presence of Time-Varying Sampling Rate Offsets and Speaker Changes",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746284",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2110/2110.12820v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01769",
+"added": 1,
+"arxiv": "2110.12820"
+},
+{
+"title": "Fusing ASR Outputs in Joint Training for Speech Emotion Recognition",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746289",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2110/2110.15684v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01770",
+"added": 1,
+"arxiv": "2110.15684"
+},
+{
+"title": "Towards Fast And Convenient End-To-End HRTF Personalization",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746315",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01771",
+"added": 1
+},
+{
+"title": "Model Selection via Misspecified Cramér-Rao Bound Minimization",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746339",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01772",
+"added": 1
+},
+{
+"title": "Hypergraphs with Edge-Dependent Vertex Weights: Spectral Clustering Based on the 1-Laplacian",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746363",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01773",
+"added": 1
+},
+{
+"title": "Variational Bayesian Framework for Advanced Image Generation with Domain-Related Variables",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746364",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01774",
+"added": 1
+},
+{
+"title": "On Identifiable Polytope Characterization for Polytopic Matrix Factorization",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746370",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2204/2204.11534v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01775",
+"added": 1,
+"arxiv": "2204.11534"
+},
+{
+"title": "Scattering Statistics of Generalized Spatial Poisson Point Processes",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746382",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/1902/1902.03537v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01776",
+"added": 1,
+"arxiv": "1902.03537"
+},
+{
+"title": "Sparsity-Based Sound Field Separation in the Spherical Harmonics Domain",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746391",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01777",
+"added": 1
+},
+{
+"title": "Semidefinite Relaxation Method for Moving Object Localization Using a Stationary Transmitter at Unknown Position",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746393",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01778",
+"added": 1
+},
+{
+"title": "A CRLB Analysis of AoA Estimation Using Bluetooth 5",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746396",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01779",
+"added": 1
+},
+{
+"title": "Regression Assisted Matrix Completion for Reconstructing a Propagation Field with Application to Source Localization",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746415",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01780",
+"added": 1
+},
+{
+"title": "User Scheduling Using Graph Neural Networks for Reconfigurable Intelligent Surface Assisted Multiuser Downlink Communications",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746441",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01781",
+"added": 1
+},
+{
+"title": "Study of the Null Directions on The Performance of Differential Beamformers",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746462",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01782",
+"added": 1
+},
+{
+"title": "TH-Net: A Method Of Single 3d Object Tracking Based On Transformers And Hausdorff Distance",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746466",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01783",
+"added": 1
+},
+{
+"title": "MAG+: An Extended Multimodal Adaptation Gate for Multimodal Sentiment Analysis",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746536",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01784",
+"added": 1
+},
+{
+"title": "Cache: Modeling Contribution-Aware Context Hierarchically for Long-Range Dialogue State Tracking",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746560",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01785",
+"added": 1
+},
+{
+"title": "Automatic Depression Detection: an Emotional Audio-Textual Corpus and A Gru/Bilstm-Based Model",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746569",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2202/2202.08210v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01786",
+"added": 1,
+"arxiv": "2202.08210"
+},
+{
+"title": "Hierarchical Conditional End-to-End ASR with CTC and Multi-Granular Subword Units",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746580",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2110/2110.04109v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01787",
+"added": 1,
+"arxiv": "2110.04109"
+},
+{
+"title": "A Clustering-based ML Scheme for Capacity Approaching Soft Level Sensing in 3D TLC NAND",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746590",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01788",
+"added": 1
+},
+{
+"title": "Dual-Attention Network for Few-Shot Segmentation",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746619",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01789",
+"added": 1
+},
+{
+"title": "Adaptive Actor-Critic Bilateral Filter",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746631",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01790",
+"added": 1
+},
+{
+"title": "Free Lunch for Cross-Domain Occluded Face Recognition without Source Data",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746642",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01791",
+"added": 1
+},
+{
+"title": "On the Acquisition of Stationary Signals Using Uniform ADCS",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746651",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2202/2202.05143v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01792",
+"added": 1,
+"arxiv": "2202.05143"
+},
+{
+"title": "Cramer-Rao Bound for the Time-Varying Poisson",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746658",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01793",
+"added": 1
+},
+{
+"title": "Infergrad: Improving Diffusion Models for Vocoder by Considering Inference in Training",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746690",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2202/2202.03751v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01794",
+"added": 1,
+"arxiv": "2202.03751"
+},
+{
+"title": "Solving The Long-Tailed Problem Via Intra- And Inter-Category Balance",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746738",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2204/2204.09234v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01795",
+"added": 1,
+"arxiv": "2204.09234"
+},
+{
+"title": "Connecting Targets via Latent Topics And Contrastive Learning: A Unified Framework For Robust Zero-Shot and Few-Shot Stance Detection",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746739",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01796",
+"added": 1
+},
+{
+"title": "Personalized Pagerank Graph Attention Networks",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746788",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.14259v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01797",
+"added": 1,
+"arxiv": "2205.14259"
+},
+{
+"title": "Adversarial Audio Synthesis Using a Harmonic-Percussive Discriminator",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746826",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01798",
+"added": 1
+},
+{
+"title": "A Minimally Supervised Approach for Medical Image Quality Assessment in Domain Shift Settings",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746837",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01799",
+"added": 1
+},
+{
+"title": "Using Acoustic Deep Neural Network Embeddings to Detect Multiple Sclerosis From Speech",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746856",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01800",
+"added": 1
+},
+{
+"title": "Improving Actor-Critic Reinforcement Learning Via Hamiltonian Monte Carlo Method",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746857",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2103/2103.12020v3.pdf",
+"pages": 5,
+"id": "ICASSP2022-01801",
+"added": 1,
+"arxiv": "2103.12020"
+},
+{
+"title": "nnSpeech: Speaker-Guided Conditional Variational Autoencoder for Zero-Shot Multi-speaker text-to-speech",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746875",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2202/2202.10712v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01802",
+"added": 1,
+"arxiv": "2202.10712"
+},
+{
+"title": "Learning Acoustic Frame Labeling for Phoneme Segmentation with Regularized Attention Mechanism",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746880",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01803",
+"added": 1
+},
+{
+"title": "Multiple Kernel K-Means Clustering with Simultaneous Spectral Rotation",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746905",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01804",
+"added": 1
+},
+{
+"title": "Improving Spoken Language Understanding by Enhancing Text Representation",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746913",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01805",
+"added": 1
+},
+{
+"title": "NEX+: Novel View Synthesis with Neural Regularisation Over Multi-Plane Images",
+"url": "https://doi.org/10.1109/icassp43922.2022.9746938",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01806",
+"added": 1
+},
+{
+"title": "Multitask Sparse Neural Network for Hyperspectral Image Denoising",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747001",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01807",
+"added": 1
+},
+{
+"title": "Distributed Hybrid Beamforming for Mmwave Cell-Free Massive MIMO",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747002",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01808",
+"added": 1
+},
+{
+"title": "A Bayesian Permutation Training Deep Representation Learning Method for Speech Enhancement with Variational Autoencoder",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747036",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2201/2201.09875v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01809",
+"added": 1,
+"arxiv": "2201.09875"
+},
+{
+"title": "Applying Differential Privacy to Tensor Completion",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747066",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2110/2110.00539v4.pdf",
+"pages": 5,
+"id": "ICASSP2022-01810",
+"added": 1,
+"arxiv": "2110.00539"
+},
+{
+"title": "Semantically Proportional Patchmix for Few-Shot Learning",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747083",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2202/2202.08647v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01811",
+"added": 1,
+"arxiv": "2202.08647"
+},
+{
+"title": "Multi-Task Gaussian Process Regression for the Detection of Sleep Cycles in Premature Infants",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747086",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01812",
+"added": 1
+},
+{
+"title": "Statistical, Spectral and Graph Representations for Video-Based Facial Expression Recognition in Children",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747102",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01813",
+"added": 1
+},
+{
+"title": "Dynamic Point Cloud Interpolation",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747105",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01814",
+"added": 1
+},
+{
+"title": "On The Observability in Visual Slam Networks",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747108",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01815",
+"added": 1
+},
+{
+"title": "Dual-Domain Low-Rank Fusion Deep Metric Learning for Off-the-Person ECG Biometrics",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747122",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01816",
+"added": 1
+},
+{
+"title": "Convex Clustering for Autocorrelated Time Series",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747143",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01817",
+"added": 1
+},
+{
+"title": "Have Best of Both Worlds: Two-Pass Hybrid and E2E Cascading Framework for Speech Recognition",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747144",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2110/2110.04891v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01818",
+"added": 1,
+"arxiv": "2110.04891"
+},
+{
+"title": "Low Complex Accurate Multi-Source RTF Estimation",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747170",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01819",
+"added": 1
+},
+{
+"title": "Short-and-Sparse Deconvolution Via Rank-One Constrained Optimization (Roco)",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747176",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2110/2110.02141v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01820",
+"added": 1,
+"arxiv": "2110.02141"
+},
+{
+"title": "Attachment Recognition in School-Age Children: A Multimodal Approach Based on Language and Paralanguage Analysis",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747200",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01821",
+"added": 1
+},
+{
+"title": "Multi-Relation Message Passing for Multi-Label Text Classification",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747225",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2202/2202.04844v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01822",
+"added": 1,
+"arxiv": "2202.04844"
+},
+{
+"title": "Exploring Category Consistency for Weakly Supervised Semantic Segmentation",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747235",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01823",
+"added": 1
+},
+{
+"title": "CPD Computation via Recursive Eigenspace Decompositions",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747288",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01824",
+"added": 1
+},
+{
+"title": "Stability Analysis of Unfolded WMMSE for Power Allocation",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747310",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2110/2110.07471v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01825",
+"added": 1,
+"arxiv": "2110.07471"
+},
+{
+"title": "Optimizing Latent Space Directions for Gan-Based Local Image Editing",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747326",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2111/2111.12583v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01826",
+"added": 1,
+"arxiv": "2111.12583"
+},
+{
+"title": "Unsupervised Audio-Caption Aligning Learns Correspondences Between Individual Sound Events and Textual Phrases",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747336",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2110/2110.02939v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01827",
+"added": 1,
+"arxiv": "2110.02939"
+},
+{
+"title": "The Representation Jensen-Rényi Divergence",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747350",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2112/2112.01583v4.pdf",
+"pages": 5,
+"id": "ICASSP2022-01828",
+"added": 1,
+"arxiv": "2112.01583"
+},
+{
+"title": "A Convex Formulation for the Robust Estimation of Multivariate Exponential Power Models",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747354",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01829",
+"added": 1
+},
+{
+"title": "Exact Partitioning of High-Order Planted Models with A Tensor Nuclear Norm Constraint",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747371",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2006/2006.11666v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01830",
+"added": 1,
+"arxiv": "2006.11666"
+},
+{
+"title": "Hierarchical Signal Fusion Network for Pulsar Detection with Phase-Correlation and Signal Attentions",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747382",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01831",
+"added": 1
+},
+{
+"title": "Deep Spatio-Temporal Wind Power Forecasting",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747383",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2109/2109.14530v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01832",
+"added": 1,
+"arxiv": "2109.14530"
+},
+{
+"title": "Glassoformer: A Query-Sparse Transformer for Post-Fault Power Grid Voltage Prediction",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747394",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2201/2201.09145v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01833",
+"added": 1,
+"arxiv": "2201.09145"
+},
+{
+"title": "A Two-Step Backward Compatible Fullband Speech Enhancement System",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747405",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2201/2201.10809v3.pdf",
+"pages": 5,
+"id": "ICASSP2022-01834",
+"added": 1,
+"arxiv": "2201.10809"
+},
+{
+"title": "Heuristic Dropout: An Efficient Regularization Method for Medical Image Segmentation Models",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747409",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01835",
+"added": 1
+},
+{
+"title": "Masked Acoustic Unit for Mispronunciation Detection and Correction",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747414",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2108/2108.05517v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01836",
+"added": 1,
+"arxiv": "2108.05517"
+},
+{
+"title": "Acoustic Application of Phase Reconstruction Algorithms in Optics",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747423",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01837",
+"added": 1
+},
+{
+"title": "Controlled Sensing and Anomaly Detection Via Soft Actor-Critic Reinforcement Learning",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747436",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01838",
+"added": 1
+},
+{
+"title": "Towards Expressive Speaking Style Modelling with Hierarchical Context Information for Mandarin Speech Synthesis",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747438",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.12201v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01839",
+"added": 1,
+"arxiv": "2203.12201"
+},
+{
+"title": "Counting the Number of Different Scaling Exponents in Multivariate Scale-Free Dynamics: Clustering by Bootstrap in the Wavelet Domain",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747448",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01840",
+"added": 1
+},
+{
+"title": "Speaker Normalization for Self-Supervised Speech Emotion Recognition",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747460",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2202/2202.01252v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01841",
+"added": 1,
+"arxiv": "2202.01252"
+},
+{
+"title": "Multimodal Depression Classification using Articulatory Coordination Features and Hierarchical Attention Based text Embeddings",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747462",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2202/2202.06238v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01842",
+"added": 1,
+"arxiv": "2202.06238"
+},
+{
+"title": "Estimation of the Admittance Matrix in Power Systems Under Laplacian and Physical Constraints",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747489",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01843",
+"added": 1
+},
+{
+"title": "Raw Plenoptic Video Coding Under Hexagonal Lattice Resolution of Motion Vectors",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747504",
+"pdf": null,
+"pages": 4,
+"id": "ICASSP2022-01844",
+"added": 1
+},
+{
+"title": "Texture Information Boosts Video Quality Assessment",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747546",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01845",
+"added": 1
+},
+{
+"title": "Fast Low Rank Column-Wise Compressive Sensing For Accelerated Dynamic MRI",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747549",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2212/2212.09664v3.pdf",
+"pages": 5,
+"id": "ICASSP2022-01846",
+"added": 1,
+"arxiv": "2212.09664"
+},
+{
+"title": "Enrich Features for Few-Shot Point Cloud Classification",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747562",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01847",
+"added": 1
+},
+{
+"title": "Exploring Non-Autoregressive End-to-End Neural Modeling for English Mispronunciation Detection and Diagnosis",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747569",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2111/2111.00844v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01848",
+"added": 1,
+"arxiv": "2111.00844"
+},
+{
+"title": "Transductive Clip with Class-Conditional Contrastive Learning",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747571",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.06177v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01849",
+"added": 1,
+"arxiv": "2206.06177"
+},
+{
+"title": "Invisible and Efficient Backdoor Attacks for Compressed Deep Neural Networks",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747582",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01850",
+"added": 1
+},
+{
+"title": "Exploiting Caption Diversity for Unsupervised Video Summarization",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747592",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01851",
+"added": 1
+},
+{
+"title": "Improving Inference for Spatial Signals by Contextual False Discovery Rates",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747596",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01852",
+"added": 1
+},
+{
+"title": "Difficulty-Aware Neural Band-to-Piano Score Arrangement based on Note- and Statistic-Level Criteria",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747615",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01853",
+"added": 1
+},
+{
+"title": "Multiband Image Fusion with Controllable Error Guarantees",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747616",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01854",
+"added": 1
+},
+{
+"title": "Evaluation of Video Coding for Machines without Ground Truth",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747633",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.06519v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01855",
+"added": 1,
+"arxiv": "2205.06519"
+},
+{
+"title": "Preliminary Results on the Generation of Artificial Handwriting Data Using a Decomposition-Recombination Strategy",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747658",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01856",
+"added": 1
+},
+{
+"title": "Enhancing Prototypical Few-Shot Learning By Leveraging The Local-Level Strategy",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747666",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2111/2111.04331v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01857",
+"added": 1,
+"arxiv": "2111.04331"
+},
+{
+"title": "Improved Language Identification Through Cross-Lingual Self-Supervised Learning",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747667",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2107/2107.04082v4.pdf",
+"pages": 5,
+"id": "ICASSP2022-01858",
+"added": 1,
+"arxiv": "2107.04082"
+},
+{
+"title": "Learning Multiple Explainable and Generalizable Cues for Face Anti-Spoofing",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747677",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2202/2202.10187v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01859",
+"added": 1,
+"arxiv": "2202.10187"
+},
+{
+"title": "CSI Clustering with Variational Autoencoding",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747682",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2111/2111.09758v3.pdf",
+"pages": 5,
+"id": "ICASSP2022-01860",
+"added": 1,
+"arxiv": "2111.09758"
+},
+{
+"title": "Learnable Hypergraph Laplacian for Hypergraph Learning",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747687",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2106/2106.06666v3.pdf",
+"pages": 5,
+"id": "ICASSP2022-01861",
+"added": 1,
+"arxiv": "2106.06666"
+},
+{
+"title": "Sampling Set Selection for Graph Signals under Arbitrary Signal Priors",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747703",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01862",
+"added": 1
+},
+{
+"title": "On the Interplay between Sparsity, Naturalness, Intelligibility, and Prosody in Speech Synthesis",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747728",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2110/2110.01147v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01863",
+"added": 1,
+"arxiv": "2110.01147"
+},
+{
+"title": "Discrete Multi-Kernel K-Means with Diverse and Optimal Kernel Learning",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747734",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01864",
+"added": 1
+},
+{
+"title": "Lattice Rescoring Based on Large Ensemble of Complementary Neural Language Models",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747745",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01865",
+"added": 1
+},
+{
+"title": "Cross-Domain Speech Enhancement with a Neural Cascade Architecture",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747752",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01866",
+"added": 1
+},
+{
+"title": "Denoising-Oriented Deep Hierarchical Reinforcement Learning for Next-Basket Recommendation⋆",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747757",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01867",
+"added": 1
+},
+{
+"title": "End-To-End Speech Recognition with Joint Dereverberation of Sub-Band Autoregressive Envelopes",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747795",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2108/2108.03975v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01868",
+"added": 1,
+"arxiv": "2108.03975"
+},
+{
+"title": "Extracting and Distilling Direction-Adaptive Knowledge for Lightweight Object Detection in Remote Sensing Images",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747798",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01869",
+"added": 1
+},
+{
+"title": "Run-and-Back Stitch Search: Novel Block Synchronous Decoding For Streaming Encoder-Decoder ASR",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747800",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2201/2201.10190v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01870",
+"added": 1,
+"arxiv": "2201.10190"
+},
+{
+"title": "Mixture Model Auto-Encoders: Deep Clustering Through Dictionary Learning",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747848",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2110/2110.04683v2.pdf",
+"pages": 5,
+"id": "ICASSP2022-01871",
+"added": 1,
+"arxiv": "2110.04683"
+},
+{
+"title": "Human Decision Making with Bounded Rationality",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747866",
+"pdf": null,
+"pages": 5,
+"id": "ICASSP2022-01872",
+"added": 1
+},
+{
+"title": "A-PixelHop: A Green, Robust and Explainable Fake-Image Detector",
+"url": "https://doi.org/10.1109/icassp43922.2022.9747901",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2111/2111.04012v1.pdf",
+"pages": 5,
+"id": "ICASSP2022-01873",
+"added": 1,
+"arxiv": "2111.04012"
 }
 ]

@@ -6,6 +6,7 @@ import numpy as np
 # (코드, 이름). 위에서부터 먼저 맞는 유형으로 정한다.
 S = [("intro", "서론"), ("rel", "관련 연구"), ("pre", "배경·문제 정의"), ("meth", "방법·본론"), ("data", "데이터·벤치마크"), ("setup", "실험 설정"),
      ("exp", "실험·결과"), ("the", "이론 분석"), ("disc", "논의"), ("lim", "한계"), ("con", "결론")]
+EN = dict(intro="Introduction", rel="Related work", pre="Background", meth="Method", data="Data & benchmark", setup="Experimental setup", exp="Experiments", the="Theory", disc="Discussion", lim="Limitations", con="Conclusion")
 R = [("intro", r"^introduction|^intro$"), ("rel", r"related|prior work|previous work|literature"),
      ("lim", r"^limitations?\b(?!.*conclu)"), ("con", r"conclu|^summary|closing remarks|future (work|direction)|outlook"),
      ("setup", r"(experiment\w*|evaluation|simulation|implementation|training) (set-?ups?|settings?|design|details|protocols?|procedure)|^(experimental )?set-?ups?$|^implementation( details)?$|^evaluation (setup|metrics|protocol)"),

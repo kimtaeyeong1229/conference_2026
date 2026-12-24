@@ -7,13 +7,18 @@ from openpyxl.comments import Comment
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter as L
 from sections import S as SEC
+from aggregate import SUPP
 from topics import T, OTHER
 from venues import V, YEARS, load_rules
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "cache/sheets"
 M = ["pages", "body_pages", "words", "sentences", "sections", "figures", "tables", "equations", "refs", "abstract_words"]
+AM = ["app_pages", "app_sections", "app_words", "app_figures", "app_tables", "app_equations"]
+AK = ["부록 쪽수", "부록 섹션", "부록 단어", "부록 도식", "부록 표", "부록 수식"]
 KO = ["전체 쪽수", "본문 쪽수", "본문 단어", "본문 문장", "섹션", "도식", "표", "번호 붙은 수식", "참고문헌", "초록 단어"]
+KA = [*KO, *AK]                     # D~M 본문, N~S 부록, T 원문, U~ 섹션별 단어
+LK = 4 + len(KA); SW = LK + 1
 WC = ["w_" + c for c, _ in SEC]
 TK = {c: k for c, k, *_ in [*T, OTHER]}
 F, H, B = "Arial", PatternFill("solid", fgColor="1D2330"), PatternFill("solid", fgColor="F3E9D2")
@@ -32,42 +37,45 @@ def year_tab(wb, v, y, st):
     ws = wb.create_sheet(str(y)); ws.sheet_view.showGridLines = False
     rows = list(csv.DictReader(open(ROOT / f"data/papers/{v}_{y}.csv")))
     tc = [t for t, _ in Counter(r["topic"] for r in rows).most_common()]
-    t0 = 11; s0 = t0 + len(tc) + 2; r0 = s0 + len(SEC) + 4; r1 = r0 + len(rows) - 1
+    t0 = 12; s0 = t0 + len(tc) + 2; r0 = s0 + len(SEC) + 4; r1 = r0 + len(rows) - 1
     put(ws, 1, 1, f"{v} {y} 논문 포맷 통계", bold=True).font = Font(name=F, size=14, bold=True)
     src = "arXiv 공개본" if st["source"] == "arXiv" else "공식 논문집"
     how = "내려받은 논문 전체" if y == 2026 or st["downloadable"] <= 300 else "무작위 표본"
-    put(ws, 2, 1, f"채택 목록 {st['listed']:,}편 중 {len(rows):,}편 분석 ({src}, {how}). 본문은 참고문헌 앞까지이며 부록은 뺐습니다.")
-    for i, h in enumerate(["전체 요약", "", "논문 수", *KO]): put(ws, 4, i + 1, h, head=True)
+    put(ws, 2, 1, f"채택 목록 {st['listed']:,}편 중 {len(rows):,}편 분석 ({src}, {how}). 본문은 참고문헌 앞까지이고, 부록은 따로 셌습니다."
+        + (" 이 해의 부록은 별도 파일로 공개되어 부록 칸에 거의 잡히지 않습니다." if y in SUPP.get(v, []) and st["source"] != "arXiv" else ""))
+    for i, h in enumerate(["전체 요약", "", "논문 수", *KA]): put(ws, 4, i + 1, h, head=True)
     for k, (n, f) in enumerate([("중앙값", "MEDIAN({})"), ("평균", "AVERAGE({})"), ("하위 25%", "QUARTILE({},1)"), ("상위 25%", "QUARTILE({},3)")]):
         put(ws, 5 + k, 1, n)
         if k == 0: put(ws, 5, 3, f"=COUNTA(A{r0}:A{r1})", fmt="#,##0")
-        for j in range(len(M)):
-            c = L(j + 4); put(ws, 5 + k, j + 4, "=" + f.format(f"{c}{r0}:{c}{r1}"), fmt="#,##0.0")
-    for i, h in enumerate(["세부 주제별 평균", "", "논문 수", *KO]): put(ws, t0 - 1, i + 1, h, head=True)
+        for j in range(len(KA)):
+            c = L(j + 4); e = f.format(f"{c}{r0}:{c}{r1}")
+            put(ws, 5 + k, j + 4, f'=IF(COUNT({c}{r0}:{c}{r1})=0,"",{e})' if j >= len(M) else "=" + e, fmt="#,##0.0")
+    put(ws, 9, 1, "부록이 있는 논문"); put(ws, 9, 3, f"=COUNT(N{r0}:N{r1})", fmt="#,##0"); put(ws, 9, 4, "=C9/C5", fmt="0%"); put(ws, 9, 5, "부록 칸의 통계는 부록이 있는 논문만으로 계산")
+    for i, h in enumerate(["세부 주제별 평균", "", "논문 수", *KA]): put(ws, t0 - 1, i + 1, h, head=True)
     for k, t in enumerate(tc):
         r = t0 + k; put(ws, r, 1, TK[t]); put(ws, r, 3, f"=COUNTIF($B${r0}:$B${r1},$A{r})", fmt="#,##0")
-        for j in range(len(M)):
+        for j in range(len(KA)):
             c = L(j + 4); rg, tg = f"{c}${r0}:{c}${r1}", f"$B${r0}:$B${r1}"
             put(ws, r, j + 4, f'=IF(COUNTIFS({tg},$A{r},{rg},">=0")=0,"",AVERAGEIFS({rg},{tg},$A{r}))', fmt="#,##0.0")
     for i, h in enumerate(["섹션 구성", "", "있는 논문", "논문 비율", "평균 단어", "중앙값 단어"]): put(ws, s0 - 1, i + 1, h, head=True)
     for k, (_, n) in enumerate(SEC):
-        r, c = s0 + k, L(15 + k); rg = f"{c}${r0}:{c}${r1}"
+        r, c = s0 + k, L(SW + k); rg = f"{c}${r0}:{c}${r1}"
         put(ws, r, 1, n); put(ws, r, 3, f"=COUNT({rg})", fmt="#,##0"); put(ws, r, 4, f"=C{r}/$C$5", fmt="0%")
         put(ws, r, 5, f'=IF(C{r}=0,"",AVERAGE({rg}))', fmt="#,##0"); put(ws, r, 6, f'=IF(C{r}=0,"",MEDIAN({rg}))', fmt="#,##0")
-    for i, h in enumerate(["논문 제목", "세부 주제", "트랙", *KO, "원문", *[f"{n} 단어" for _, n in SEC]]): put(ws, r0 - 1, i + 1, h, head=True)
+    for i, h in enumerate(["논문 제목", "세부 주제", "트랙", *KA, "원문", *[f"{n} 단어" for _, n in SEC]]): put(ws, r0 - 1, i + 1, h, head=True)
     ws.cell(r0 - 1, 1).comment = Comment(f"Source: {src} PDF를 자동 분석, {len(rows):,}편. 계산 코드: github.com/kimtaeyeong1229/conference_2026", "conference_2026")
     for k, x in enumerate(rows):
         r = r0 + k
         put(ws, r, 1, x["title"]).data_type = "s"; put(ws, r, 2, TK[x["topic"]]); put(ws, r, 3, x["track"])
-        for j, m in enumerate(M):
+        for j, m in enumerate([*M, *AM]):
             if x[m] != "": put(ws, r, j + 4, float(x[m]) if "." in x[m] else int(x[m]), fmt="#,##0")
-        put(ws, r, 14, "열기", link=x["url"])
+        put(ws, r, LK, "열기", link=x["url"])
         for j, m in enumerate(WC):
-            if x[m] != "": put(ws, r, 15 + j, int(x[m]), fmt="#,##0")
-    for c, w in {1: 62, 2: 24, 3: 10, 14: 8}.items(): ws.column_dimensions[L(c)].width = w
-    for j in range(len(M)): ws.column_dimensions[L(j + 4)].width = 12
-    for j in range(len(SEC)): ws.column_dimensions[L(15 + j)].width = 14
-    ws.auto_filter.ref = f"A{r0 - 1}:{L(14 + len(SEC))}{r1}"
+            if x[m] != "": put(ws, r, SW + j, int(x[m]), fmt="#,##0")
+    for c, w in {1: 62, 2: 24, 3: 10, LK: 8}.items(): ws.column_dimensions[L(c)].width = w
+    for j in range(len(KA)): ws.column_dimensions[L(j + 4)].width = 12
+    for j in range(len(SEC)): ws.column_dimensions[L(SW + j)].width = 14
+    ws.auto_filter.ref = f"A{r0 - 1}:{L(LK + len(SEC))}{r1}"
 
 
 RF = dict(page_limit="분량", template="양식과 부록", author_limits="저자와 투고 편수 제한", reviewer_duty="리뷰어 의무", anonymity="익명성과 사전 공개", dual_submission="중복 투고", llm_policy="AI 사용",
@@ -111,6 +119,13 @@ def build(v, fd, full, freq, S, C):
     for n, col in [("분석한 논문 수", "C")] + [(k, L(j + 4)) for j, k in enumerate(KO)]:
         r += 1; put(ws, r, 1, n)
         for i, y in enumerate(ys): put(ws, r, i + 2, f"='{y}'!{col}5", fmt="#,##0" if col == "C" else "#,##0.0")
+    r += 2; put(ws, r, 1, "부록 (있는 논문의 중앙값)", bold=True); r += 1
+    for i, h in enumerate(["항목", *[f"{y}년" for y in ys]]): put(ws, r, i + 1, h, head=True)
+    r += 1; put(ws, r, 1, "부록 있는 논문")
+    for i, y in enumerate(ys): put(ws, r, i + 2, f"='{y}'!D9", fmt="0%")
+    for j, k in enumerate(AK):
+        r += 1; put(ws, r, 1, k)
+        for i, y in enumerate(ys): put(ws, r, i + 2, f"='{y}'!{L(4 + len(KO) + j)}5", fmt="#,##0.0")
     r += 2; put(ws, r, 1, "섹션별 평균 단어 수", bold=True); r += 1
     for i, h in enumerate(["섹션", *[f"{y}년" for y in ys]]): put(ws, r, i + 1, h, head=True)
     r += 1; put(ws, r, 1, "섹션 수 평균")
@@ -119,12 +134,17 @@ def build(v, fd, full, freq, S, C):
         r += 1; put(ws, r, 1, n)
         for i, y in enumerate(ys):
             with open(ROOT / f"data/papers/{v}_{y}.csv") as f: nt = len({x["topic"] for x in csv.DictReader(f)})
-            put(ws, r, i + 2, f"='{y}'!E{13 + nt + k}", fmt="#,##0")
+            put(ws, r, i + 2, f"='{y}'!E{14 + nt + k}", fmt="#,##0")
     r += 2; put(ws, r, 1, "읽는 법", bold=True)
     miss = [str(y) for y in YEARS if y not in {e["year"] for e in C["editions"]}]
     notes = ["단어와 문장은 문단 글만 셌습니다. 표와 그림 안의 글자, 캡션, 수식, 제목은 뺐습니다.", "도식과 표는 본문에 나온 캡션 번호로 셌고, 섹션은 최상위 제목만 셌습니다.",
-             "2022~2025년은 약 300편(AAAI는 400~500편)의 무작위 표본, 2026년은 내려받은 논문 전체입니다."]
+             "2022~2025년은 약 300편(AAAI는 400~500편)의 무작위 표본(논문이 그보다 적으면 전체), 2026년은 내려받은 논문 전체입니다."]
     notes.append("섹션은 제목의 낱말로 유형을 나눴습니다. 논문 고유의 제목은 '방법·본론'에 넣었고, 평균은 그 섹션이 있는 논문만으로 계산했습니다.")
+    notes.append("부록은 참고문헌 뒤(또는 '부록' 제목 뒤)의 내용입니다. NeurIPS 체크리스트는 뺐고, 부록 도식과 표는 부록에 나온 캡션 번호로 셌습니다.")
+    sp = [str(y) for y in ys if y in SUPP.get(v, []) and S[str(y)]["source"] != "arXiv"]
+    if sp: notes.append(f"{', '.join(sp)}년은 부록(보충 자료)을 본문 PDF와 따로 공개해 부록 칸에 거의 잡히지 않습니다.")
+    if v == "RSS": notes.append("2023~2025년 채택 수에는 시연(Demo) 논문이 들어 있습니다. 포맷 통계에서는 제목이 'Demonstrating'으로 시작하는 시연 논문을 뺐습니다.")
+    if v == "IROS": notes.append("채택률은 공식 자료가 있는 연도만 적었습니다. 2022년에는 RA-L 연계 투고가 포함되어 있습니다.")
     if miss: notes.append(f"{', '.join(miss)}년은 학회가 열리지 않아 탭이 없습니다.")
     if any(S[str(y)]["source"] == "arXiv" for y in ys): notes.append("공식 PDF를 자동으로 받을 수 없는 연도는 제목이 같은 arXiv 공개본으로 계산해, 전체를 고르게 대표하지 않을 수 있습니다: " + ", ".join(str(y) for y in ys if S[str(y)]["source"] == "arXiv") + "년.")
     for n in notes: r += 1; put(ws, r, 1, n)
@@ -138,4 +158,4 @@ if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     S, C = json.loads((ROOT / "data/stats.json").read_text()), json.loads((ROOT / "data/cycles.json").read_text())
     for v, fd, _, full, _, freq in V:
-        if v in S: build(v, {"ML": "머신러닝", "CV": "컴퓨터비전", "NLP": "자연어처리", "SP": "음성"}[fd], full, freq, S[v], C[v]); print(v, (OUT / f"{v}.xlsx").stat().st_size // 1024, "KB")
+        if v in S: build(v, {"ML": "머신러닝", "CV": "컴퓨터비전", "NLP": "자연어처리", "SP": "음성", "RO": "로봇"}[fd], full, freq, S[v], C[v]); print(v, (OUT / f"{v}.xlsx").stat().st_size // 1024, "KB")

@@ -1,39 +1,43 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI 학회 2026: 논문 지도와 투고 가이드</title><meta name="description" content="머신러닝·비전·자연어·음성 17개 학회의 2026년 논문 지도, 투고 주기, 2022~2026년 논문 포맷 통계"><meta property="og:title" content="AI 학회 2026: 논문 지도와 투고 가이드"><meta property="og:description" content="머신러닝·비전·자연어·음성 17개 학회의 2026년 논문 지도, 투고 주기, 2022~2026년 논문 포맷 통계">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-ko="AI 학회 2026: 논문 지도와 투고 가이드">AI Conferences 2026: paper map and submission guide</title><meta name="description" content="2026 paper map, submission cycles and 2022–2026 paper format statistics for 19 machine learning, vision, NLP, speech and robotics conferences"><meta property="og:title" content="AI Conferences 2026: paper map and submission guide"><meta property="og:description" content="2026 paper map, submission cycles and 2022–2026 paper format statistics for 19 machine learning, vision, NLP, speech and robotics conferences">
+
+<script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');if(l==='ko')document.documentElement.lang='ko'}catch(e){if(/[?&]lang=ko/.test(location.search))document.documentElement.lang='ko'}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0e15'/%3E%3Ccircle cx='11' cy='19' r='5' fill='%23f0a35a'/%3E%3Ccircle cx='21' cy='12' r='4' fill='%23338ced'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css"></head><body>
 <main>
-<header class="hero"><canvas id="hero" aria-label="2026년 논문 지도. 점 하나가 논문 한 편이다."></canvas>
-<div class="in"><p class="eyebrow">머신러닝 · 컴퓨터비전 · 자연어처리 · 음성</p><h1>2026년 AI 학회, 어디에 어떻게 낼까</h1>
-<p class="sub">주요 학회 17곳의 <span id="cnt"></span> 논문을 한 장의 지도로 보고, 언제 투고하고 어떤 분량으로 쓰는지 최근 5년 기록으로 확인하세요.</p>
-<div class="cta"><a class="btn go" href="papers.html">논문 지도 보기</a><a class="btn" href="format.html">포맷 비교하기</a></div></div>
+<header class="hero"><canvas id="hero" aria-label="2026 paper map. Each dot is one paper." data-ko-aria-label="2026년 논문 지도. 점 하나가 논문 한 편이다."></canvas>
+<div class="in"><p class="eyebrow"><span data-l="en">Machine learning · Vision · NLP · Speech · Robotics</span><span data-l="ko" lang="ko">머신러닝 · 컴퓨터비전 · 자연어처리 · 음성 · 로봇</span></p><h1><span data-l="en">Where and how to submit in AI</span><span data-l="ko" lang="ko">2026년 AI 학회, 어디에 어떻게 낼까</span></h1>
+<p class="sub"><span data-l="en">See <span class="cnt"></span> from 2026 on one map, and use five years of records from 19 leading conferences to check when to submit and how long papers run.</span><span data-l="ko" lang="ko">2026년 논문 <span class="cnt"></span>을 한 장의 지도로 보고, 주요 학회 19곳에 언제 투고하고 어떤 분량으로 쓰는지 최근 5년 기록으로 확인하세요.</span></p>
+<div class="cta"><a class="btn go" href="papers.html"><span data-l="en">Open the paper map</span><span data-l="ko" lang="ko">논문 지도 보기</span></a><a class="btn" href="format.html"><span data-l="en">Compare formats</span><span data-l="ko" lang="ko">포맷 비교하기</span></a></div></div>
 <div id="lg"></div><div class="now" id="now" aria-hidden="true"></div></header>
-<section><h2>다가오는 투고 마감</h2><p class="lede">오늘 이후 마감이 공지된 학회를 가까운 순서로 모았습니다.</p><div class="grid" id="next"></div></section>
-<section><h2>세 가지로 살펴보기</h2><p class="lede">논문, 학회, 포맷 중 궁금한 것부터 시작하세요.</p>
-<div class="row"><div class="txt"><h3>2026년 논문을 한 지도에</h3><p>점 하나가 논문 한 편이고, 내용이 비슷할수록 가까이 놓입니다. 학회와 주제로 좁히고, 논문을 고르면 분량과 원문 링크가 나옵니다.</p><a class="btn" href="papers.html">논문 지도 보기</a></div><a class="win dark" href="papers.html" aria-label="논문 지도"><canvas id="m2"></canvas></a></div>
-<div class="row flip"><div class="txt"><h3>논문 한 편의 평균적인 모습</h3><p>본문 단어와 문장, 섹션, 도식, 표가 몇 개쯤인지 학회끼리 비교합니다. 2022년부터 2026년까지 해마다 어떻게 달라졌는지도 볼 수 있습니다.</p><a class="btn" href="format.html">포맷 비교하기</a></div><a class="win" href="format.html" aria-label="포맷 비교"><div class="muted">본문 단어 수, 2026년</div><div id="p1" class="scroll"></div></a></div>
-<div class="row"><div class="txt"><h3>학회별 1년 주기</h3><p>매년 언제쯤 원고를 받고 언제 열리는지, 다섯 해 기록을 한 해 위에 겹쳤습니다.</p><a class="btn" href="calendar.html">일정 보기</a></div><a class="win" href="calendar.html" aria-label="일정"><div id="p2" class="scroll"></div></a></div></section>
-<section><h2>학회로 바로 가기</h2><p class="lede">분야별로 나눈 17개 학회입니다. 숫자는 지도에 담긴 2026년 논문 수입니다.</p><div class="parts" id="parts"></div></section>
+<section><h2><span data-l="en">Next deadlines</span><span data-l="ko" lang="ko">다가오는 투고 마감</span></h2><p class="lede"><span data-l="en">Announced deadlines from today on, nearest first.</span><span data-l="ko" lang="ko">오늘 이후 마감이 공지된 학회를 가까운 순서로 모았습니다.</span></p><div class="grid" id="next"></div></section>
+<section><h2><span data-l="en">Three ways in</span><span data-l="ko" lang="ko">세 가지로 살펴보기</span></h2><p class="lede"><span data-l="en">Start with papers, venues or formats.</span><span data-l="ko" lang="ko">논문, 학회, 포맷 중 궁금한 것부터 시작하세요.</span></p>
+<div class="row"><div class="txt"><h3><span data-l="en">Every 2026 paper on one map</span><span data-l="ko" lang="ko">2026년 논문을 한 지도에</span></h3><p><span data-l="en">Each dot is a paper, and papers with similar content sit close together. Narrow by venue or topic, then pick a paper to see its length and a link to the original.</span><span data-l="ko" lang="ko">점 하나가 논문 한 편이고, 내용이 비슷할수록 가까이 놓입니다. 학회와 주제로 좁히고, 논문을 고르면 분량과 원문 링크가 나옵니다.</span></p><a class="btn" href="papers.html"><span data-l="en">Open the paper map</span><span data-l="ko" lang="ko">논문 지도 보기</span></a></div><a class="win dark" href="papers.html" aria-label="Paper map" data-ko-aria-label="논문 지도"><canvas id="m2"></canvas></a></div>
+<div class="row flip"><div class="txt"><h3><span data-l="en">What a typical paper looks like</span><span data-l="ko" lang="ko">논문 한 편의 평균적인 모습</span></h3><p><span data-l="en">Compare venues on words, sentences, sections, figures, tables and appendices, and see how each has changed from 2022 to 2026.</span><span data-l="ko" lang="ko">본문 단어와 문장, 섹션, 도식, 표, 부록이 어느 정도인지 학회끼리 비교합니다. 2022년부터 2026년까지 해마다 어떻게 달라졌는지도 볼 수 있습니다.</span></p><a class="btn" href="format.html"><span data-l="en">Compare formats</span><span data-l="ko" lang="ko">포맷 비교하기</span></a></div><a class="win" href="format.html" aria-label="Format comparison" data-ko-aria-label="포맷 비교"><div class="muted"><span data-l="en">Main-text words, 2026</span><span data-l="ko" lang="ko">본문 단어 수, 2026년</span></div><div id="p1" class="scroll"></div></a></div>
+<div class="row"><div class="txt"><h3><span data-l="en">Each venue’s yearly cycle</span><span data-l="ko" lang="ko">학회별 1년 주기</span></h3><p><span data-l="en">Five years laid over a single calendar, so you can see when each venue usually takes papers and when it meets.</span><span data-l="ko" lang="ko">매년 언제쯤 원고를 받고 언제 열리는지, 다섯 해 기록을 한 해 위에 겹쳤습니다.</span></p><a class="btn" href="calendar.html"><span data-l="en">Open the calendar</span><span data-l="ko" lang="ko">일정 보기</span></a></div><a class="win" href="calendar.html" aria-label="Calendar" data-ko-aria-label="일정"><div id="p2" class="scroll"></div></a></div></section>
+<section><h2><span data-l="en">Go to a venue</span><span data-l="ko" lang="ko">학회로 바로 가기</span></h2><p class="lede"><span data-l="en">19 venues by field. The number is how many 2026 papers are on the map.</span><span data-l="ko" lang="ko">분야별로 나눈 19개 학회입니다. 숫자는 지도에 담긴 2026년 논문 수입니다.</span></p><div class="parts" id="parts"></div></section>
 </main>
 <script type="module">
-import {$,el,site,chrome,PaperMap,loadMap,topicLabels,mapLegend,rangeChart,yearStrip,stripLegend,MAPC,md,range} from './app.js';
+import {$,el,t,KO,site,chrome,PaperMap,loadMap,topicLabels,mapLegend,rangeChart,yearStrip,stripLegend,ymd,range,papers} from './app.js';
 chrome(true);
 const S=await site(), N=v=>S.stats[v]?.[2026]?.used||0, tot=S.order.reduce((a,v)=>a+N(v),0);
-$('#cnt').textContent=tot.toLocaleString()+'편';
+document.querySelectorAll('.cnt').forEach(e=>e.textContent=papers(tot));
 $('#lg').append(mapLegend(S));
 const today=new Date().toISOString().slice(0,10), nx=[];
 for(const v of S.order)for(const e of S.cycles[v].editions)for(const d of e.deadlines)if(d.date>=today)nx.push({v,e,d});
 nx.sort((a,b)=>a.d.date<b.d.date?-1:1);
-const note=n=>/commit/i.test(n)?'ARR 심사 논문 제출(commitment)':/ARR/.test(n)?'ARR 투고':/first/i.test(n)?'1차':/second/i.test(n)?'2차':'논문 마감';
-$('#next').append(...(nx.length?nx.slice(0,8).map(({v,e,d})=>el('a',{class:'card',href:'venues.html#'+v,style:'text-decoration:none;color:inherit'},el('h3',{},`${v} ${e.year}`),el('div',{style:'font-size:22px;font-weight:680'},`${d.date.slice(0,4)}년 ${md(d.date)}`),el('div',{class:'muted'},`${note(d.note)} · ${Math.round((new Date(d.date)-new Date(today))/864e5)}일 남음`),el('div',{class:'muted'},`개최 ${range(e.start,e.end)}, ${e.place}`))):[el('p',{class:'muted'},'공지된 다음 마감이 없습니다.')]));
-$('#p1').append(rangeChart(['NeurIPS','ICML','ICLR','CVPR','ECCV','ACL','EMNLP','INTERSPEECH'].filter(N).map(v=>({name:v,m:S.stats[v][2026].metrics.words})),'words'));
-$('#p2').append(yearStrip(['NeurIPS','ICML','ICLR','CVPR','ACL','INTERSPEECH'].map(v=>({name:v,ed:S.cycles[v].editions.filter(e=>e.year<=2026)}))),stripLegend());
-$('#parts').append(...S.fields.map(([k,n])=>el('div',{class:'card'},el('h3',{},n),el('div',{class:'pills'},S.order.filter(v=>S.cycles[v].field===k).map(v=>el('a',{class:'pill',href:'venues.html#'+v},v,el('small',{},N(v)?N(v).toLocaleString():'26년 없음')))))));
+const note=n=>/commit/i.test(n)?t('ARR commitment','ARR 심사 논문 제출(commitment)'):/ARR/.test(n)?t('ARR submission','ARR 투고'):/first/i.test(n)?t('Round 1','1차'):/second/i.test(n)?t('Round 2','2차'):t('Paper deadline','논문 마감');
+const left=d=>{const n=Math.round((new Date(d)-new Date(today))/864e5);return n?t(`${n} day${n===1?'':'s'} left`,`${n}일 남음`):t('Today','오늘')};
+$('#next').append(...(nx.length?nx.slice(0,8).map(({v,e,d})=>el('a',{class:'card',href:'venues.html#'+v,style:'text-decoration:none;color:inherit'},el('h3',{},`${v} ${e.year}`),el('div',{style:'font-size:22px;font-weight:680'},ymd(d.date)),el('div',{class:'muted'},`${note(d.note)} · ${left(d.date)}`),el('div',{class:'muted'},t('Conference ','개최 ')+`${range(e.start,e.end)}, ${e.place}`))):[el('p',{class:'muted'},t('No upcoming deadlines announced.','공지된 다음 마감이 없습니다.'))]));
+$('#p1').append(rangeChart(['NeurIPS','ICML','ICLR','CVPR','ECCV','ACL','EMNLP','INTERSPEECH','RSS'].filter(N).map(v=>({name:v,m:S.stats[v][2026].metrics.words})),'words'));
+$('#p2').append(yearStrip(['NeurIPS','ICML','ICLR','CVPR','ACL','INTERSPEECH','RSS'].map(v=>({name:v,ed:S.cycles[v].editions.filter(e=>e.year<=2026)}))),stripLegend());
+$('#parts').append(...S.fields.map(([k,n])=>el('div',{class:'card'},el('h3',{},n),el('div',{class:'pills'},S.order.filter(v=>S.cycles[v].field===k).map(v=>el('a',{class:'pill',href:'venues.html#'+v},v,el('small',{},N(v)?N(v).toLocaleString():t('not in 2026','26년 없음'))))))));
 const d=await loadMap(), labs=topicLabels(d,S);
 const wide=()=>innerWidth>860, h=new PaperMap($('#hero'),d,S); h.ox=wide()?.68:.5; h.k=wide()?1.12:1.3; h.draw();
 new PaperMap($('#m2'),d,S).draw();
 // 주제를 하나씩 비춘다. 움직임을 줄이도록 설정한 기기에서는 멈춘 화면을 보여 준다.
-let i=0; const show=()=>{const l=labs[i++%Math.min(labs.length,14)]; h.on=Uint8Array.from(d.t,t=>t===l.id?1:0); h.draw(); const c={}; d.t.forEach((t,j)=>{if(t===l.id){const v=S.order[d.v[j]];c[v]=(c[v]||0)+1}}); const top=Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([v,n])=>`${v} ${n.toLocaleString()}편`).join(' · '); $('#now').replaceChildren(el('p',{class:'k'},'지금 비추는 주제'),el('b',{},l.t),el('p',{},`${l.n.toLocaleString()}편 · ${top}`));};
+let i=0; const show=()=>{const l=labs[i++%Math.min(labs.length,16)]; h.on=Uint8Array.from(d.t,q=>q===l.id?1:0); h.draw(); const c={}; d.t.forEach((q,j)=>{if(q===l.id){const v=S.order[d.v[j]];c[v]=(c[v]||0)+1}}); const top=Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([v,n])=>`${v} ${n.toLocaleString()}`).join(' · '); $('#now').replaceChildren(el('p',{class:'k'},t('Topic in view','지금 비추는 주제')),el('b',{},l.t),el('p',{},`${papers(l.n)} · ${top}`));};
 show(); if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{if(!document.hidden)show()},4200);
-</script></body></html>
+</script>
+</body></html>

@@ -1,41 +1,73 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>학회별 정보 | AI 학회 2026</title><meta name="description" content="17개 AI 학회의 투고 주기, 채택률, 2022~2026년 논문 포맷 통계"><meta property="og:title" content="학회별 정보 | AI 학회 2026"><meta property="og:description" content="17개 AI 학회의 투고 주기, 채택률, 2022~2026년 논문 포맷 통계">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-ko="학회별 정보 | AI 학회 2026">Venues | AI Conferences 2026</title>
+<script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');if(l==='ko')document.documentElement.lang='ko'}catch(e){if(/[?&]lang=ko/.test(location.search))document.documentElement.lang='ko'}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0e15'/%3E%3Ccircle cx='11' cy='19' r='5' fill='%23f0a35a'/%3E%3Ccircle cx='21' cy='12' r='4' fill='%23338ced'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css"></head><body>
 <main class="wrap"><div class="pills" id="pick"></div><div id="body"></div></main>
 <script type="module">
-import {$,el,site,chrome,yearChart,yearStrip,stripLegend,ML,fmt,pct,YRS,md,range,sectionChart,RF,ruleList} from './app.js';
-chrome();const S=await site();
-function show(){const v=S.order.includes(decodeURIComponent(location.hash.slice(1)))?decodeURIComponent(location.hash.slice(1)):S.order[0],c=S.cycles[v],st=S.stats[v]||{};document.title=`${v} | AI 학회 2026`;
+import {$,el,t,KO,TITLE,site,chrome,yearChart,yearStrip,stripLegend,ML,fmt,pct,YRS,ymd,yr,month,papers,range,dist,sectionChart,RF,ruleList,PaperMap,loadMap,loadPapers,tip,MAPC} from './app.js';
+chrome();const S=await site(),MD=loadMap(),TN=Object.fromEntries(S.topics.map(x=>[x.id,x.name]));let P=null,PM=null;
+const card=(l,v,d)=>el('div',{class:'card tile'},el('div',{class:'l'},l),el('div',{class:'v'},v),el('div',{class:'d'},d||''));
+const half=x=>x?t(`Middle half ${fmt(x.p25)}–${fmt(x.p75)}`,`절반이 ${fmt(x.p25)}~${fmt(x.p75)}`):'';
+const H2=(x,id)=>el('h2',{style:'margin-top:52px',id},x),H3=x=>el('h3',{style:'font-size:16px'},x);
+const yearPills=(box,ys,y,go)=>$(box).replaceChildren(...ys.map(q=>el('button',{class:'pill','aria-pressed':q===y?'true':'false',onclick:()=>go(q)},yr(q))));
+const arx=(l)=>l.source==='arXiv'?t(' (arXiv versions)',' (arXiv 공개본 기준)'):'';
+
+/* 지도: 캔버스 하나를 만들어 두고 학회를 옮길 때마다 비추는 논문만 바꾼다 */
+const mapBox=el('div',{class:'vmap'},el('div',{class:'mapw'},el('canvas',{id:'vm','aria-label':t('Paper map. Papers of this venue are highlighted.','논문 지도. 이 학회의 논문을 강조했다.')}),el('div',{class:'z'},el('button',{'aria-label':t('Zoom in','확대'),onclick:()=>PM?.zoom(1.6)},'+'),el('button',{'aria-label':t('Zoom out','축소'),onclick:()=>PM?.zoom(1/1.6)},'−'))),el('div',{class:'side'},el('div',{id:'vp'}),el('div',{class:'pills',id:'vt'})));
+async function venueMap(v){const d=await MD,vi=S.order.indexOf(v);if(cur!==v)return;
+ if(!PM)PM=new PaperMap($('canvas',mapBox),d,S,{interactive:true,embed:true,onHover:(e,i)=>{if(!P&&!venueMap.q)venueMap.q=loadPapers().then(p=>P=p);i<0||!P?tip():tip(e,P[i][0],[TN[S.topics[d.t[i]].id]])},onPick:async i=>{P=P||await loadPapers();PM.sel=i;PM.draw();$('#vp',mapBox).replaceChildren(el('div',{class:'muted'},S.topics[d.t[i]].name),el('h3',{style:'font-size:17px'},P[i][0]),el('p',{class:'muted'},`${ML.body_pages} ${fmt(P[i][3])} · ${ML.words} ${fmt(P[i][4])}`),el('a',{class:'btn',style:'padding:7px 16px',href:'https://'+P[i][1],target:'_blank',rel:'noopener'},t('Original page','원문 페이지')))}});
+ const c=new Map();let n=0;for(let i=0;i<d.n;i++)if(d.v[i]===vi){n++;c.set(d.t[i],(c.get(d.t[i])||0)+1)}
+ const top=[...c].sort((a,b)=>b[1]-a[1]).slice(0,10);let sel=null;
+ const med=k=>{const x=[],y=[];for(let i=0;i<d.n;i++)if(d.v[i]===vi&&d.t[i]===k){x.push(d.x[i]);y.push(d.y[i])}const m=a=>a.sort((p,q)=>p-q)[a.length>>1];return{t:S.topics[k].name,x:m(x),y:m(y)}};
+ PM.labels=top.filter(([k])=>S.topics[k].id!=='etc').slice(0,6).map(([k])=>med(k));PM.sel=-1;PM.k=1;PM.cx=PM.cy=.5;
+ const draw=()=>{PM.on=new Uint8Array(d.n);for(let i=0;i<d.n;i++)if(d.v[i]===vi&&(sel===null||d.t[i]===sel))PM.on[i]=1;PM.draw();
+  $('#vt',mapBox).replaceChildren(...top.map(([k,m])=>el('button',{class:'pill','aria-pressed':k===sel?'true':'false',onclick:()=>{sel=k===sel?null:k;draw()}},S.topics[k].name,el('small',{},m.toLocaleString()))))};
+ $('#vp',mapBox).replaceChildren(el('p',{style:'margin:0 0 4px;font-size:27px;font-weight:680;line-height:1.25'},papers(n)),el('p',{class:'muted',style:'margin:0 0 6px'},t('Largest topics at this venue. Choose one to light up only those papers, or click a dot to open a paper.','이 학회에서 논문이 많은 주제입니다. 주제를 누르면 그 논문만 켜지고, 점을 누르면 논문이 열립니다.')));draw()}
+let cur;
+function show(){const h=decodeURIComponent(location.hash.slice(1)),v=S.order.includes(h)?h:S.order[0],c=S.cycles[v],st=S.stats[v]||{};cur=v;document.title=`${v} | ${TITLE}`;
  $('#pick').replaceChildren(...S.fields.flatMap(([k,n])=>[el('span',{class:'muted',style:'align-self:center;margin:0 2px 0 8px'},n),...S.order.filter(x=>S.cycles[x].field===k).map(x=>el('a',{class:'pill',href:'#'+x,'aria-current':x===v?'page':null},x))]));
  const ys=YRS.filter(y=>st[y]),ly=ys.at(-1),L=st[ly],m=L.metrics,B=$('#body');
  const ed=c.editions,past=ed.filter(e=>e.year<=2026),nx=ed.find(e=>e.year===2027);
  const mode=o=>{const q=Object.entries(o||{}).sort((a,b)=>b[1]-a[1])[0];return q?+q[0]:null};
- const mon=a=>{const q=[...new Set(a.map(s=>+s.slice(5,7)))];return q.sort((x,y)=>a.filter(s=>+s.slice(5,7)===y).length-a.filter(s=>+s.slice(5,7)===x).length).slice(0,2).sort((x,y)=>x-y).map(x=>x+'월').join('·')};
- B.replaceChildren(el('h1',{style:'margin-top:30px'},v),el('p',{class:'lede'},`${c.full}. ${c.freq==='매년'?'매년':c.freq} 열립니다. 최근 다섯 해에는 주로 ${mon(past.map(e=>e.submit))}에 원고를 받아 ${mon(past.map(e=>e.start))}에 개최했습니다.`),
- nx?el('p',{class:'note'},`다음 회차는 2027년 ${range(nx.start,nx.end)} ${nx.place}입니다. 투고 마감은 ${nx.submit.slice(0,4)}년 ${md(nx.submit)}입니다.`):null,
- el('h2',{style:'margin-top:40px'},'투고와 개최'),el('div',{class:'card'},el('div',{class:'scroll'},yearStrip([{name:v,ed:past}])),stripLegend()),
- el('div',{class:'scroll',style:'margin-top:14px'},el('table',{},el('thead',{},el('tr',{},['회차','초록 마감','논문 마감','개최','장소','투고','채택','채택률'].map((t,i)=>el('th',{class:i&&i<5?'tl':''},t)))),el('tbody',{},ed.map(e=>el('tr',{},el('td',{},el('a',{href:e.link,rel:'noopener',target:'_blank'},String(e.year))),el('td',{class:'tl'},e.abstract||'–'),el('td',{class:'tl'},e.submit),el('td',{class:'tl'},range(e.start,e.end)),el('td',{class:'w'},e.place),el('td',{},e.submitted?.toLocaleString()??'–'),el('td',{},e.accepted?.toLocaleString()??'–'),el('td',{},pct(e.rate))))))),
+ const mon=a=>{const q=[...new Set(a.map(s=>+s.slice(5,7)))];return q.sort((x,y)=>a.filter(s=>+s.slice(5,7)===y).length-a.filter(s=>+s.slice(5,7)===x).length).slice(0,2).sort((x,y)=>x-y).map(month).join(t(' or ','·'))};
+ B.replaceChildren(...[el('h1',{style:'margin-top:30px'},v),el('p',{class:'lede'},t(`${c.full}. Held ${c.freqName}. In the last five years papers were mostly due in ${mon(past.map(e=>e.submit))} and the conference took place in ${mon(past.map(e=>e.start))}.`,`${c.full}. ${c.freqName} 열립니다. 최근 다섯 해에는 주로 ${mon(past.map(e=>e.submit))}에 원고를 받아 ${mon(past.map(e=>e.start))}에 개최했습니다.`)),
+ nx?el('p',{class:'note'},((closed)=>t(`Next edition: ${range(nx.start,nx.end)}, 2027, ${nx.place}. Submission deadline: ${ymd(nx.submit)}${closed?' (closed)':''}.`,`다음 회차는 2027년 ${range(nx.start,nx.end)} ${nx.place}입니다. 투고 마감은 ${ymd(nx.submit)}${closed?'로, 이미 지났습니다':'입니다'}.`))(nx.submit<new Date().toISOString().slice(0,10))):null,
+ el('div',{style:'display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-top:40px'},el('h2',{},t(`${v} on the 2026 paper map`,`2026년 논문 지도에서 본 ${v}`)),st[2026]?el('a',{href:'papers.html#v='+v},t('Search these papers','이 논문들 검색하기')):null),
+ st[2026]?mapBox:el('p',{class:'note'},t(`${v} was not held in 2026, so it has no papers on this map. The latest edition with data is ${ly}.`,`${v}는 2026년에 열리지 않아 지도에 논문이 없습니다. 자료가 있는 가장 최근 회차는 ${ly}년입니다.`)),
+ st[2026]?el('p',{class:'muted'},t('Lit dots are this venue’s papers and grey dots are all other venues. Drag to move, and use the buttons (or Ctrl/⌘ + wheel) to zoom.','밝은 점이 이 학회의 논문이고, 회색 점은 다른 학회의 논문입니다. 끌어서 움직이고, 버튼이나 Ctrl/⌘+휠로 확대합니다.')):null,
+ H2(t('Submission and conference dates','투고와 개최')),el('div',{class:'card'},el('div',{class:'scroll'},yearStrip([{name:v,ed:past}])),stripLegend()),
+ el('div',{class:'scroll',style:'margin-top:14px'},el('table',{},el('thead',{},el('tr',{},[t('Edition','회차'),t('Abstract due','초록 마감'),t('Paper due','논문 마감'),t('Conference','개최'),t('Place','장소'),t('Submitted','투고'),t('Accepted','채택'),t('Rate','채택률')].map((x,i)=>el('th',{class:i&&i<5?'tl':''},x)))),el('tbody',{},ed.map(e=>el('tr',{},el('td',{},el('a',{href:e.link,rel:'noopener',target:'_blank'},String(e.year))),el('td',{class:'tl'},e.abstract||'–'),el('td',{class:'tl'},e.submit),el('td',{class:'tl'},range(e.start,e.end)),el('td',{class:'w'},e.place),el('td',{},e.submitted?.toLocaleString()??'–'),el('td',{},e.accepted?.toLocaleString()??'–'),el('td',{},pct(e.rate))))))),
  ...rules(S.rules?.[v]),
- el('h2',{style:'margin-top:52px'},`${ly}년 논문 한 편의 모습`),el('p',{class:'muted'},`${L.used.toLocaleString()}편의 중앙값${L.source==='arXiv'?' (arXiv 공개본 기준)':''}`),
- el('div',{class:'tiles'},['words','sentences','sections','figures','tables','refs'].map(k=>el('div',{class:'card tile'},el('div',{class:'l'},ML[k]),el('div',{class:'v'},fmt(m[k]?.median)),el('div',{class:'d'},m[k]?`절반이 ${fmt(m[k].p25)}~${fmt(m[k].p75)}`:''))),el('div',{class:'card tile'},el('div',{class:'l'},'가장 흔한 본문 쪽수'),el('div',{class:'v'},fmt(mode(L.hist.body_pages))),el('div',{class:'d'},'참고문헌 앞까지'))),
- el('h2',{style:'margin-top:52px',id:'sec'},'섹션 구성'),el('div',{class:'bar'},el('div',{class:'pills',id:'sy'})),el('div',{id:'sb'}),
- el('h2',{style:'margin-top:52px'},'2022~2026년 변화'),el('p',{class:'muted'},'점은 중앙값, 옅은 막대는 가운데 절반의 범위입니다.'+(ys.length<5?` ${YRS.filter(y=>!st[y]).join('·')}년은 열리지 않았거나 자료가 없습니다.`:'')),
- el('div',{class:'grid'},S.metrics.map(k=>el('div',{class:'card'},el('h3',{style:'font-size:16px'},ML[k]),yearChart(st,k)))),
- el('details',{},el('summary',{},'표로 보기'),el('div',{class:'scroll'},el('table',{},el('thead',{},el('tr',{},el('th',{},'중앙값'),ys.map(y=>el('th',{},y+'년')))),el('tbody',{},S.metrics.map(k=>el('tr',{},el('td',{},ML[k]),ys.map(y=>el('td',{},fmt(st[y].metrics[k]?.median))))),el('tr',{},el('td',{},'집계한 논문'),ys.map(y=>el('td',{},st[y].used.toLocaleString()))))))),
- el('h2',{style:'margin-top:52px'},'세부 주제별 포맷'),el('div',{class:'bar'},el('div',{class:'pills',id:'ty'})),el('div',{class:'scroll',id:'tt'}));
- const topic=y=>{$('#ty').replaceChildren(...ys.map(q=>el('button',{class:'pill','aria-pressed':q===y?'true':'false',onclick:()=>topic(q)},q+'년')));const T=st[y].topics,nm=Object.fromEntries(S.topics.map(t=>[t.id,t.ko])),K=['body_pages','words','sentences','sections','figures','tables','refs'];
-  $('#tt').replaceChildren(el('table',{},el('thead',{},el('tr',{},el('th',{},'주제'),el('th',{},'논문'),K.map(k=>el('th',{},ML[k])))),el('tbody',{},Object.entries(T).map(([id,t])=>el('tr',{class:t.n<10?'low':''},el('td',{},y===2026&&id!=='etc'?el('a',{href:`papers.html#v=${v}&t=${id}`},nm[id]):nm[id]),el('td',{},t.n.toLocaleString()),K.map(k=>el('td',{},fmt(t[k]))))))),el('p',{class:'muted'},'각 칸은 중앙값입니다. 10편이 안 되는 주제는 흐리게 표시했으니 참고만 하세요.'))};topic(ly);
- const N=Object.fromEntries(S.sectypes),sec=y=>{const c=st[y].secs;$('#sy').replaceChildren(...ys.map(q=>el('button',{class:'pill','aria-pressed':q===y?'true':'false',onclick:()=>sec(q)},q+'년')));
-  if(!c){$('#sb').replaceChildren(el('p',{class:'muted'},'섹션 제목을 읽을 수 있는 논문이 없습니다.'));return}
-  $('#sb').replaceChildren(el('p',{class:'lede',style:'margin-bottom:16px'},`섹션은 평균 ${c.count_mean}개이고, 섹션 하나에 평균 ${c.per_section.toLocaleString()}단어를 씁니다.`),
-   el('div',{class:'card'},el('h3',{style:'font-size:16px'},'섹션별 평균 단어 수'),el('div',{class:'scroll'},sectionChart(c,N)),el('p',{class:'muted',style:'margin:10px 0 0'},'위에서부터 논문에 나오는 순서입니다. 평균은 그 섹션이 있는 논문만으로 계산했고, 절반이 안 되는 논문에만 있는 섹션은 옅게 표시했습니다.')),
-   el('h3',{style:'margin-top:26px'},'자주 쓰는 순서'),el('ol',{class:'rules'},c.orders.map(([o,p])=>el('li',{},o.map(k=>N[k]).join(' → '),' ',el('span',{class:'tag'},Math.round(p*100)+'%')))),
-   el('details',{},el('summary',{},'표로 보기'),el('div',{class:'scroll'},el('table',{},el('thead',{},el('tr',{},['섹션','있는 논문','평균 단어','중앙값','본문 비중','자주 쓰는 제목'].map((t,i)=>el('th',{class:i===5?'tl':''},t)))),el('tbody',{},[...c.types].sort((a,b)=>a.pos-b.pos).map(t=>el('tr',{class:t.share*c.n<10?'low':''},el('td',{},N[t.id]),el('td',{},Math.round(t.share*100)+'%'),el('td',{},t.mean.toLocaleString()),el('td',{},t.median.toLocaleString()),el('td',{},pct(t.frac)),el('td',{class:'w'},t.names.join(', ')))))))))};sec(ly);}
+ H2(t(`What a ${ly} paper looks like`,`${ly}년 논문 한 편의 모습`)),el('p',{class:'muted'},t(`Median of ${papers(L.used)}`,`${papers(L.used)}의 중앙값`)+arx(L)),
+ el('div',{class:'tiles'},['words','sentences','sections','figures','tables','refs'].map(k=>card(ML[k],fmt(m[k]?.median),half(m[k]))),card(t('Most common main-text pages','가장 흔한 본문 쪽수'),fmt(mode(L.hist.body_pages)),t('Up to the references','참고문헌 앞까지'))),
+ H2(t('Appendix','부록'),'app'),el('div',{class:'bar'},el('div',{class:'pills',id:'ay'})),el('div',{id:'ab'}),
+ H2(t('Section structure','섹션 구성'),'sec'),el('div',{class:'bar'},el('div',{class:'pills',id:'sy'})),el('div',{id:'sb'}),
+ H2(t('Change from 2022 to 2026','2022~2026년 변화')),el('p',{class:'muted'},t('Dots are medians and pale bars cover the middle half.','점은 중앙값, 옅은 막대는 가운데 절반의 범위입니다.')+(ys.length<5?t(` No data for ${YRS.filter(y=>!st[y]).join(', ')} (not held or not available).`,` ${YRS.filter(y=>!st[y]).join('·')}년은 열리지 않았거나 자료가 없습니다.`):'')),
+ el('div',{class:'grid'},S.metrics.map(k=>el('div',{class:'card'},H3(ML[k]),yearChart(st,k)))),
+ el('details',{},el('summary',{},t('Show as table','표로 보기')),el('div',{class:'scroll'},el('table',{},el('thead',{},el('tr',{},el('th',{},t('Median','중앙값')),ys.map(y=>el('th',{},yr(y))))),el('tbody',{},S.metrics.map(k=>el('tr',{},el('td',{},ML[k]),ys.map(y=>el('td',{},fmt(st[y].metrics[k]?.median))))),el('tr',{},el('td',{},t('Papers measured','집계한 논문')),ys.map(y=>el('td',{},st[y].used.toLocaleString()))))))),
+ H2(t('Format by topic','세부 주제별 포맷')),el('div',{class:'bar'},el('div',{class:'pills',id:'ty'})),el('div',{class:'scroll',id:'tt'})].filter(Boolean));
+ if(st[2026])venueMap(v);
+ const topic=y=>{yearPills('#ty',ys,y,topic);const T=st[y].topics,K=['body_pages','words','sentences','sections','figures','tables','refs'];
+  $('#tt').replaceChildren(el('table',{},el('thead',{},el('tr',{},el('th',{},t('Topic','주제')),el('th',{},t('Papers','논문')),K.map(k=>el('th',{},ML[k])),el('th',{},ML.app_pages))),el('tbody',{},Object.entries(T).map(([id,x])=>el('tr',{class:x.n<10?'low':''},el('td',{},y===2026&&id!=='etc'?el('a',{href:`papers.html#v=${v}&t=${id}`},TN[id]):TN[id]),el('td',{},x.n.toLocaleString()),K.map(k=>el('td',{},fmt(x[k]))),el('td',{},x.an>=5?fmt(x.app_pages):'–'))))),el('p',{class:'muted'},t('Cells are medians. Topics with fewer than 10 papers are dimmed, so read them as a rough guide. Appendix pages count only papers that have an appendix.','각 칸은 중앙값입니다. 10편이 안 되는 주제는 흐리게 표시했으니 참고만 하세요. 부록 쪽수는 부록이 있는 논문만의 값입니다.')))};topic(ly);
+ const app=y=>{yearPills('#ay',ys,y,app);const a=st[y].app,sep=(S.supp[v]||[]).includes(y)&&st[y].source!=='arXiv',few=a.n<10;
+  $('#ab').replaceChildren(...[sep?el('p',{class:'note'},t(`In ${y}, ${v} published supplementary material as separate files, so it is not in the paper PDFs we measured. The numbers below cover only appendices left inside the paper.`,`${y}년 ${v}는 부록(보충 자료)을 논문과 따로 공개해, 분석한 PDF에는 들어 있지 않습니다. 아래 수치는 논문 안에 남아 있는 부록만 센 것입니다.`)):null,
+   el('p',{class:'lede',style:'margin-bottom:0'},t(`${Math.round(a.share*100)}% of papers (${a.n.toLocaleString()} of ${st[y].used.toLocaleString()}) have an appendix in the PDF.`,`논문의 ${Math.round(a.share*100)}%(${st[y].used.toLocaleString()}편 중 ${a.n.toLocaleString()}편)가 PDF 안에 부록을 붙였습니다.`)+arx(st[y])),
+   few?el('p',{class:'muted'},t('Too few to summarise.','수가 적어 통계를 내지 않았습니다.')):el('div',{class:'tiles'},S.app_metrics.map(k=>card(ML[k],fmt(a.metrics[k]?.median),half(a.metrics[k])))),
+   few?null:el('p',{class:'muted'},t('Medians of papers that have an appendix.','부록이 있는 논문만의 중앙값입니다.')),
+   ys.filter(q=>st[q].app.n>=10).length>1?el('div',{class:'grid',style:'margin-top:16px'},['app_pages','app_sections','app_figures','app_tables'].map(k=>el('div',{class:'card'},H3(ML[k]),yearChart(st,k)))):null,
+   el('details',{},el('summary',{},t('Show as table','표로 보기')),el('div',{class:'scroll'},el('table',{},el('thead',{},el('tr',{},el('th',{},t('Median','중앙값')),ys.map(q=>el('th',{},yr(q))))),el('tbody',{},el('tr',{},el('td',{},t('Papers with an appendix','부록이 있는 논문')),ys.map(q=>el('td',{},Math.round(st[q].app.share*100)+'%'))),S.app_metrics.map(k=>el('tr',{},el('td',{},ML[k]),ys.map(q=>el('td',{},fmt(dist(st[q],k)?.median)))))))))].filter(Boolean))};app(ly);
+ const N=Object.fromEntries(S.sectypes),sec=y=>{const c=st[y].secs;yearPills('#sy',ys,y,sec);
+  if(!c){$('#sb').replaceChildren(el('p',{class:'muted'},t('No papers with readable section titles.','섹션 제목을 읽을 수 있는 논문이 없습니다.')));return}
+  $('#sb').replaceChildren(el('p',{class:'lede',style:'margin-bottom:16px'},t(`Papers have ${c.count_mean} sections on average, with ${c.per_section.toLocaleString()} words each.`,`섹션은 평균 ${c.count_mean}개이고, 섹션 하나에 평균 ${c.per_section.toLocaleString()}단어를 씁니다.`)),
+   el('div',{class:'card'},H3(t('Mean words per section','섹션별 평균 단어 수')),el('div',{class:'scroll'},sectionChart(c,N)),el('p',{class:'muted',style:'margin:10px 0 0'},t('Top to bottom follows the order in papers. Means use only papers with that section. Sections found in fewer than half of papers are paler.','위에서부터 논문에 나오는 순서입니다. 평균은 그 섹션이 있는 논문만으로 계산했고, 절반이 안 되는 논문에만 있는 섹션은 옅게 표시했습니다.'))),
+   el('h3',{style:'margin-top:26px'},t('Common orders','자주 쓰는 순서')),el('ol',{class:'rules'},c.orders.map(([o,p])=>el('li',{},o.map(k=>N[k]).join(' → '),' ',el('span',{class:'tag'},Math.round(p*100)+'%')))),
+   el('details',{},el('summary',{},t('Show as table','표로 보기')),el('div',{class:'scroll'},el('table',{},el('thead',{},el('tr',{},[t('Section','섹션'),t('In papers','있는 논문'),t('Mean words','평균 단어'),t('Median','중앙값'),t('Share of text','본문 비중'),t('Common titles','자주 쓰는 제목')].map((x,i)=>el('th',{class:i===5?'tl':''},x)))),el('tbody',{},[...c.types].sort((a,b)=>a.pos-b.pos).map(x=>el('tr',{class:x.share*c.n<10?'low':''},el('td',{},N[x.id]),el('td',{},Math.round(x.share*100)+'%'),el('td',{},x.mean.toLocaleString()),el('td',{},x.median.toLocaleString()),el('td',{},pct(x.frac)),el('td',{class:'w'},x.names.join(', '))))))))) };sec(ly);}
 function rules(r){if(!r)return[];const n=Object.entries(r.fields).filter(([k,a])=>RF[k]&&a.length);
- return[el('h2',{style:'margin-top:52px',id:'rules'},r.edition===2027?'2027년 투고 규칙':`투고 규칙 (${r.edition}년 기준)`),el('p',{class:'muted'},`${r.status} · ${r.checked} 확인. 투고 전에 출처의 최신 공지를 다시 확인하세요.`),
- el('div',{class:'card'},el('h3',{style:'font-size:16px'},'먼저 볼 것'),el('ul',{class:'rules'},r.summary.map(t=>el('li',{},t)))),
+ return[H2(r.edition===2027?t('2027 submission rules','2027년 투고 규칙'):t(`Submission rules (from ${r.edition})`,`투고 규칙 (${r.edition}년 기준)`),'rules'),el('p',{class:'muted'},t(`${r.status} · checked ${r.checked}. Check the latest official notice at the source before you submit.`,`${r.status} · ${r.checked} 확인. 투고 전에 출처의 최신 공지를 다시 확인하세요.`)),
+ el('div',{class:'card'},H3(t('Read first','먼저 볼 것')),el('ul',{class:'rules'},r.summary.map(x=>el('li',{},x)))),
  ...Object.keys(RF).filter(k=>n.some(x=>x[0]===k)).map(k=>el('details',{class:'rf',open:['page_limit','author_limits','reviewer_duty'].includes(k)?'':null},el('summary',{},RF[k]),ruleList(r.fields[k])))]}
 addEventListener('hashchange',()=>{show();scrollTo(0,0)});show();
-</script></body></html>
+</script>
+</body></html>

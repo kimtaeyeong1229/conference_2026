@@ -168,26 +168,34 @@ def aaai(year):
     return [x for x in r if (x["pages"] or 9) >= 6]
 
 
+ICASSP_DAY = {2022: "2022-05-23", 2023: "2023-06-04", 2024: "2024-04-14", 2025: "2025-04-06", 2026: "2026-05-03"}
+
+
 def icassp(year):
-    # container-title 필터는 쉼표가 든 학회명을 받지 못해, 관련도순 결과에서 DOI 접두어로 고른다.
-    pre, out = None, {}
-    for off in range(0, 9000, 1000):
-        q = urllib.parse.urlencode({
-            "query.container-title": f"ICASSP {year} - {year} IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
-            "filter": f"prefix:10.1109,type:proceedings-article,from-pub-date:{year}-03,until-pub-date:{year}-07",
-            "rows": 1000, "offset": off, "select": "DOI,title,page"})
-        items = json.loads(get("https://api.crossref.org/works?" + q))["message"]["items"]
-        pre = pre or next(x["DOI"].lower().rsplit(".", 1)[0] for x in items if "/icassp" in x["DOI"].lower())
-        hit = [x for x in items if x["DOI"].lower().startswith(pre) and x.get("title")]
-        for x in hit:
-            pg = re.match(r"^(\d+)-(\d+)$", x.get("page") or "")
-            n = int(pg[2]) - int(pg[1]) + 1 if pg else None
-            if (n or 5) >= 4:
-                out[x["DOI"]] = dict(title=clean(x["title"][0]), url="https://doi.org/" + x["DOI"], pdf=None, pages=n)
-        if not hit:
-            break
-        time.sleep(1)
-    return list(out.values())
+    # 학회명에 쉼표가 있어 container-title 필터를 쓸 수 없고 관련도순 결과는 일부를 빠뜨린다 → 논문집 발행일로 전부 받아 DOI 로 고른다.
+    d = ICASSP_DAY[year]
+    r = crossref(f"prefix:10.1109,type:proceedings-article,from-pub-date:{d},until-pub-date:{d}", lambda x: "/icassp" in x["DOI"].lower()
+                 and not re.match(r"ICASSP \d{4} |(table of contents|author index|copyright|cover|title|reviewers)( page)?$", x["title"][0], re.I))
+    return [x for x in r if (x["pages"] or 5) >= 4]
+
+
+def iros(year):
+    # 관련도순 페이지 넘기기는 일부를 빠뜨리므로 학회명이 정확히 같은 것만 커서로 전부 받는다.
+    r = crossref(f"container-title:{year} IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+                 lambda x: not re.search(r"^IROS \d{4} |^content list|committee$|author index|subject index|^ral papers|^table of contents|author information|welcome message|title page|copyright|^program|^plenar|^keynote", x["title"][0], re.I))
+    for x in r:
+        x.pop("sub", None)
+        if (x["pages"] or 0) > 9: x["pages"] = None      # Crossref 쪽 번호 오기
+    return [x for x in r if (x["pages"] or 6) >= 4]
+
+
+def rss(year):
+    b, out = f"https://www.roboticsproceedings.org/rss{year - 2004}/", []
+    for u, t in re.findall(r'<a href="(p\d+)\.html">(.*?)</a>', get(b + "index.html"), re.S):
+        if clean(t).startswith("Demonstrating"):     # 데모 트랙(제목이 이 말로 시작해야 한다)은 뺀다
+            continue
+        out.append(dict(title=clean(t), url=b + u + ".html", pdf=b + u + ".pdf"))
+    return out
 
 
 J = {}
@@ -215,8 +223,9 @@ for y in (2024, 2026): J["EACL", y] = lambda y=y: anthology(y, "eacl-long", "eac
 J["COLING", 2022] = lambda: anthology(2022, "coling-1")
 J["COLING", 2024] = lambda: anthology(2024, "lrec-main")
 J["COLING", 2025] = lambda: anthology(2025, "coling-main")
-SLOW = [("AAAI", y) for y in range(2022, 2027)] + [("ICASSP", y) for y in range(2022, 2027)]
-for v, y in SLOW: J[v, y] = (lambda y=y: aaai(y)) if v == "AAAI" else (lambda y=y: icassp(y))
+for y in range(2022, 2027): J["RSS", y] = lambda y=y: [dict(x, pdf=None) for x in rss(y)] if y == 2025 else rss(y)  # 2025년 공식 PDF는 글자가 윤곽선이라 읽을 수 없다
+SLOW = [(v, y) for v in ("AAAI", "ICASSP", "IROS") for y in range(2022, 2027)]
+for v, y in SLOW: J[v, y] = lambda f=dict(AAAI=aaai, ICASSP=icassp, IROS=iros)[v], y=y: f(y)
 
 
 def run(k):

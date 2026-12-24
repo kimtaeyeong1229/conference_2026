@@ -1,5 +1,6 @@
-"""선정 학회 17개. 점수는 1.a 표(gist)의 '평균(정규화)' 최고값."""
-FIELDS = [("ML", "머신러닝"), ("CV", "컴퓨터비전"), ("NLP", "자연어처리"), ("SP", "음성")]
+"""선정 학회 19개. 점수는 1.a 표(gist)의 '평균(정규화)' 최고값."""
+FIELDS = [("ML", "머신러닝"), ("CV", "컴퓨터비전"), ("NLP", "자연어처리"), ("SP", "음성"), ("RO", "로봇")]
+FIELD_EN = {"ML": "Machine learning", "CV": "Computer vision", "NLP": "NLP", "SP": "Speech", "RO": "Robotics"}
 V = [  # (약칭, 분야, ccfddl 파일, 정식 명칭, 점수, 개최 주기)
     ("NeurIPS", "ML", "nips", "Conference on Neural Information Processing Systems", 1.00, "매년"),
     ("ICML", "ML", "icml", "International Conference on Machine Learning", 1.00, "매년"),
@@ -18,6 +19,8 @@ V = [  # (약칭, 분야, ccfddl 파일, 정식 명칭, 점수, 개최 주기)
     ("COLING", "NLP", "coling", "International Conference on Computational Linguistics", .30, "불규칙(22·24·25년)"),
     ("ICASSP", "SP", "icassp", "IEEE International Conference on Acoustics, Speech and Signal Processing", .20, "매년"),
     ("INTERSPEECH", "SP", "interspeech", "Annual Conference of the International Speech Communication Association", .20, "매년"),
+    ("RSS", "RO", "rss", "Robotics: Science and Systems", .20, "매년"),
+    ("IROS", "RO", "iros", "IEEE/RSJ International Conference on Intelligent Robots and Systems", .20, "매년"),
 ]
 YEARS = range(2022, 2027)
 
@@ -29,6 +32,6 @@ def load_rules():
     R = {}
     for f in sorted((Path(__file__).resolve().parent.parent / "data/rules").glob("*.json")):
         for v, r in json.loads(f.read_text()).items():
-            r["fields"] = {k: [{q: x[q] for q in ("text", "edition", "url") if x.get(q)} for x in a] for k, a in r["fields"].items()}
+            r["fields"] = {k: [{q: x[q] for q in ("text", "text_en", "edition", "url") if x.get(q)} for x in a] for k, a in r["fields"].items()}
             R[v] = r
     return R

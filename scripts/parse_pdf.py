@@ -1,12 +1,12 @@
 """PDF 한 편에서 포맷 통계를 뽑는다.  parse_pdf.py [--limit N] : 받은 PDF 중 아직 처리하지 않은 것을 모두 처리한다.
 
-본문 = 첫 쪽부터 References 제목 앞까지. 단어·문장은 문단 글만 센다(표 안의 글자, 그림 속 글자, 캡션, 수식, 제목 줄은 뺀다)."""
+본문 = 첫 쪽부터 References 제목(그 앞에 Appendix 제목이 있으면 그 제목) 앞까지. 부록 = Appendix 제목이나 참고문헌 뒤의 새 제목부터 끝까지(체크리스트 제외). 단어·문장은 문단 글만 센다(표 안의 글자, 그림 속 글자, 캡션, 수식, 제목 줄은 뺀다)."""
 import json, os, re, sys, time
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "cache/parsed"
+OUT = ROOT / os.environ.get("PARSED", "cache/parsed")
 CAP = re.compile(r"^(Figure|FIGURE|Fig\.?|FIG\.?|Table|TABLE|Tab\.)\s*([A-Z]?\.?\d+)\s*[:.|]")
 REF = re.compile(r"^(?:\d+\.?\s*|[IVX]+\.\s*|[A-Z]\.\s*)?((bibliographical )?references|bibliography|references and notes)$", re.I)
 REF1 = re.compile(r"^(?:\d+\.?\s*|[IVX]+\.\s*)?reference$", re.I)  # 단수형은 표 머리글일 수 있어 다른 후보가 없을 때만, 굵거나 대문자인 줄만
@@ -14,6 +14,8 @@ CAPR = re.compile(r"^TABLE\s+([IVX]{1,5})\s*([:.]|$)")          # IEEE 양식의
 ROM = {n: i for i, n in enumerate("I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX".split(), 1)}
 SKIP = re.compile(r"abstract|references|bibliography|acknowledg|appendix|appendices|ethic|impact|contributions?$|disclosure|limitations$|"
                   r"reproducib|generative ai|checklist|supplement|code availab|data availab", re.I)
+APX = re.compile(r"^(?:\d+\.?\s+|[IVX]+\.\s+)?(?:Technical |Online |Supplementary )?(?:Appendix|Appendices|Supplementa(?:ry|l)|Supplement)\b(?!.*\b(?:is|are|for (?:more|details|further)|we|see)\b).{0,80}$", re.I)
+CHK = re.compile(r"^(?:[A-Z]\.?\s+|\d+\.?\s+)?(?:\w+ ){0,3}checklist\b.{0,20}$", re.I)
 ABBR = re.compile(r"\b(et al|i\.e|e\.g|Figs?|Eqs?|Eqn|Secs?|Tabs?|Refs?|Alg|Thm|Prop|Def|App|vs|cf|resp|w\.r\.t|etc|approx|Dr|Mr|Ms|Prof|No|St|a\.k\.a|i\.i\.d|"
                   r"[A-Z])\.(?=\s)")
 
@@ -56,6 +58,95 @@ def squash(t):
     return re.sub(r"[\s.]", "", t).lower()
 
 
+def prose_of(b, pi):
+    """블록이 문단 글이면 한 줄로 이은 글, 표·수식·캡션·저자 정보면 None"""
+    txt = "\n".join(l[0] for l in b)
+    if CAP.match(txt.replace("\n", " ")) or CAPR.match(b[0][0]): return None
+    ws = re.findall(r"[A-Za-z][A-Za-z'’\-]*", txt)
+    rows = {round(l[3][1]) for l in b}
+    alpha = sum(c.isalpha() or c.isspace() for c in txt) / max(1, len(txt))
+    if len(ws) < 8 or len(ws) / len(rows) < 3.5 or alpha < .7: return None
+    low = sum(w.islower() for w in ws) / len(ws)
+    if low < .5 or (pi == 0 and re.search(r"Open Access version|@|Copyright|Correspondence|arXiv:|Proceedings of|Equal contribution|licensed under", txt) and len(ws) < 90): return None
+    return re.sub(r"\s+", " ", txt)
+
+
+def appendix(pages, head, ref, pre, same, up):
+    """부록의 쪽수, 최상위 섹션, 도식, 표, 번호 붙은 수식, 단어. 부록이 없으면 None."""
+    hf, hs = head[0], head[1]
+    bold = lambda l: bool(re.search(r"bold|Bd|Medi|CMBX|B$|Black|Heavy", l[1]))
+    exact = lambda l: l[1] == hf and abs(l[2] - hs) <= .3 and (not same or (up(l[0]) and len(l[0]) < 90))
+    strong = lambda l: exact(l) or (l[2] >= hs - 1.7 and (bold(l) or up(l[0])) and sum(c.isalpha() for c in l[0]) >= 1) or l[2] >= hs + 1.5
+    def title(ls, i):      # '번호만 있는 줄 + 제목 줄'을 이어 붙인다
+        t = ls[i][0].strip()
+        if re.match(r"^(?:Appendix\s+)?[A-Z\d]{1,2}\.?$", t, re.I) and i + 1 < len(ls) and abs(ls[i + 1][3][1] - ls[i][3][1]) < 5: t += " " + ls[i + 1][0].strip()
+        return re.sub(r"\s+", " ", t)
+    state, reg, span = None, [], set()
+    start = pre or ref
+    for pi in range(start[0], len(pages)):
+        ls = pages[pi]
+        for i, l in enumerate(ls):
+            if (pi, i) < (start[0], start[1]): continue
+            t = l[0].strip()
+            if pre and (pi, i) == (pre[0], pre[1]): state = "app"
+            elif pre and ref and (pi, i) == (ref[0], ref[1]): state = None       # 참고문헌이 부록 뒤에 오는 양식
+            elif (pi, i) == (ref[0], ref[1]) if ref else False: continue
+            elif len(t) < 60 and CHK.match(t) and strong(l) and l[2] >= 9.5: state = "chk"
+            elif state != "app":
+                q = title(ls, i)
+                if (APX.match(q) and strong(l)) or (re.match(r"^A[.:]?\s+[A-Z“\"][^,]{2,}", q) and strong(l) and len(q) < 100 and (exact(l) or bold(l))) \
+                        or (exact(l) and not same and len(t) > 3 and len(re.findall(r"[A-Za-z]{3,}", t)) and not SKIP.search(t) and not REF.match(t) and not CHK.match(t)):
+                    state = "app"
+            if state == "app": reg.append((pi, i, l)); span.add(pi)
+    if not reg: return None
+    # 글자가 없는 그림 쪽도 센다: 부록이 시작한 쪽부터, 뒤이어 다른 부분이 없으면 마지막 쪽까지
+    if state == "app": span |= set(range(max(reg[0][0], min(span)), len(pages)))
+    figs, tabs, eqs, blocks, cand = set(), set(), set(), {}, []
+    # 부록 첫 쪽의 제목보다 위에 놓인 그림·표도 부록의 것이다 (참고문헌 제목이 있는 쪽이면 그 뒤의 것만)
+    p0, i0 = reg[0][:2]
+    top = [] if pre else [(p0, i, l) for i, l in enumerate(pages[p0][:i0]) if not ref or (p0, i) > (ref[0], ref[1])]
+    for pi, i, l in top + reg:
+        ls, t = pages[pi], l[0]
+        m = CAP.match(t)
+        if not m and re.match(r"^(Figure|Fig\.?|Table|TABLE|Tab\.)\s*$", t) and i + 1 < len(ls): m = CAP.match(t + " " + ls[i + 1][0])
+        if m: (figs if m.group(1)[0] in "Ff" else tabs).add(m.group(2))
+        q = CAPR.match(t)
+        if q and q.group(1) in ROM: tabs.add(str(ROM[q.group(1)]))
+        if pi == p0 and i < i0: continue
+        e = re.search(r"\(([A-Z]?\.?\d{1,3})\)\s*$", t)
+        if e and l[3][2] > l[3][0] and len(re.findall(r"[A-Za-z]{4,}", t)) < 3: eqs.add(e.group(1))
+        if strong(l): cand.append((pi, i, l, title(ls, i)))
+        if not exact(l): blocks.setdefault((pi, l[4]), []).append(l)
+    # 섹션: A, B, C … 순서로 이어지는 제목. 글자 번호가 없으면 이어지는 숫자 번호, 그것도 없으면 본문 섹션과 같은 글꼴의 제목 수
+    n, exp = 0, "A"
+    for pi, i, l, q in cand:
+        m = re.match(r"^(?:(?:Supplementary\s+)?Appendix\s+)?([A-Z])(?:[.:]\s*|\s+|$)(?!\d)", q, re.I if q[:4].lower() in ("appe", "supp") else 0)
+        if m and m.group(1).upper() == exp and len(q) < 160: n += 1; exp = chr(ord(exp) + 1)
+    if not n:
+        last = None
+        for pi, i, l, q in cand:
+            m = re.match(r"^(\d{1,2})\.?\s+[A-Z]", q)
+            if m and exact(l) and (last is None or int(m[1]) == last + 1): last = int(m[1]); n += 1
+    if n < 2:
+        k, prev = 0, None
+        for pi, i, l, q in cand:
+            if not exact(l) or re.match(r"^[A-Z\d]{1,2}\.\d", q) or APX.match(q) and len(q) < 30: continue
+            if not (prev and prev[0] == pi and 0 < l[3][1] - prev[1] < 1.6 * l[2]): k += 1
+            prev = (pi, l[3][1])
+        n = max(n, k, 1)
+    if n == 1:      # IEEE 양식: 'APPENDIX' 아래의 기울임꼴 A. B. C. 소제목
+        k = 0
+        for pi, i, l in reg:
+            m = re.match(r"^([A-Z])\.\s+[A-Z]", title(pages[pi], i))
+            if m and ord(m[1]) == 65 + k and len(l[0]) < 90 and re.search(r"Ital|CMTI|Obli|Slan", l[1]): k += 1
+        if k > 1: n = k
+    words = 0
+    for (pi, _), b in blocks.items():
+        x = prose_of(b, pi)
+        if x: words += len(re.findall(r"[A-Za-z0-9][A-Za-z0-9'’\-]*", x))
+    return dict(app_pages=len(span), app_sections=n, app_words=words, app_figures=len(figs), app_tables=len(tabs), app_equations=len(eqs))
+
+
 def parse(path):
     import fitz
     fitz.TOOLS.mupdf_display_errors(False)
@@ -80,10 +171,13 @@ def parse(path):
             if head: break
     # 2) References 제목(두 번째 쪽 이후 첫 번째)
     ref = None
-    for pi in range(1 if len(pages) > 2 else 0, len(pages)):
-        for i, (t, f, s, bb, bi) in enumerate(pages[pi]):
-            if len(t) < 30 and (REF.match(t.strip()) or squash(re.sub(r"^\d+", "", t)) == "references"):
-                ref = (pi, i, bb); break
+    for low in (8.5, 7.5):       # 작은 글자는 표 안의 말일 수 있어, 다른 후보가 없을 때만 굵거나 대문자인 줄을 인정한다
+        for pi in range(1 if len(pages) > 2 else 0, len(pages)):
+            for i, (t, f, s, bb, bi) in enumerate(pages[pi]):
+                if len(t) < 30 and s >= low and (REF.match(t.strip()) or squash(re.sub(r"^\d+", "", t)) == "references") \
+                        and (low > 8 or "REFERENCES" in t.replace(" ", "") or re.search(r"bold|Bd|Medi|CMBX|Black", f)):
+                    ref = (pi, i, bb); break
+            if ref: break
         if ref: break
     if not ref:
         for pi in range(1 if len(pages) > 2 else 0, len(pages)):
@@ -93,8 +187,19 @@ def parse(path):
             if ref: break
     if not ref or not head:
         r["err"] = "no-ref" if not ref else "no-intro"
-    rp, ri = (ref[0], ref[1]) if ref else (len(pages) - 1, 10 ** 6)
-    top = ref and not any(len(l[0].split()) > 5 for l in pages[rp][:ri])
+    up = lambda t: sum(c.isupper() for c in t) > .8 * max(1, sum(c.isalpha() for c in t))
+    pre = None       # 참고문헌보다 앞에 오는 부록 제목
+    if ref and head:
+        for pi in range(max(2, head[3]), ref[0] + 1):
+            for i, l in enumerate(pages[pi]):
+                if pi == ref[0] and i >= ref[1]: break
+                t = l[0].strip()
+                if re.match(r"^(?:\d+\.?\s+|[IVX]+\.\s+)?(?:appendix|appendices)\b", t, re.I) and APX.match(t) and len(t) < 80 and l[1] == head[0] and abs(l[2] - head[1]) <= .3 and (up(t) or t[0].isupper() and len(t.split()) < 9 and not t.endswith((".", ","))):
+                    pre = (pi, i, l[3]); break
+            if pre: break
+    end = pre or ref
+    rp, ri = (end[0], end[1]) if end else (len(pages) - 1, 10 ** 6)
+    top = end and not any(len(l[0].split()) > 5 for l in pages[rp][:ri])
     r["body_pages"] = rp + (0 if top else 1)
     # 3) 섹션·캡션·문단
     secs, figs, tabs, prose, eqs, afig, atab = [], set(), set(), [], set(), set(), set()
@@ -104,7 +209,6 @@ def parse(path):
     if head:
         nb_ = [len(l[0]) for ls in pages[:rp + 1] for l in ls if l[1] == head[0] and abs(l[2] - head[1]) <= .25]
         same = sum(nb_) > .3 * sum(len(l[0]) for ls in pages[:rp + 1] for l in ls)
-    up = lambda t: sum(c.isupper() for c in t) > .8 * max(1, sum(c.isalpha() for c in t))
     ishead = lambda l: bool(head) and l[1] == head[0] and abs(l[2] - head[1]) <= .25 and (not same or (up(l[0]) and len(l[0]) < 90))
     for pi, ls in enumerate(pages):
         body = pi < rp or pi == rp
@@ -146,15 +250,8 @@ def parse(path):
         for (_, sec), b in blocks.items():
             b = [l for l in b if not ishead(l)]
             if not b: continue
-            txt = "\n".join(l[0] for l in b)
-            if CAP.match(txt.replace("\n", " ")) or CAPR.match(b[0][0]): continue
-            ws = re.findall(r"[A-Za-z][A-Za-z'’\-]*", txt)
-            rows = {round(l[3][1]) for l in b}
-            alpha = sum(c.isalpha() or c.isspace() for c in txt) / max(1, len(txt))
-            if len(ws) < 8 or len(ws) / len(rows) < 3.5 or alpha < .7: continue
-            low = sum(w.islower() for w in ws) / len(ws)
-            if low < .5 or (pi == 0 and re.search(r"Open Access version|@|Copyright|Correspondence|arXiv:|Proceedings of|Equal contribution|licensed under", txt) and len(ws) < 90): continue
-            prose.append((sec, re.sub(r"\s+", " ", txt)))
+            txt = prose_of(b, pi)
+            if txt: prose.append((sec, txt))
     # 번호가 있는 학회는 1부터 이어지는 번호만 인정한다
     if head and head[2]:
         exp, ok, own, last = 1, [], {}, -1     # own: 제목 후보 번호 → 인정한 섹션 번호
@@ -202,6 +299,7 @@ def parse(path):
             if 40 <= n <= 450: r["abstract_words"], r["abstract"] = n, a.strip()[:2500]
     # 5) 참고문헌 수: [n] 번호, 'n.' 번호, 없으면 내어쓰기(hanging indent) 줄 수
     if ref:
+        rp, ri = ref[0], ref[1]
         rl, nb, nd = [], set(), set()
         for pi in range(rp, len(pages)):
             stop = False
@@ -230,6 +328,12 @@ def parse(path):
             yr = len(re.findall(r"[.,;)]\s\(?(?:19|20)\d\d[a-z]?\)?\.\s+[A-Z“\"0-9]", txt))
             if n > .6 * max(tot, 1) and yr >= 5: n = yr
         r["refs"] = n
+        rl0 = pages[ref[0]][ref[1]]          # 서론 제목을 못 찾은 논문은 참고문헌 제목의 글꼴을 기준으로 삼는다
+        if head or rl0[2] >= 9:
+            a = appendix(pages, head or (rl0[1], rl0[2]), ref, pre, same, up)
+            r["app"] = 1 if a else 0
+            if a: r.update(a)
+            if pre: r["app_first"] = 1
     return r
 
 
@@ -247,7 +351,8 @@ if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     lim = int(sys.argv[sys.argv.index("--limit") + 1]) if "--limit" in sys.argv else 10 ** 9
     done = {json.loads(l)["id"] for f in OUT.glob("*.jsonl") for l in open(f)}
-    todo = [str(p) for b in ("papers/2026", "cache/sample") for p in (ROOT / b).glob("*/*.pdf") if p.stem not in done][:lim]
+    done |= {"ACL2024-00843"}      # MuPDF 가 죽는 파일
+    todo = [str(p) for b in ("papers/2026", "cache/sample") for p in (ROOT / b).glob("*/*.pdf") if p.stem not in done and (not os.environ.get("ONLY") or p.stem.startswith(tuple(os.environ["ONLY"].split(","))))][:lim]
     if "--per" in sys.argv:  # 점검용: 폴더마다 N편만
         k, seen = int(sys.argv[sys.argv.index("--per") + 1]), {}
         todo = [p for p in todo if seen.setdefault(Path(p).parent, []).append(p) or len(seen[Path(p).parent]) <= k]

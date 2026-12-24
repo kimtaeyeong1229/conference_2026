@@ -1,5 +1,5 @@
 # 논문 PDF와 중간 산출물은 레포에 올리지 않는다
-papers/
+/papers/
 cache/
 .venv/
 __pycache__/
