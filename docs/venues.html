@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="style.css"></head><body>
 <main class="wrap"><div class="pills" id="pick"></div><div id="body"></div></main>
 <script type="module">
-import {$,el,t,KO,TITLE,site,chrome,yearChart,yearStrip,stripLegend,ML,fmt,pct,YRS,ymd,yr,month,papers,range,dist,sectionChart,RF,ruleList,PaperMap,loadMap,loadPapers,tip,MAPC} from './app.js';
+import {$,el,t,KO,TITLE,site,chrome,yearChart,yearStrip,stripLegend,ML,fmt,pct,YRS,ymd,yr,month,papers,range,dist,sectionChart,RF,ruleList,PaperMap,loadMap,loadPapers,tip} from './app.js';
 chrome();const S=await site(),MD=loadMap(),TN=Object.fromEntries(S.topics.map(x=>[x.id,x.name]));let P=null,PM=null;
 const card=(l,v,d)=>el('div',{class:'card tile'},el('div',{class:'l'},l),el('div',{class:'v'},v),el('div',{class:'d'},d||''));
 const half=x=>x?t(`Middle half ${fmt(x.p25)}–${fmt(x.p75)}`,`절반이 ${fmt(x.p25)}~${fmt(x.p75)}`):'';
@@ -14,20 +14,24 @@ const H2=(x,id)=>el('h2',{style:'margin-top:52px',id},x),H3=x=>el('h3',{style:'f
 const yearPills=(box,ys,y,go)=>$(box).replaceChildren(...ys.map(q=>el('button',{class:'pill','aria-pressed':q===y?'true':'false',onclick:()=>go(q)},yr(q))));
 const arx=(l)=>l.source==='arXiv'?t(' (arXiv versions)',' (arXiv 공개본 기준)'):'';
 
+/* 학회마다 고유한 지도 색. 어두운 바탕에서 대비 5 이상이고, 같은 분야끼리는 특히 다른 색이다 */
+const VC={NeurIPS:'#ebd806',ICML:'#1ac9cd',AAAI:'#9874ff',ICLR:'#fe8b7f',COLT:'#83a007',CVPR:'#83e5fe',ICCV:'#d390fe',ECCV:'#fec6ac',MICCAI:'#58d041',WACV:'#0f9eda',ACL:'#febaf7',EMNLP:'#ce7c0a',NAACL:'#02faa5',EACL:'#79b4fd',COLING:'#e94da6',ICASSP:'#dfa70d',INTERSPEECH:'#13a993',RSS:'#c7d2fe',IROS:'#f54879'};
+const dot=v=>el('i',{style:`flex:none;align-self:center;width:10px;height:10px;border-radius:50%;background:${VC[v]};box-shadow:0 0 0 1.5px #0b0e15`});
 /* 지도: 캔버스 하나를 만들어 두고 학회를 옮길 때마다 비추는 논문만 바꾼다 */
 const mapBox=el('div',{class:'vmap'},el('div',{class:'mapw'},el('canvas',{id:'vm','aria-label':t('Paper map. Papers of this venue are highlighted.','논문 지도. 이 학회의 논문을 강조했다.')}),el('div',{class:'z'},el('button',{'aria-label':t('Zoom in','확대'),onclick:()=>PM?.zoom(1.6)},'+'),el('button',{'aria-label':t('Zoom out','축소'),onclick:()=>PM?.zoom(1/1.6)},'−'))),el('div',{class:'side'},el('div',{id:'vp'}),el('div',{class:'pills',id:'vt'})));
 async function venueMap(v){const d=await MD,vi=S.order.indexOf(v);if(cur!==v)return;
  if(!PM)PM=new PaperMap($('canvas',mapBox),d,S,{interactive:true,embed:true,onHover:(e,i)=>{if(!P&&!venueMap.q)venueMap.q=loadPapers().then(p=>P=p);i<0||!P?tip():tip(e,P[i][0],[TN[S.topics[d.t[i]].id]])},onPick:async i=>{P=P||await loadPapers();PM.sel=i;PM.draw();$('#vp',mapBox).replaceChildren(el('div',{class:'muted'},S.topics[d.t[i]].name),el('h3',{style:'font-size:17px'},P[i][0]),el('p',{class:'muted'},`${ML.body_pages} ${fmt(P[i][3])} · ${ML.words} ${fmt(P[i][4])}`),el('a',{class:'btn',style:'padding:7px 16px',href:'https://'+P[i][1],target:'_blank',rel:'noopener'},t('Original page','원문 페이지')))}});
+ PM.f=S.order.map(x=>VC[x]);
  const c=new Map();let n=0;for(let i=0;i<d.n;i++)if(d.v[i]===vi){n++;c.set(d.t[i],(c.get(d.t[i])||0)+1)}
  const top=[...c].sort((a,b)=>b[1]-a[1]).slice(0,10);let sel=null;
  const med=k=>{const x=[],y=[];for(let i=0;i<d.n;i++)if(d.v[i]===vi&&d.t[i]===k){x.push(d.x[i]);y.push(d.y[i])}const m=a=>a.sort((p,q)=>p-q)[a.length>>1];return{t:S.topics[k].name,x:m(x),y:m(y)}};
  PM.labels=top.filter(([k])=>S.topics[k].id!=='etc').slice(0,6).map(([k])=>med(k));PM.sel=-1;PM.k=1;PM.cx=PM.cy=.5;
  const draw=()=>{PM.on=new Uint8Array(d.n);for(let i=0;i<d.n;i++)if(d.v[i]===vi&&(sel===null||d.t[i]===sel))PM.on[i]=1;PM.draw();
   $('#vt',mapBox).replaceChildren(...top.map(([k,m])=>el('button',{class:'pill','aria-pressed':k===sel?'true':'false',onclick:()=>{sel=k===sel?null:k;draw()}},S.topics[k].name,el('small',{},m.toLocaleString()))))};
- $('#vp',mapBox).replaceChildren(el('p',{style:'margin:0 0 4px;font-size:27px;font-weight:680;line-height:1.25'},papers(n)),el('p',{class:'muted',style:'margin:0 0 6px'},t('Largest topics at this venue. Choose one to light up only those papers, or click a dot to open a paper.','이 학회에서 논문이 많은 주제입니다. 주제를 누르면 그 논문만 켜지고, 점을 누르면 논문이 열립니다.')));draw()}
+ $('#vp',mapBox).replaceChildren(el('p',{style:'margin:0 0 4px;font-size:27px;font-weight:680;line-height:1.25;display:flex;gap:10px'},dot(v),papers(n)),el('p',{class:'muted',style:'margin:0 0 6px'},t('Largest topics at this venue. Choose one to light up only those papers, or click a dot to open a paper.','이 학회에서 논문이 많은 주제입니다. 주제를 누르면 그 논문만 켜지고, 점을 누르면 논문이 열립니다.')));draw()}
 let cur;
 function show(){const h=decodeURIComponent(location.hash.slice(1)),v=S.order.includes(h)?h:S.order[0],c=S.cycles[v],st=S.stats[v]||{};cur=v;document.title=`${v} | ${TITLE}`;
- $('#pick').replaceChildren(...S.fields.flatMap(([k,n])=>[el('span',{class:'muted',style:'align-self:center;margin:0 2px 0 8px'},n),...S.order.filter(x=>S.cycles[x].field===k).map(x=>el('a',{class:'pill',href:'#'+x,'aria-current':x===v?'page':null},x))]));
+ $('#pick').replaceChildren(...S.fields.flatMap(([k,n])=>[el('span',{class:'muted',style:'align-self:center;margin:0 2px 0 8px'},n),...S.order.filter(x=>S.cycles[x].field===k).map(x=>el('a',{class:'pill',href:'#'+x,'aria-current':x===v?'page':null},S.stats[x]?.[2026]?dot(x):null,x))]));
  const ys=YRS.filter(y=>st[y]),ly=ys.at(-1),L=st[ly],m=L.metrics,B=$('#body');
  const ed=c.editions,past=ed.filter(e=>e.year<=2026),nx=ed.find(e=>e.year===2027);
  const mode=o=>{const q=Object.entries(o||{}).sort((a,b)=>b[1]-a[1])[0];return q?+q[0]:null};
@@ -36,7 +40,7 @@ function show(){const h=decodeURIComponent(location.hash.slice(1)),v=S.order.inc
  nx?el('p',{class:'note'},((closed)=>t(`Next edition: ${range(nx.start,nx.end)}, 2027, ${nx.place}. Submission deadline: ${ymd(nx.submit)}${closed?' (closed)':''}.`,`다음 회차는 2027년 ${range(nx.start,nx.end)} ${nx.place}입니다. 투고 마감은 ${ymd(nx.submit)}${closed?'로, 이미 지났습니다':'입니다'}.`))(nx.submit<new Date().toISOString().slice(0,10))):null,
  el('div',{style:'display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-top:40px'},el('h2',{},t(`${v} on the 2026 paper map`,`2026년 논문 지도에서 본 ${v}`)),st[2026]?el('a',{href:'papers.html#v='+v},t('Search these papers','이 논문들 검색하기')):null),
  st[2026]?mapBox:el('p',{class:'note'},t(`${v} was not held in 2026, so it has no papers on this map. The latest edition with data is ${ly}.`,`${v}는 2026년에 열리지 않아 지도에 논문이 없습니다. 자료가 있는 가장 최근 회차는 ${ly}년입니다.`)),
- st[2026]?el('p',{class:'muted'},t('Lit dots are this venue’s papers and grey dots are all other venues. Drag to move, and use the buttons (or Ctrl/⌘ + wheel) to zoom.','밝은 점이 이 학회의 논문이고, 회색 점은 다른 학회의 논문입니다. 끌어서 움직이고, 버튼이나 Ctrl/⌘+휠로 확대합니다.')):null,
+ st[2026]?el('p',{class:'muted'},t('Dots in this venue’s color are its papers, and grey dots are all other venues. Drag to move, and use the buttons (or Ctrl/⌘ + wheel) to zoom.','학회마다 색이 다릅니다. 색이 켜진 점이 이 학회의 논문이고, 회색 점은 다른 학회의 논문입니다. 끌어서 움직이고, 버튼이나 Ctrl/⌘+휠로 확대합니다.')):null,
  H2(t('Submission and conference dates','투고와 개최')),el('div',{class:'card'},el('div',{class:'scroll'},yearStrip([{name:v,ed:past}])),stripLegend()),
  el('div',{class:'scroll',style:'margin-top:14px'},el('table',{},el('thead',{},el('tr',{},[t('Edition','회차'),t('Abstract due','초록 마감'),t('Paper due','논문 마감'),t('Conference','개최'),t('Place','장소'),t('Submitted','투고'),t('Accepted','채택'),t('Rate','채택률')].map((x,i)=>el('th',{class:i&&i<5?'tl':''},x)))),el('tbody',{},ed.map(e=>el('tr',{},el('td',{},el('a',{href:e.link,rel:'noopener',target:'_blank'},String(e.year))),el('td',{class:'tl'},e.abstract||'–'),el('td',{class:'tl'},e.submit),el('td',{class:'tl'},range(e.start,e.end)),el('td',{class:'w'},e.place),el('td',{},e.submitted?.toLocaleString()??'–'),el('td',{},e.accepted?.toLocaleString()??'–'),el('td',{},pct(e.rate))))))),
  ...rules(S.rules?.[v]),
