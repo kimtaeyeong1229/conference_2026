@@ -25,6 +25,8 @@ python3 -m venv .venv && .venv/bin/pip install pymupdf aiohttp lxml pyyaml openp
 .venv/bin/python scripts/download.py        # PDF
 .venv/bin/python scripts/parse_pdf.py       # 포맷 수치
 .venv/bin/python scripts/aggregate.py       # 집계와 사이트 자료
+.venv/bin/python scripts/latest_abstracts.py # 2026년에 열리지 않은 학회의 최근 회차 초록
+.venv/bin/python scripts/latest_map.py      # 그 논문들을 2026년 지도 위에 배치 (aggregate.py 다음에)
 .venv/bin/python scripts/build_sheets.py    # 학회별 엑셀
 ```
 

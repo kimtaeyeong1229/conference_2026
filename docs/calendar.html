@@ -9,7 +9,7 @@
 <p class="note"><span data-l="en">ACL venues use ACL Rolling Review (ARR): you submit to ARR for review first, then commit the reviewed paper to a conference. The deadline shown here is the last ARR submission date that edition accepts. For RSS 2027 it is the Stage 1 extended abstract.</span><span data-l="ko" lang="ko">ACL 계열 학회는 ARR(ACL Rolling Review)에 먼저 투고해 심사를 받은 뒤, 학회에 심사 결과를 제출(commitment)합니다. 여기의 투고 마감은 그 회차가 받는 마지막 ARR 투고일입니다. RSS 2027은 1단계 확장 초록 마감입니다.</span></p>
 <h2 style="margin-top:52px"><span data-l="en">Cycle by venue</span><span data-l="ko" lang="ko">학회별 주기</span></h2><div class="scroll" id="t"></div><h2 style="margin-top:52px"><span data-l="en">2027 editions</span><span data-l="ko" lang="ko">2027년 회차</span></h2><div class="scroll" id="n"></div></main>
 <script type="module">
-import {onTurn,$,el,t,site,chrome,yearStrip,stripLegend,YRS,md,range} from './app.js?v=9dac8634';
+import {onTurn,$,el,t,site,chrome,yearStrip,stripLegend,YRS,md,range} from './app.js?v=147c8f4a';
 chrome();const S=await site();let f='';$('#l').append(stripLegend());
 function draw(){$('#f').replaceChildren(...[['',t('All fields','모든 분야')],...S.fields].map(([k,n])=>el('button',{class:'pill','aria-pressed':k===f?'true':'false',onclick:()=>{f=k;draw()}},n)));
  const vs=S.order.filter(v=>!f||S.cycles[v].field===f),P=v=>S.cycles[v].editions.filter(e=>e.year<=2026);

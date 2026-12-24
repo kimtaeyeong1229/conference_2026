@@ -9,7 +9,7 @@
 <div class="explore"><div class="mapw"><canvas id="map" aria-label="Paper map. The same papers can be chosen from the list beside it." data-ko-aria-label="논문 지도. 같은 논문을 옆 목록에서도 고를 수 있다."></canvas><div class="z"><button id="zi" aria-label="Zoom in" data-ko-aria-label="확대">+</button><button id="zo" aria-label="Zoom out" data-ko-aria-label="축소">−</button></div><div id="lg"></div></div>
 <div><div id="detail"></div><ul class="plist" id="list"></ul><button class="btn" id="more" style="margin-top:14px"><span data-l="en">Show more</span><span data-l="ko" lang="ko">더 보기</span></button></div></div></main>
 <script type="module">
-import {$,el,t,papers,site,chrome,PaperMap,loadMap,loadPapers,topicLabels,mapLegend,tip,ML,fmt} from './app.js?v=9dac8634';
+import {$,el,t,papers,site,chrome,PaperMap,loadMap,loadPapers,topicLabels,mapLegend,tip,ML,fmt} from './app.js?v=147c8f4a';
 chrome();
 const [S,d]=await Promise.all([site(),loadMap()]); let P=null;
 $('#lg').append(mapLegend(S));

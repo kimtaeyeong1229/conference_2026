@@ -202,6 +202,8 @@ export class PaperMap {
 }
 export const loadMap = () => getJSON('data/map.json');
 export const loadPapers = () => getJSON('data/papers.json');
+/** 2026년에 열리지 않은 학회의 가장 최근 회차. 좌표는 2026년 지도에 맞춰 두었다 */
+export const loadLatest = v => getJSON(`data/latest_${v}.json`);
 /** 주제 이름표 위치 = 그 주제 논문 좌표의 중앙값 */
 export function topicLabels(d, site) { const g = new Map(); for (let i = 0; i < d.n; i++) { const t = d.t[i]; if (!g.has(t)) g.set(t, [[], []]); g.get(t)[0].push(d.x[i]); g.get(t)[1].push(d.y[i]); } const med = a => a.sort((p, q) => p - q)[a.length >> 1]; return [...g].filter(([t]) => site.topics[t].id !== 'etc').sort((a, b) => b[1][0].length - a[1][0].length).map(([t, [x, y]]) => ({ t: site.topics[t].name, x: med(x), y: med(y), n: x.length, id: t })); }
 export const mapLegend = site => el('ul', { class: 'legend' }, site.fields.map(([k, n]) => el('li', {}, el('i', { style: `background:${MAPC[k]}` }), n)));

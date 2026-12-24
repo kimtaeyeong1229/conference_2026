@@ -10,7 +10,7 @@
 <h2 style="margin-top:56px"><span data-l="en">Length by section</span><span data-l="ko" lang="ko">섹션별 분량</span></h2><p class="muted" id="sn"></p><div class="scroll" id="s"></div>
 <h2 style="margin-top:56px"><span data-l="en">How much it varies by topic</span><span data-l="ko" lang="ko">주제에 따라 얼마나 다른가</span></h2><p class="muted" id="gn"></p><div class="scroll" id="g"></div></main>
 <script type="module">
-import {onTurn,$,el,t,yr,dist,site,chrome,rangeChart,ML,fmt,YRS} from './app.js?v=9dac8634';
+import {onTurn,$,el,t,yr,dist,site,chrome,rangeChart,ML,fmt,YRS} from './app.js?v=147c8f4a';
 chrome();const S=await site();let y=2026,m='words',f='';
 $('#f').append(el('option',{value:''},t('All fields','모든 분야')),...S.fields.map(([k,n])=>el('option',{value:k},n)));$('#f').onchange=e=>{f=e.target.value;draw()};
 function draw(){const btn=(x,on,go)=>el('button',{class:'pill','aria-pressed':on?'true':'false',onclick:go},x),A=m.startsWith('app_'),sep=(v,q)=>A&&(S.supp[v]||[]).includes(q)&&S.stats[v]?.[q]?.source!=='arXiv',D=(v,q)=>sep(v,q)?null:dist(S.stats[v]?.[q],m);

@@ -7,7 +7,7 @@
 <main class="wrap"><h1><span data-l="en">Submission rules compared</span><span data-l="ko" lang="ko">투고 규칙 비교</span></h1><p class="lede"><span data-l="en">Based on official 2027 announcements. Where nothing has been announced yet, the most recent rule is shown with its year.</span><span data-l="ko" lang="ko">2027년 공식 안내를 기준으로 정리했습니다. 아직 공지되지 않은 내용은 가장 최근 회차의 규칙을 연도와 함께 적었습니다.</span></p>
 <div class="bar pills" id="k"></div><div class="bar"><div class="pills" id="f"></div></div><div id="b"></div></main>
 <script type="module">
-import {$,el,t,site,chrome,RF,ruleList} from './app.js?v=9dac8634';
+import {$,el,t,site,chrome,RF,ruleList} from './app.js?v=147c8f4a';
 chrome();const S=await site();let k=RF[location.hash.slice(1)]?location.hash.slice(1):'author_limits',f='';
 function draw(){const P=(a,on,go)=>a.map(([x,n])=>el('button',{class:'pill','aria-pressed':x===on?'true':'false',onclick:()=>go(x)},n));
  $('#k').replaceChildren(...P(Object.entries(RF),k,x=>{k=x;history.replaceState(null,'','#'+k);draw()}));$('#f').replaceChildren(...P([['',t('All fields','모든 분야')],...S.fields],f,x=>{f=x;draw()}));

@@ -58,7 +58,7 @@ def topics(rows):
     from sklearn.feature_extraction.text import TfidfVectorizer
     from sklearn.linear_model import SGDClassifier
     txt = [f"{r['title']} . {r['title']} . {r['abstract']}" for r in rows]
-    X = TfidfVectorizer(sublinear_tf=True, min_df=4, max_df=.4, ngram_range=(1, 2), stop_words="english", max_features=150000).fit_transform(txt)
+    vec = TfidfVectorizer(sublinear_tf=True, min_df=4, max_df=.4, ngram_range=(1, 2), stop_words="english", max_features=150000); X = vec.fit_transform(txt)
     lab, sure = [], []
     with ProcessPoolExecutor(int(os.environ.get("JOBS", 6))) as ex:      # 핵심어 규칙은 논문마다 독립이라 나눠서 계산한다
         sc = list(ex.map(score, [r[k] for r in rows for k in ("title", "abstract")], chunksize=400))
@@ -71,6 +71,7 @@ def topics(rows):
     pred = clf.predict(X)
     for r, p, l, s in zip(rows, pred, lab, sure): r["topic"] = str(l if s else p)
     print(f"topic: 규칙으로 확정 {sure.mean():.0%}, 나머지는 분류기")
+    topics.model = vec, clf      # latest_map.py 가 같은 기준으로 배정할 때 쓴다
     return X
 
 

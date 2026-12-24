@@ -19,7 +19,7 @@
 <section><h2><span data-l="en">Go to a venue</span><span data-l="ko" lang="ko">학회로 바로 가기</span></h2><p class="lede"><span data-l="en">19 venues by field. The number is how many 2026 papers are on the map.</span><span data-l="ko" lang="ko">분야별로 나눈 19개 학회입니다. 숫자는 지도에 담긴 2026년 논문 수입니다.</span></p><div class="parts" id="parts"></div></section>
 </main>
 <script type="module">
-import {$,el,t,KO,site,chrome,PaperMap,loadMap,topicLabels,mapLegend,rangeChart,yearStrip,stripLegend,ymd,range,papers,onTurn} from './app.js?v=9dac8634';
+import {$,el,t,KO,site,chrome,PaperMap,loadMap,topicLabels,mapLegend,rangeChart,yearStrip,stripLegend,ymd,range,papers,onTurn} from './app.js?v=147c8f4a';
 chrome(true);
 const S=await site(), N=v=>S.stats[v]?.[2026]?.used||0, tot=S.order.reduce((a,v)=>a+N(v),0);
 document.querySelectorAll('.cnt').forEach(e=>e.textContent=papers(tot));
