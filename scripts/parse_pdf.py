@@ -18,6 +18,26 @@ ABBR = re.compile(r"\b(et al|i\.e|e\.g|Figs?|Eqs?|Eqn|Secs?|Tabs?|Refs?|Alg|Thm|
                   r"[A-Z])\.(?=\s)")
 
 
+CVF = re.compile(r"This \w+(?: \w+)? paper is the Open Access version.*?IEEE Xplore\.?\s*\d{0,6}\s*")
+FOOT = re.compile(r"(?:\b1 )?Published as a conference paper at ICLR \d{4}(?: \d+)?|\d\d ?(?:th|st|nd|rd) Conference on Neural Information Processing Systems \(NeurIPS \d{4}\)[^.]{0,30}\.?(?: \d+\b)?|"
+                  r"Correspondence to:?.*?Copyright \d{4} by the author\(s\)\.?|Proceedings of the \d\d ?(?:th|st|nd|rd) International Conference on Machine.*?Copyright \d{4} by the author\(s\)\.?")
+NOTE = re.compile(r"\s[*∗†‡§¶]+\s?(?:Equal|Co-|Corresponding|Project lead|These authors|Work (?:done|was)|Joint|Both authors|Contributed)|\s1(?!D\b)(?=[A-Z][A-Za-z]+[ ,])")
+
+
+def clean_abstract(a):
+    """초록에 섞인 학회 안내문, 저자 소속, 각주를 뺀다. 안내문이 문장 중간에 끼었으면 앞뒤를 잇고, 문장이 끝난 뒤면 거기서 끊는다."""
+    a = CVF.sub(" ", a)
+    m = FOOT.search(a)
+    if m:
+        pre = a[:m.start()]
+        n = next((x for x in NOTE.finditer(pre) if x.start() > 150), None)
+        if n: pre = pre[:n.start()]
+        pre = pre.rstrip()
+        rest = a[m.end():].strip()
+        a = pre if re.search(r"[.!?)\]”\"]\d*$|https?://\S+$", pre) or not re.match(r"[a-z(]", rest) else pre + " " + rest
+    return re.sub(r"\s+", " ", a).strip()
+
+
 def lines_of(page):
     """[(글, 글꼴, 크기, bbox, 블록번호)]"""
     import fitz
@@ -133,7 +153,7 @@ def parse(path):
             alpha = sum(c.isalpha() or c.isspace() for c in txt) / max(1, len(txt))
             if len(ws) < 8 or len(ws) / len(rows) < 3.5 or alpha < .7: continue
             low = sum(w.islower() for w in ws) / len(ws)
-            if low < .5 or (pi == 0 and re.search(r"@|Copyright|Correspondence|arXiv:|Proceedings of|Equal contribution|licensed under", txt) and len(ws) < 90): continue
+            if low < .5 or (pi == 0 and re.search(r"Open Access version|@|Copyright|Correspondence|arXiv:|Proceedings of|Equal contribution|licensed under", txt) and len(ws) < 90): continue
             prose.append((sec, re.sub(r"\s+", " ", txt)))
     # 번호가 있는 학회는 1부터 이어지는 번호만 인정한다
     if head and head[2]:
@@ -177,6 +197,7 @@ def parse(path):
         if j is not None:
             a = re.sub(r"^\s*A\s*B\s*S\s*T\s*R\s*A\s*C\s*T\s*[.:—\-]?", "", " ".join(first[j:]), flags=re.I)
             a = re.split(r"\b(?:Index Terms|Keywords?|CCS Concepts|Code\s*[—:-])", a)[0]
+            a = clean_abstract(a)
             n = len(re.findall(r"[A-Za-z0-9][A-Za-z0-9'’\-]*", a))
             if 40 <= n <= 450: r["abstract_words"], r["abstract"] = n, a.strip()[:2500]
     # 5) 참고문헌 수: [n] 번호, 'n.' 번호, 없으면 내어쓰기(hanging indent) 줄 수

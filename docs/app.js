@@ -34,6 +34,8 @@ export function tip(ev, title, lines = []) {
 }
 export const hover = (n, title, lines) => { n.setAttribute('tabindex', 0); n.setAttribute('aria-label', [title, ...lines].join(', ')); for (const e of ['pointermove', 'focus']) n.addEventListener(e, v => tip(v, title, lines)); for (const e of ['pointerleave', 'blur']) n.addEventListener(e, () => tip()); return n; };
 
+/** 휴대폰 폭이면 그래프를 좁은 규격으로 그린다 (가로로 밀지 않아도 다 보이게) */
+const narrow = () => innerWidth < 640;
 export function ticks(max, n = 4) { const p = 10 ** Math.floor(Math.log10(max / n || 1)), s = [1, 2, 2.5, 5, 10].map(k => k * p).find(k => max / k <= n) || p * 10; const o = []; for (let v = 0; v < max + s * .999; v += s) o.push(+v.toFixed(6)); return o; }
 
 /** 연도별 분포: 가운데 절반(25~75%) 막대 + 중앙값 점. 한 지표에 한 장. */
@@ -57,8 +59,8 @@ export function yearChart(stats, metric) {
 }
 /** 학회 비교: 가로 범위 막대. rows=[{name,href,m}] */
 export function rangeChart(rows, metric) {
-  const R = 30, L = 112, W = 860, T = 26, H = T + rows.length * R + 8, tk = ticks(Math.max(...rows.map(r => r.m?.p90 || 0)) || 1, 6), top = tk.at(-1), X = v => L + (W - L - 46) * v / top;
-  const s = el('svg', { viewBox: `0 0 ${W} ${H}`, style: 'min-width:560px', role: 'group', 'aria-label': `${ML[metric]} 학회별 분포` });
+  const N = narrow(), R = 30, L = N ? 104 : 112, W = N ? 340 : 860, T = 26, H = T + rows.length * R + 8, tk = ticks(Math.max(...rows.map(r => r.m?.p90 || 0)) || 1, N ? 3 : 6), top = tk.at(-1), X = v => L + (W - L - 46) * v / top;
+  const s = el('svg', { viewBox: `0 0 ${W} ${H}`, style: N ? null : 'min-width:560px', role: 'group', 'aria-label': `${ML[metric]} 학회별 분포` });
   tk.forEach(v => s.append(el('line', { x1: X(v), x2: X(v), y1: T - 6, y2: H - 6, stroke: 'var(--grid)' }), el('text', { x: X(v), y: 12, 'text-anchor': 'middle' }, v.toLocaleString())));
   rows.forEach((r, i) => {
     const y = T + i * R + R / 2, m = r.m;
@@ -74,13 +76,13 @@ export function rangeChart(rows, metric) {
 }
 /** 섹션 구성: 논문에 나오는 순서대로, 유형별 평균 단어 수 */
 export function sectionChart(sc, names) {
-  const t = [...sc.types].filter(x => x.share >= .03).sort((a, b) => a.pos - b.pos), R = 32, L = 128, W = 700, H = t.length * R + 4, top = Math.max(...t.map(x => x.mean)), X = v => (W - L - 190) * v / top;
-  const s = el('svg', { viewBox: `0 0 ${W} ${H}`, style: 'min-width:520px', role: 'group', 'aria-label': '섹션 유형별 평균 단어 수' });
+  const t = [...sc.types].filter(x => x.share >= .03).sort((a, b) => a.pos - b.pos), N = narrow(), R = 32, L = N ? 104 : 128, W = N ? 340 : 700, H = t.length * R + 4, top = Math.max(...t.map(x => x.mean)), X = v => (W - L - (N ? 66 : 190)) * v / top;
+  const s = el('svg', { viewBox: `0 0 ${W} ${H}`, style: N ? null : 'min-width:520px', role: 'group', 'aria-label': '섹션 유형별 평균 단어 수' });
   t.forEach((x, i) => {
     const y = i * R + R / 2;
-    s.append(el('text', { class: 'n', x: 0, y: y + 5 }, names[x.id]), el('rect', { x: L, y: y - 9, width: Math.max(3, X(x.mean)), height: 18, rx: 4, fill: 'var(--s1)', opacity: x.share < .5 ? .45 : 1 }),
-      el('text', { class: 'val', x: L + X(x.mean) + 8, y: y + 4 }, `${x.mean.toLocaleString()}단어`), el('text', { x: W, y: y + 4, 'text-anchor': 'end' }, `논문의 ${Math.round(x.share * 100)}%`),
-      hover(el('rect', { class: 'hit', x: 0, y: y - R / 2, width: W, height: R }), `${names[x.id]} 평균 ${x.mean.toLocaleString()}단어`, [`가운데 절반 ${x.p25.toLocaleString()}~${x.p75.toLocaleString()}`, `이 섹션이 있는 논문 ${Math.round(x.share * 100)}%`, `자주 쓰는 제목: ${x.names.join(', ')}`]));
+    s.append(...[el('text', { class: 'n', x: 0, y: y + 5 }, names[x.id]), el('rect', { x: L, y: y - 9, width: Math.max(3, X(x.mean)), height: 18, rx: 4, fill: 'var(--s1)', opacity: x.share < .5 ? .45 : 1 }),
+      el('text', { class: 'val', x: L + X(x.mean) + 8, y: y + 4 }, `${x.mean.toLocaleString()}단어`), N ? null : el('text', { x: W, y: y + 4, 'text-anchor': 'end' }, `논문의 ${Math.round(x.share * 100)}%`),
+      hover(el('rect', { class: 'hit', x: 0, y: y - R / 2, width: W, height: R }), `${names[x.id]} 평균 ${x.mean.toLocaleString()}단어`, [`가운데 절반 ${x.p25.toLocaleString()}~${x.p75.toLocaleString()}`, `이 섹션이 있는 논문 ${Math.round(x.share * 100)}%`, `자주 쓰는 제목: ${x.names.join(', ')}`])].filter(Boolean));
   });
   return s;
 }
@@ -91,15 +93,15 @@ export const ruleList = a => el('ul', { class: 'rules' }, a.map(r => el('li', {}
 const doy = s => { const d = new Date(s + 'T00:00Z'); return (d - Date.UTC(d.getUTCFullYear(), 0, 1)) / 864e5; };
 /** 전형적인 1년: 22~26년 회차의 투고 마감과 개최를 한 해 위에 겹쳐 그린다 */
 export function yearStrip(rows) {
-  const L = 112, W = 900, R = 34, T = 26, H = T + rows.length * R + 6, X = d => L + (W - L - 8) * d / 366;
-  const s = el('svg', { viewBox: `0 0 ${W} ${H}`, style: 'min-width:640px', role: 'group', 'aria-label': '월별 투고 마감과 개최 시기' });
-  for (let m = 0; m < 12; m++) { const a = X(doy(`2024-${String(m + 1).padStart(2, '0')}-01`)); s.append(el('line', { x1: a, x2: a, y1: 18, y2: H, stroke: 'var(--grid)' }), el('text', { x: a + 5, y: 12 }, `${m + 1}월`)); }
+  const N = narrow(), L = N ? 104 : 112, W = N ? 340 : 900, R = 34, T = 26, H = T + rows.length * R + 6, X = d => L + (W - L - 8) * d / 366;
+  const s = el('svg', { viewBox: `0 0 ${W} ${H}`, style: N ? null : 'min-width:640px', role: 'group', 'aria-label': '월별 투고 마감과 개최 시기' });
+  for (let m = 0; m < 12; m++) { const a = X(doy(`2024-${String(m + 1).padStart(2, '0')}-01`)); s.append(el('line', { x1: a, x2: a, y1: 18, y2: H, stroke: 'var(--grid)' }), el('text', { x: a + (N ? 2 : 5), y: 12 }, N ? (m % 3 ? '' : `${m + 1}월`) : `${m + 1}월`)); }
   rows.forEach((r, i) => {
     const y = T + i * R + R / 2; s.append(el('text', { class: 'n', x: 0, y: y + 5 }, r.name));
     r.ed.forEach(e => {
-      const o = .3 + .175 * (e.year - 2022), a = X(doy(e.start)), b = Math.max(X(doy(e.end)), a + 6), c = X(doy(e.submit));
+      const o = .3 + .175 * (e.year - 2022), a = X(doy(e.start)), b = Math.max(X(doy(e.end)), a + (N ? 4 : 6)), c = X(doy(e.submit));
       s.append(hover(el('rect', { x: a, y: y - 7, width: b - a, height: 14, rx: 3, fill: 'var(--s1)', opacity: o }), `${r.name} ${e.year} 개최`, [`${e.start.slice(0, 4)}년 ${range(e.start, e.end)}`, e.place]),
-        hover(el('circle', { cx: c, cy: y, r: 6, fill: 'var(--s2)', opacity: o, stroke: 'var(--card)', 'stroke-width': 1.5 }), `${r.name} ${e.year} 투고 마감`, [`${e.submit.slice(0, 4)}년 ${md(e.submit)}`]));
+        hover(el('circle', { cx: c, cy: y, r: N ? 4.5 : 6, fill: 'var(--s2)', opacity: o, stroke: 'var(--card)', 'stroke-width': 1.5 }), `${r.name} ${e.year} 투고 마감`, [`${e.submit.slice(0, 4)}년 ${md(e.submit)}`]));
     });
   });
   return s;
