@@ -3,7 +3,7 @@
 <title data-ko="만든 방법과 한계 | AI 학회 2026">Method and limits | AI Conferences 2026</title>
 <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');if(l==='ko')document.documentElement.lang='ko'}catch(e){if(/[?&]lang=ko/.test(location.search))document.documentElement.lang='ko'}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0e15'/%3E%3Ccircle cx='11' cy='19' r='5' fill='%23f0a35a'/%3E%3Ccircle cx='21' cy='12' r='4' fill='%23338ced'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css"></head><body>
+<link rel="stylesheet" href="style.css?v=f5a2dfeb"></head><body>
 <main class="wrap"><div data-l="en"><div class="prose"><h1>Method and limits</h1>
 <h2>Choosing the venues</h2><p>We combined the average scores in a <a href="https://gist.github.com/Pusnow/6eb933355b5cb8d31ef1abcb3c3e1206">list of top conferences recognised by Korean institutions</a> with the field labels on <a href="http://aideadlines.org/">aideadlines</a>: 5 in machine learning, 5 in computer vision, 5 in NLP, 2 in speech and 2 in robotics. For vision we left out graphics (SIGGRAPH) and multimedia (MM) and included WACV, a dedicated vision conference.</p>
 <h2>Dates and acceptance rates</h2><p>From the 2022–2027 records in <a href="https://github.com/ccfddl/ccf-deadlines">ccf-deadlines</a>, the source behind aideadlines. For venues with several rounds, the last regular deadline of the year stands for that edition.</p>
@@ -31,7 +31,7 @@
 <h2>주제와 지도</h2><p>제목과 초록의 핵심어 규칙으로 32개 주제를 정하고, 규칙만으로 불확실한 논문은 확실한 논문을 학습한 분류기가 배정했습니다. 논문 한 편에 주제 하나만 붙이므로 여러 분야에 걸친 논문은 한쪽으로만 잡힙니다.<span class="acc"></span> 지도는 제목과 초록의 단어 구성(TF-IDF)을 UMAP으로 펼친 것입니다. 가까운 논문은 비슷한 말을 쓴다는 뜻이며, 축 자체에는 의미가 없습니다.</p>
 <p>사이트의 모양은 <a href="https://jalammar.github.io/neurips_2026/">What is NeurIPS 2026 asking?</a>을 참고했습니다.</p></div></div></main>
 <script type="module">
-import {$,el,t,yr,site,chrome,YRS} from './app.js';
+import {$,el,t,yr,site,chrome,YRS} from './app.js?v=1a589d0f';
 chrome();const S=await site();
 document.querySelectorAll('.tbl').forEach(b=>b.append(el('table',{},el('thead',{},el('tr',{},el('th',{},t('Venue','학회')),YRS.map(y=>el('th',{},yr(y))))),el('tbody',{},S.order.map(v=>el('tr',{},el('td',{},v),YRS.map(y=>{const s=S.stats[v]?.[y];return el('td',{},s?`${s.used.toLocaleString()} / ${s.listed.toLocaleString()}${s.source==='arXiv'?'*':''}`:'–')})))))));
 document.querySelectorAll('.acc').forEach(e=>e.textContent=S.topic_check?` ${S.topic_check}`:'');

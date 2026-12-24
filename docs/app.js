@@ -54,6 +54,8 @@ export function chrome(over) {
   document.body.append(el('footer', {}, el('p', {}, t('These statistics come from reading public PDFs automatically, so individual papers can be off. Always check the official call before you submit. Rights to paper titles and texts belong to their authors.', '통계는 공개된 PDF를 자동으로 읽어 계산한 값이라 논문 한 편 단위로는 오차가 있습니다. 투고 전에는 반드시 학회의 공식 안내를 확인하세요. 논문 제목과 본문의 권리는 각 저자에게 있습니다.')),
     el('p', {}, el('a', { href: 'about.html' }, t('Method and limits', '만든 방법과 한계')), ' · ', el('a', { href: 'data/site.json' }, t('Data', '집계 데이터')), ' · ', el('a', { href: 'https://github.com/kimtaeyeong1229/conference_2026' }, 'GitHub'))));
   document.body.append(el('div', { id: 'tip', role: 'status' }));
+  const fit = () => document.querySelectorAll('table:not([data-fit])').forEach(fitTable); fit(); new MutationObserver(fit).observe(document.body, { childList: true, subtree: true });
+  document.addEventListener('click', () => tip(), true); addEventListener('scroll', () => tip(), { passive: true }); // 터치로 띄운 설명은 다른 곳을 누르거나 밀면 닫는다
 }
 // 툴팁: 제목은 외부 데이터이므로 텍스트 노드로만 넣는다
 export function tip(ev, title, lines = []) {
@@ -62,10 +64,24 @@ export function tip(ev, title, lines = []) {
   const r = ev.target?.getBoundingClientRect?.(), x = ev.clientX ?? r.left + r.width / 2, y = ev.clientY ?? r.top;
   t.style.left = Math.max(8, Math.min(innerWidth - t.offsetWidth - 8, x + 14)) + 'px'; t.style.top = (y + 18 + t.offsetHeight > innerHeight ? y - t.offsetHeight - 12 : y + 18) + 'px';
 }
-export const hover = (n, title, lines) => { n.setAttribute('tabindex', 0); n.setAttribute('aria-label', [title, ...lines].join(', ')); for (const e of ['pointermove', 'focus']) n.addEventListener(e, v => tip(v, title, lines)); for (const e of ['pointerleave', 'blur']) n.addEventListener(e, () => tip()); return n; };
+export const hover = (n, title, lines) => { n.setAttribute('tabindex', 0); n.setAttribute('aria-label', [title, ...lines].join(', ')); for (const e of ['pointermove', 'focus', 'click']) n.addEventListener(e, v => tip(v, title, lines)); n.addEventListener('pointerleave', v => v.pointerType !== 'touch' && tip()); n.addEventListener('blur', () => tip()); return n; };
 
 /** 휴대폰 폭이면 그래프를 좁은 규격으로 그린다 (가로로 밀지 않아도 다 보이게) */
-const narrow = () => innerWidth < 640;
+const phone = matchMedia('(max-width:639px)'), narrow = () => phone.matches;
+/** 화면을 돌려 휴대폰 폭을 넘나들면 그래프를 새 폭에 맞춰 다시 그린다 */
+export const onTurn = go => phone.addEventListener('change', () => go());
+/** 휴대폰에서 표가 옆으로 잘리지 않게, 칸마다 열 이름을 달아 둔다. 펼치는 표(fold)는 줄마다 여닫는 단추를 붙인다. 모양은 style.css가 정한다. */
+function fitTable(tb) {
+  if (tb.dataset.fit) return; tb.dataset.fit = 1;
+  const H = [...tb.querySelectorAll('thead th')].map(h => h.textContent), fold = tb.classList.contains('fold'), key = +tb.dataset.key || 0;
+  if (!fold && !tb.classList.contains('stack')) return void tb.classList.add('fit');
+  tb.querySelectorAll('tbody tr').forEach((tr, i) => {
+    [...tr.cells].forEach((c, j) => { if (j) c.dataset.l = H[j]; if (j && j === key) c.classList.add('key'); });
+    if (!fold) return;
+    const b = el('button', { class: 'tg', 'aria-label': t('Details for ', '자세히: ') + tr.cells[0].textContent }), set = o => { tr.classList.toggle('open', o); b.setAttribute('aria-expanded', String(o)); };
+    tr.cells[0].append(b); set(!i); tr.addEventListener('click', e => { if (innerWidth < 960 && !e.target.closest('a')) set(!tr.classList.contains('open')); });
+  });
+}
 export function ticks(max, n = 4) { const p = 10 ** Math.floor(Math.log10(max / n || 1)), s = [1, 2, 2.5, 5, 10].map(k => k * p).find(k => max / k <= n) || p * 10; const o = []; for (let v = 0; v < max + s * .999; v += s) o.push(+v.toFixed(6)); return o; }
 
 const half = x => t(`Middle half ${fmt(x.p25)}–${fmt(x.p75)}`, `가운데 절반 ${fmt(x.p25)}~${fmt(x.p75)}`);
