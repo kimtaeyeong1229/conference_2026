@@ -1,0 +1,153 @@
+// 공통 도구: 데이터 불러오기, DOM, 차트, 지도
+export const $ = (s, r = document) => r.querySelector(s);
+export function el(tag, attrs = {}, ...kids) {
+  const e = /^(svg|g|line|rect|circle|path|text)$/.test(tag) ? document.createElementNS('http://www.w3.org/2000/svg', tag) : document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) if (v != null && v !== false) k.startsWith('on') ? e.addEventListener(k.slice(2), v) : e.setAttribute(k, v);
+  for (const c of kids.flat()) if (c != null) e.append(c);
+  return e;
+}
+const getJSON = u => fetch(u).then(r => { if (!r.ok) throw Error(u + ' ' + r.status); return r.json(); });
+export const site = () => getJSON('data/site.json');
+export const MAPC = { CV: '#338ced', ML: '#e76624', NLP: '#00a888', SP: '#f2f2f2' };
+export const ML = { pages: '전체 쪽수', body_pages: '본문 쪽수', words: '본문 단어', sentences: '본문 문장', sections: '섹션', figures: '도식', tables: '표', equations: '번호 붙은 수식', refs: '참고문헌', abstract_words: '초록 단어' };
+export const fmt = v => v == null ? '–' : Number.isInteger(v) || Math.abs(v) >= 100 ? Math.round(v).toLocaleString('ko') : v.toFixed(1).replace(/\.0$/, '');
+export const pct = v => v == null ? '–' : (v * 100).toFixed(1) + '%';
+export const YRS = [2022, 2023, 2024, 2025, 2026];
+export const md = s => s ? `${+s.slice(5, 7)}월 ${+s.slice(8, 10)}일` : '–';
+export function range(a, b) { return a.slice(0, 7) === b.slice(0, 7) ? `${md(a)}~${+b.slice(8)}일` : `${md(a)}~${md(b)}`; }
+
+const PAGES = [['papers.html', '논문 지도'], ['venues.html', '학회별'], ['format.html', '포맷 비교'], ['calendar.html', '일정'], ['rules.html', '투고 규칙'], ['about.html', '만든 방법']];
+export function chrome(over) {
+  const here = location.pathname.split('/').pop() || 'index.html';
+  document.body.prepend(el('nav', { class: 'nav' + (over ? ' over' : ''), 'aria-label': '주 메뉴' }, el('b', {}, el('a', { href: 'index.html' }, 'AI 학회 2026')),
+    PAGES.map(([h, t]) => el('a', { href: h, 'aria-current': h === here ? 'page' : null }, t))));
+  document.body.append(el('footer', {}, el('p', {}, '통계는 공개된 PDF를 자동으로 읽어 계산한 값이라 논문 한 편 단위로는 오차가 있습니다. 투고 전에는 반드시 학회의 공식 안내를 확인하세요. 논문 제목과 본문의 권리는 각 저자에게 있습니다.'),
+    el('p', {}, el('a', { href: 'about.html' }, '만든 방법과 한계'), ' · ', el('a', { href: 'data/site.json' }, '집계 데이터'), ' · ', el('a', { href: 'https://github.com/kimtaeyeong1229/conference_2026' }, 'GitHub'))));
+  document.body.append(el('div', { id: 'tip', role: 'status' }));
+}
+// 툴팁: 제목은 외부 데이터이므로 텍스트 노드로만 넣는다
+export function tip(ev, title, lines = []) {
+  const t = $('#tip'); if (!title) { t.style.display = 'none'; return; }
+  t.replaceChildren(el('b', {}, title), ...lines.map(l => el('div', {}, l))); t.style.display = 'block';
+  const r = ev.target?.getBoundingClientRect?.(), x = ev.clientX ?? r.left + r.width / 2, y = ev.clientY ?? r.top;
+  t.style.left = Math.max(8, Math.min(innerWidth - t.offsetWidth - 8, x + 14)) + 'px'; t.style.top = (y + 18 + t.offsetHeight > innerHeight ? y - t.offsetHeight - 12 : y + 18) + 'px';
+}
+export const hover = (n, title, lines) => { n.setAttribute('tabindex', 0); n.setAttribute('aria-label', [title, ...lines].join(', ')); for (const e of ['pointermove', 'focus']) n.addEventListener(e, v => tip(v, title, lines)); for (const e of ['pointerleave', 'blur']) n.addEventListener(e, () => tip()); return n; };
+
+export function ticks(max, n = 4) { const p = 10 ** Math.floor(Math.log10(max / n || 1)), s = [1, 2, 2.5, 5, 10].map(k => k * p).find(k => max / k <= n) || p * 10; const o = []; for (let v = 0; v < max + s * .999; v += s) o.push(+v.toFixed(6)); return o; }
+
+/** 연도별 분포: 가운데 절반(25~75%) 막대 + 중앙값 점. 한 지표에 한 장. */
+export function yearChart(stats, metric) {
+  const W = 300, H = 168, L = 38, B = 22, T = 14, d = YRS.map(y => stats[y]?.metrics[metric]);
+  const tk = ticks(Math.max(...d.filter(Boolean).map(x => x.p75)) * 1.05 || 1, 3), top = tk.at(-1), Y = v => H - B - (H - B - T) * v / top, X = i => L + (W - L) * (i + .5) / 5;
+  const s = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'group', 'aria-label': `${ML[metric]} 연도별 분포` });
+  tk.forEach(v => s.append(el('line', { x1: L, x2: W, y1: Y(v), y2: Y(v), stroke: 'var(--grid)' }), el('text', { x: L - 6, y: Y(v) + 4, 'text-anchor': 'end' }, v.toLocaleString())));
+  let path = '', prev = false;
+  d.forEach((x, i) => { if (x) { path += `${prev ? 'L' : 'M'}${X(i)} ${Y(x.median)}`; } prev = !!x || prev; });
+  d.forEach((x, i) => { s.append(el('text', { x: X(i), y: H - 5, 'text-anchor': 'middle' }, YRS[i])); if (x) s.append(el('rect', { x: X(i) - 9, width: 18, y: Y(x.p75), height: Math.max(3, Y(x.p25) - Y(x.p75)), rx: 4, fill: 'var(--s1w)' })); });
+  s.append(el('path', { d: path, fill: 'none', stroke: 'var(--s1)', 'stroke-width': 2, 'stroke-linejoin': 'round' }));
+  const last = d.findLastIndex(Boolean);
+  d.forEach((x, i) => {
+    if (!x) return;
+    s.append(el('circle', { cx: X(i), cy: Y(x.median), r: 5, fill: 'var(--s1)', stroke: 'var(--card)', 'stroke-width': 2 }));
+    if (i === last) s.append(el('text', { class: 'n', x: X(i), y: Y(x.p75) - 6, 'text-anchor': 'middle' }, fmt(x.median)));
+    s.append(hover(el('rect', { class: 'hit', x: X(i) - 26, y: T, width: 52, height: H - B - T }), `${YRS[i]}년 중앙값 ${fmt(x.median)}`, [`가운데 절반 ${fmt(x.p25)}~${fmt(x.p75)}`, `평균 ${fmt(x.mean)}`, `논문 ${x.n.toLocaleString()}편`]));
+  });
+  return s;
+}
+/** 학회 비교: 가로 범위 막대. rows=[{name,href,m}] */
+export function rangeChart(rows, metric) {
+  const R = 30, L = 112, W = 860, T = 26, H = T + rows.length * R + 8, tk = ticks(Math.max(...rows.map(r => r.m?.p90 || 0)) || 1, 6), top = tk.at(-1), X = v => L + (W - L - 46) * v / top;
+  const s = el('svg', { viewBox: `0 0 ${W} ${H}`, style: 'min-width:560px', role: 'group', 'aria-label': `${ML[metric]} 학회별 분포` });
+  tk.forEach(v => s.append(el('line', { x1: X(v), x2: X(v), y1: T - 6, y2: H - 6, stroke: 'var(--grid)' }), el('text', { x: X(v), y: 12, 'text-anchor': 'middle' }, v.toLocaleString())));
+  rows.forEach((r, i) => {
+    const y = T + i * R + R / 2, m = r.m;
+    s.append(el('text', { class: 'n', x: 0, y: y + 5 }, r.name));
+    if (!m) { s.append(el('text', { x: L, y: y + 4 }, r.why)); return; }
+    s.append(el('line', { x1: X(m.p10), x2: X(m.p90), y1: y, y2: y, stroke: 'var(--s1)', 'stroke-width': 1.5, opacity: .55 }),
+      el('rect', { x: X(m.p25), width: Math.max(3, X(m.p75) - X(m.p25)), y: y - 7, height: 14, rx: 4, fill: 'var(--s1w)' }),
+      el('circle', { cx: X(m.median), cy: y, r: 5, fill: 'var(--s1)', stroke: 'var(--card)', 'stroke-width': 2 }),
+      el('text', { class: 'val', x: X(m.p90) + 8, y: y + 4 }, fmt(m.median)),
+      hover(el('rect', { class: 'hit', x: L, y: y - R / 2, width: W - L, height: R }), `${r.name} 중앙값 ${fmt(m.median)}`, [`가운데 절반 ${fmt(m.p25)}~${fmt(m.p75)}`, `10~90% ${fmt(m.p10)}~${fmt(m.p90)}`, `논문 ${m.n.toLocaleString()}편`]));
+  });
+  return s;
+}
+/** 섹션 구성: 논문에 나오는 순서대로, 유형별 평균 단어 수 */
+export function sectionChart(sc, names) {
+  const t = [...sc.types].filter(x => x.share >= .03).sort((a, b) => a.pos - b.pos), R = 32, L = 128, W = 700, H = t.length * R + 4, top = Math.max(...t.map(x => x.mean)), X = v => (W - L - 190) * v / top;
+  const s = el('svg', { viewBox: `0 0 ${W} ${H}`, style: 'min-width:520px', role: 'group', 'aria-label': '섹션 유형별 평균 단어 수' });
+  t.forEach((x, i) => {
+    const y = i * R + R / 2;
+    s.append(el('text', { class: 'n', x: 0, y: y + 5 }, names[x.id]), el('rect', { x: L, y: y - 9, width: Math.max(3, X(x.mean)), height: 18, rx: 4, fill: 'var(--s1)', opacity: x.share < .5 ? .45 : 1 }),
+      el('text', { class: 'val', x: L + X(x.mean) + 8, y: y + 4 }, `${x.mean.toLocaleString()}단어`), el('text', { x: W, y: y + 4, 'text-anchor': 'end' }, `논문의 ${Math.round(x.share * 100)}%`),
+      hover(el('rect', { class: 'hit', x: 0, y: y - R / 2, width: W, height: R }), `${names[x.id]} 평균 ${x.mean.toLocaleString()}단어`, [`가운데 절반 ${x.p25.toLocaleString()}~${x.p75.toLocaleString()}`, `이 섹션이 있는 논문 ${Math.round(x.share * 100)}%`, `자주 쓰는 제목: ${x.names.join(', ')}`]));
+  });
+  return s;
+}
+export const RF = { page_limit: '분량', template: '양식과 부록', author_limits: '저자와 투고 편수 제한', reviewer_duty: '리뷰어 의무', anonymity: '익명성과 사전 공개', dual_submission: '중복 투고', llm_policy: 'AI 사용', required_sections: '필수 항목과 체크리스트', dates: '일정', process: '심사 절차와 비용', presentation: '발표와 등록', desk_reject: '심사 없이 거절되는 경우', new_in_2027: '이번에 달라진 점' };
+/** 규칙 목록. 27년판이 아닌 근거에는 연도를 붙인다. */
+export const ruleList = a => el('ul', { class: 'rules' }, a.map(r => el('li', {}, r.text, ' ', r.edition !== 2027 && r.url ? el('span', { class: 'tag' }, r.edition === 'ARR' ? 'ARR 공통' : Number.isInteger(r.edition) ? `${r.edition}년 기준` : r.edition) : null, r.url ? el('a', { href: r.url, target: '_blank', rel: 'noopener', class: 'src' }, '출처') : null)));
+
+const doy = s => { const d = new Date(s + 'T00:00Z'); return (d - Date.UTC(d.getUTCFullYear(), 0, 1)) / 864e5; };
+/** 전형적인 1년: 22~26년 회차의 투고 마감과 개최를 한 해 위에 겹쳐 그린다 */
+export function yearStrip(rows) {
+  const L = 112, W = 900, R = 34, T = 26, H = T + rows.length * R + 6, X = d => L + (W - L - 8) * d / 366;
+  const s = el('svg', { viewBox: `0 0 ${W} ${H}`, style: 'min-width:640px', role: 'group', 'aria-label': '월별 투고 마감과 개최 시기' });
+  for (let m = 0; m < 12; m++) { const a = X(doy(`2024-${String(m + 1).padStart(2, '0')}-01`)); s.append(el('line', { x1: a, x2: a, y1: 18, y2: H, stroke: 'var(--grid)' }), el('text', { x: a + 5, y: 12 }, `${m + 1}월`)); }
+  rows.forEach((r, i) => {
+    const y = T + i * R + R / 2; s.append(el('text', { class: 'n', x: 0, y: y + 5 }, r.name));
+    r.ed.forEach(e => {
+      const o = .3 + .175 * (e.year - 2022), a = X(doy(e.start)), b = Math.max(X(doy(e.end)), a + 6), c = X(doy(e.submit));
+      s.append(hover(el('rect', { x: a, y: y - 7, width: b - a, height: 14, rx: 3, fill: 'var(--s1)', opacity: o }), `${r.name} ${e.year} 개최`, [`${e.start.slice(0, 4)}년 ${range(e.start, e.end)}`, e.place]),
+        hover(el('circle', { cx: c, cy: y, r: 6, fill: 'var(--s2)', opacity: o, stroke: 'var(--card)', 'stroke-width': 1.5 }), `${r.name} ${e.year} 투고 마감`, [`${e.submit.slice(0, 4)}년 ${md(e.submit)}`]));
+    });
+  });
+  return s;
+}
+export const stripLegend = () => el('ul', { class: 'legend' }, el('li', {}, el('i', { style: 'background:var(--s2)' }), '투고 마감'), el('li', {}, el('i', { style: 'background:var(--s1);border-radius:3px' }), '개최'), el('li', {}, '색이 진할수록 최근 회차(2022→2026)'));
+
+/** 논문 지도. 바탕은 항상 어둡고, 분야별 색 네 가지만 쓴다. */
+export class PaperMap {
+  constructor(cv, data, site, { interactive = false, onPick, onHover } = {}) {
+    Object.assign(this, { cv, d: data, site, k: 1, cx: .5, cy: .5, on: null, sel: -1 });
+    this.f = site.order.map(v => MAPC[site.cycles[v].field]); this.ctx = cv.getContext('2d');
+    new ResizeObserver(() => this.draw()).observe(cv);
+    if (!interactive) return;
+    const pt = new Map(); let moved = 0, pinch = 0;
+    cv.addEventListener('wheel', e => { e.preventDefault(); this.zoom(Math.exp(-e.deltaY * .0015), e.offsetX, e.offsetY); }, { passive: false });
+    cv.addEventListener('pointerdown', e => { cv.setPointerCapture(e.pointerId); pt.set(e.pointerId, [e.offsetX, e.offsetY]); moved = 0; pinch = 0; });
+    cv.addEventListener('pointermove', e => {
+      const p = pt.get(e.pointerId);
+      if (!p) { const i = this.near(e.offsetX, e.offsetY); cv.style.cursor = i < 0 ? 'grab' : 'pointer'; onHover?.(e, i); return; }
+      const dx = e.offsetX - p[0], dy = e.offsetY - p[1]; pt.set(e.pointerId, [e.offsetX, e.offsetY]); moved += Math.abs(dx) + Math.abs(dy);
+      if (pt.size === 2) { const [a, b] = [...pt.values()], q = Math.hypot(a[0] - b[0], a[1] - b[1]); if (pinch) this.zoom(q / pinch, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2); pinch = q; }
+      else { const s = this.s(); this.cx -= dx / s; this.cy -= dy / s; this.draw(); }
+    });
+    for (const n of ['pointerup', 'pointercancel']) cv.addEventListener(n, e => { if (n === 'pointerup' && moved < 6 && pt.size === 1) { const i = this.near(e.offsetX, e.offsetY, 14); if (i >= 0) onPick?.(i); } pt.delete(e.pointerId); pinch = 0; });
+    cv.addEventListener('pointerleave', e => onHover?.(e, -1));
+  }
+  s() { return Math.min(this.cv.clientWidth, this.cv.clientHeight) * .96 * this.k; }
+  xy(i) { const s = this.s(); return [(this.d.x[i] / 4095 - this.cx) * s + this.cv.clientWidth * (this.ox ?? .5), (this.d.y[i] / 4095 - this.cy) * s + this.cv.clientHeight / 2]; }
+  zoom(f, px, py) { const s = this.s(), k = Math.max(.8, Math.min(40, this.k * f)), W = this.cv.clientWidth * (this.ox ?? .5), H = this.cv.clientHeight / 2; const ux = this.cx + ((px ?? W) - W) / s, uy = this.cy + ((py ?? H) - H) / s; this.k = k; const t = this.s(); this.cx = ux - ((px ?? W) - W) / t; this.cy = uy - ((py ?? H) - H) / t; this.draw(); }
+  near(x, y, r = 10) { let b = -1, bd = r * r; for (let i = 0; i < this.d.n; i++) { if (this.on && !this.on[i]) continue; const [a, c] = this.xy(i), q = (a - x) ** 2 + (c - y) ** 2; if (q < bd) { bd = q; b = i; } } return b; }
+  draw() { if (!this.raf) this.raf = requestAnimationFrame(() => { this.raf = 0; this.paint(); }); }
+  paint() {
+    const { cv, ctx, d } = this, D = Math.min(devicePixelRatio || 1, 2), W = cv.clientWidth, H = cv.clientHeight; if (!W) return;
+    if (cv.width !== W * D | 0 || cv.height !== H * D | 0) { cv.width = W * D | 0; cv.height = H * D | 0; }
+    ctx.setTransform(D, 0, 0, D, 0, 0); ctx.clearRect(0, 0, W, H);
+    const r = Math.min(5, (d.n > 8000 ? .85 : 1.5) * Math.sqrt(this.k) * Math.max(.8, Math.min(W, H) / 600));
+    const pass = (test, col, a, q) => { ctx.globalAlpha = a; const g = new Map(); for (let i = 0; i < d.n; i++) if (test(i)) { const [x, y] = this.xy(i); if (x < -5 || y < -5 || x > W + 5 || y > H + 5) continue; const c = col || this.f[d.v[i]]; if (!g.has(c)) g.set(c, new Path2D()); const p = g.get(c); p.moveTo(x + q, y); p.arc(x, y, q, 0, 6.3); } for (const [c, p] of g) { ctx.fillStyle = c; ctx.fill(p); } };
+    if (this.on) { pass(i => !this.on[i], '#5b6478', .35, r * .8); pass(i => this.on[i], null, .95, r * 1.25); } else pass(() => true, null, .72, r);
+    ctx.globalAlpha = 1;
+    if (this.sel >= 0) { const [x, y] = this.xy(this.sel); ctx.beginPath(); ctx.arc(x, y, r + 6, 0, 6.3); ctx.strokeStyle = '#ffcf70'; ctx.lineWidth = 2.5; ctx.stroke(); }
+    if (this.labels) {
+      ctx.font = '600 13px -apple-system,"Apple SD Gothic Neo",sans-serif'; ctx.textAlign = 'center'; const used = [];
+      for (const l of this.labels) { const s = this.s(), x = (l.x / 4095 - this.cx) * s + W * (this.ox ?? .5), y = (l.y / 4095 - this.cy) * s + H / 2, w = ctx.measureText(l.t).width / 2 + 6; if (x < w || x > W - w || y < 14 || y > H - 44 || used.some(u => Math.abs(u[0] - x) < u[2] + w && Math.abs(u[1] - y) < 20)) continue; used.push([x, y, w]); ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(11,14,21,.85)'; ctx.lineJoin = 'round'; ctx.strokeText(l.t, x, y); ctx.fillStyle = '#fff'; ctx.fillText(l.t, x, y); }
+    }
+  }
+}
+export const loadMap = () => getJSON('data/map.json');
+export const loadPapers = () => getJSON('data/papers.json');
+/** 주제 이름표 위치 = 그 주제 논문 좌표의 중앙값 */
+export function topicLabels(d, site) { const g = new Map(); for (let i = 0; i < d.n; i++) { const t = d.t[i]; if (!g.has(t)) g.set(t, [[], []]); g.get(t)[0].push(d.x[i]); g.get(t)[1].push(d.y[i]); } const med = a => a.sort((p, q) => p - q)[a.length >> 1]; return [...g].filter(([t]) => site.topics[t].id !== 'etc').sort((a, b) => b[1][0].length - a[1][0].length).map(([t, [x, y]]) => ({ t: site.topics[t].ko, x: med(x), y: med(y), n: x.length, id: t })); }
+export const mapLegend = site => el('ul', { class: 'legend' }, site.fields.map(([k, n]) => el('li', {}, el('i', { style: `background:${MAPC[k]}` }), n)));

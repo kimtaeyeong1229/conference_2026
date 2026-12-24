@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>학회별 정보 | AI 학회 2026</title><meta name="description" content="17개 AI 학회의 투고 주기, 채택률, 2022~2026년 논문 포맷 통계"><meta property="og:title" content="학회별 정보 | AI 학회 2026"><meta property="og:description" content="17개 AI 학회의 투고 주기, 채택률, 2022~2026년 논문 포맷 통계">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0e15'/%3E%3Ccircle cx='11' cy='19' r='5' fill='%23f0a35a'/%3E%3Ccircle cx='21' cy='12' r='4' fill='%23338ced'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css"></head><body>
+<main class="wrap"><div class="pills" id="pick"></div><div id="body"></div></main>
+<script type="module">
+import {$,el,site,chrome,yearChart,yearStrip,stripLegend,ML,fmt,pct,YRS,md,range,sectionChart,RF,ruleList} from './app.js';
+chrome();const S=await site();
+function show(){const v=S.order.includes(decodeURIComponent(location.hash.slice(1)))?decodeURIComponent(location.hash.slice(1)):S.order[0],c=S.cycles[v],st=S.stats[v]||{};document.title=`${v} | AI 학회 2026`;
+ $('#pick').replaceChildren(...S.fields.flatMap(([k,n])=>[el('span',{class:'muted',style:'align-self:center;margin:0 2px 0 8px'},n),...S.order.filter(x=>S.cycles[x].field===k).map(x=>el('a',{class:'pill',href:'#'+x,'aria-current':x===v?'page':null},x))]));
+ const ys=YRS.filter(y=>st[y]),ly=ys.at(-1),L=st[ly],m=L.metrics,B=$('#body');
+ const ed=c.editions,past=ed.filter(e=>e.year<=2026),nx=ed.find(e=>e.year===2027);
+ const mode=o=>{const q=Object.entries(o||{}).sort((a,b)=>b[1]-a[1])[0];return q?+q[0]:null};
+ const mon=a=>{const q=[...new Set(a.map(s=>+s.slice(5,7)))];return q.sort((x,y)=>a.filter(s=>+s.slice(5,7)===y).length-a.filter(s=>+s.slice(5,7)===x).length).slice(0,2).sort((x,y)=>x-y).map(x=>x+'월').join('·')};
+ B.replaceChildren(el('h1',{style:'margin-top:30px'},v),el('p',{class:'lede'},`${c.full}. ${c.freq==='매년'?'매년':c.freq} 열립니다. 최근 다섯 해에는 주로 ${mon(past.map(e=>e.submit))}에 원고를 받아 ${mon(past.map(e=>e.start))}에 개최했습니다.`),
+ nx?el('p',{class:'note'},`다음 회차는 2027년 ${range(nx.start,nx.end)} ${nx.place}입니다. 투고 마감은 ${nx.submit.slice(0,4)}년 ${md(nx.submit)}입니다.`):null,
+ el('h2',{style:'margin-top:40px'},'투고와 개최'),el('div',{class:'card'},el('div',{class:'scroll'},yearStrip([{name:v,ed:past}])),stripLegend()),
+ el('div',{class:'scroll',style:'margin-top:14px'},el('table',{},el('thead',{},el('tr',{},['회차','초록 마감','논문 마감','개최','장소','투고','채택','채택률'].map((t,i)=>el('th',{class:i&&i<5?'tl':''},t)))),el('tbody',{},ed.map(e=>el('tr',{},el('td',{},el('a',{href:e.link,rel:'noopener',target:'_blank'},String(e.year))),el('td',{class:'tl'},e.abstract||'–'),el('td',{class:'tl'},e.submit),el('td',{class:'tl'},range(e.start,e.end)),el('td',{class:'w'},e.place),el('td',{},e.submitted?.toLocaleString()??'–'),el('td',{},e.accepted?.toLocaleString()??'–'),el('td',{},pct(e.rate))))))),
+ ...rules(S.rules?.[v]),
+ el('h2',{style:'margin-top:52px'},`${ly}년 논문 한 편의 모습`),el('p',{class:'muted'},`${L.used.toLocaleString()}편의 중앙값${L.source==='arXiv'?' (arXiv 공개본 기준)':''}`),
+ el('div',{class:'tiles'},['words','sentences','sections','figures','tables','refs'].map(k=>el('div',{class:'card tile'},el('div',{class:'l'},ML[k]),el('div',{class:'v'},fmt(m[k]?.median)),el('div',{class:'d'},m[k]?`절반이 ${fmt(m[k].p25)}~${fmt(m[k].p75)}`:''))),el('div',{class:'card tile'},el('div',{class:'l'},'가장 흔한 본문 쪽수'),el('div',{class:'v'},fmt(mode(L.hist.body_pages))),el('div',{class:'d'},'참고문헌 앞까지'))),
+ el('h2',{style:'margin-top:52px',id:'sec'},'섹션 구성'),el('div',{class:'bar'},el('div',{class:'pills',id:'sy'})),el('div',{id:'sb'}),
+ el('h2',{style:'margin-top:52px'},'2022~2026년 변화'),el('p',{class:'muted'},'점은 중앙값, 옅은 막대는 가운데 절반의 범위입니다.'+(ys.length<5?` ${YRS.filter(y=>!st[y]).join('·')}년은 열리지 않았거나 자료가 없습니다.`:'')),
+ el('div',{class:'grid'},S.metrics.map(k=>el('div',{class:'card'},el('h3',{style:'font-size:16px'},ML[k]),yearChart(st,k)))),
+ el('details',{},el('summary',{},'표로 보기'),el('div',{class:'scroll'},el('table',{},el('thead',{},el('tr',{},el('th',{},'중앙값'),ys.map(y=>el('th',{},y+'년')))),el('tbody',{},S.metrics.map(k=>el('tr',{},el('td',{},ML[k]),ys.map(y=>el('td',{},fmt(st[y].metrics[k]?.median))))),el('tr',{},el('td',{},'집계한 논문'),ys.map(y=>el('td',{},st[y].used.toLocaleString()))))))),
+ el('h2',{style:'margin-top:52px'},'세부 주제별 포맷'),el('div',{class:'bar'},el('div',{class:'pills',id:'ty'})),el('div',{class:'scroll',id:'tt'}));
+ const topic=y=>{$('#ty').replaceChildren(...ys.map(q=>el('button',{class:'pill','aria-pressed':q===y?'true':'false',onclick:()=>topic(q)},q+'년')));const T=st[y].topics,nm=Object.fromEntries(S.topics.map(t=>[t.id,t.ko])),K=['body_pages','words','sentences','sections','figures','tables','refs'];
+  $('#tt').replaceChildren(el('table',{},el('thead',{},el('tr',{},el('th',{},'주제'),el('th',{},'논문'),K.map(k=>el('th',{},ML[k])))),el('tbody',{},Object.entries(T).map(([id,t])=>el('tr',{class:t.n<10?'low':''},el('td',{},y===2026&&id!=='etc'?el('a',{href:`papers.html#v=${v}&t=${id}`},nm[id]):nm[id]),el('td',{},t.n.toLocaleString()),K.map(k=>el('td',{},fmt(t[k]))))))),el('p',{class:'muted'},'각 칸은 중앙값입니다. 10편이 안 되는 주제는 흐리게 표시했으니 참고만 하세요.'))};topic(ly);
+ const N=Object.fromEntries(S.sectypes),sec=y=>{const c=st[y].secs;$('#sy').replaceChildren(...ys.map(q=>el('button',{class:'pill','aria-pressed':q===y?'true':'false',onclick:()=>sec(q)},q+'년')));
+  if(!c){$('#sb').replaceChildren(el('p',{class:'muted'},'섹션 제목을 읽을 수 있는 논문이 없습니다.'));return}
+  $('#sb').replaceChildren(el('p',{class:'lede',style:'margin-bottom:16px'},`섹션은 평균 ${c.count_mean}개이고, 섹션 하나에 평균 ${c.per_section.toLocaleString()}단어를 씁니다.`),
+   el('div',{class:'card'},el('h3',{style:'font-size:16px'},'섹션별 평균 단어 수'),el('div',{class:'scroll'},sectionChart(c,N)),el('p',{class:'muted',style:'margin:10px 0 0'},'위에서부터 논문에 나오는 순서입니다. 평균은 그 섹션이 있는 논문만으로 계산했고, 절반이 안 되는 논문에만 있는 섹션은 옅게 표시했습니다.')),
+   el('h3',{style:'margin-top:26px'},'자주 쓰는 순서'),el('ol',{class:'rules'},c.orders.map(([o,p])=>el('li',{},o.map(k=>N[k]).join(' → '),' ',el('span',{class:'tag'},Math.round(p*100)+'%')))),
+   el('details',{},el('summary',{},'표로 보기'),el('div',{class:'scroll'},el('table',{},el('thead',{},el('tr',{},['섹션','있는 논문','평균 단어','중앙값','본문 비중','자주 쓰는 제목'].map((t,i)=>el('th',{class:i===5?'tl':''},t)))),el('tbody',{},[...c.types].sort((a,b)=>a.pos-b.pos).map(t=>el('tr',{class:t.share*c.n<10?'low':''},el('td',{},N[t.id]),el('td',{},Math.round(t.share*100)+'%'),el('td',{},t.mean.toLocaleString()),el('td',{},t.median.toLocaleString()),el('td',{},pct(t.frac)),el('td',{class:'w'},t.names.join(', ')))))))))};sec(ly);}
+function rules(r){if(!r)return[];const n=Object.entries(r.fields).filter(([k,a])=>RF[k]&&a.length);
+ return[el('h2',{style:'margin-top:52px',id:'rules'},r.edition===2027?'2027년 투고 규칙':`투고 규칙 (${r.edition}년 기준)`),el('p',{class:'muted'},`${r.status} · ${r.checked} 확인. 투고 전에 출처의 최신 공지를 다시 확인하세요.`),
+ el('div',{class:'card'},el('h3',{style:'font-size:16px'},'먼저 볼 것'),el('ul',{class:'rules'},r.summary.map(t=>el('li',{},t)))),
+ ...Object.keys(RF).filter(k=>n.some(x=>x[0]===k)).map(k=>el('details',{class:'rf',open:['page_limit','author_limits','reviewer_duty'].includes(k)?'':null},el('summary',{},RF[k]),ruleList(r.fields[k])))]}
+addEventListener('hashchange',()=>{show();scrollTo(0,0)});show();
+</script></body></html>

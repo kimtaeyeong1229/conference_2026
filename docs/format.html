@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>포맷 비교 | AI 학회 2026</title><meta name="description" content="17개 AI 학회 논문의 단어 수, 문장 수, 쪽수, 섹션, 도식, 표 비교 (2022~2026)"><meta property="og:title" content="포맷 비교 | AI 학회 2026"><meta property="og:description" content="17개 AI 학회 논문의 단어 수, 문장 수, 쪽수, 섹션, 도식, 표 비교 (2022~2026)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0e15'/%3E%3Ccircle cx='11' cy='19' r='5' fill='%23f0a35a'/%3E%3Ccircle cx='21' cy='12' r='4' fill='%23338ced'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css"></head><body>
+<main class="wrap"><h1>학회별 논문 포맷 비교</h1><p class="lede">점은 중앙값, 옅은 막대는 가운데 절반, 가는 선은 10~90% 범위입니다. 2022~2025년은 학회마다 약 300편(AAAI는 400~500편)을 무작위로 뽑았고, 2026년은 내려받은 논문 전체입니다.</p>
+<div class="bar"><div class="pills" id="y"></div><select id="f" aria-label="분야"></select></div><div class="bar pills" id="m"></div><div class="card"><h2 style="font-size:21px" id="h"></h2><div class="scroll" id="c"></div></div>
+<h2 style="margin-top:56px">연도별 중앙값</h2><p class="muted" id="tn"></p><div class="scroll" id="t"></div>
+<h2 style="margin-top:56px">섹션별 분량</h2><p class="muted" id="sn"></p><div class="scroll" id="s"></div>
+<h2 style="margin-top:56px">주제에 따라 얼마나 다른가</h2><p class="muted" id="gn"></p><div class="scroll" id="g"></div></main>
+<script type="module">
+import {$,el,site,chrome,rangeChart,ML,fmt,YRS} from './app.js';
+chrome();const S=await site();let y=2026,m='words',f='';
+$('#f').append(el('option',{value:''},'모든 분야'),...S.fields.map(([k,n])=>el('option',{value:k},n)));$('#f').onchange=e=>{f=e.target.value;draw()};
+function draw(){const btn=(t,on,go)=>el('button',{class:'pill','aria-pressed':on?'true':'false',onclick:go},t);
+ $('#y').replaceChildren(...YRS.map(q=>btn(q+'년',q===y,()=>{y=q;draw()})));$('#m').replaceChildren(...S.metrics.map(k=>btn(ML[k],k===m,()=>{m=k;draw()})));
+ const vs=S.order.filter(v=>!f||S.cycles[v].field===f);$('#h').textContent=`${ML[m]}, ${y}년`;
+ $('#c').replaceChildren(rangeChart(vs.map(v=>({name:v,m:S.stats[v]?.[y]?.metrics[m],why:S.cycles[v].editions.some(e=>e.year===y)?'내려받을 수 있는 논문 없음':`${y}년에는 열리지 않음`})),m));
+ $('#tn').textContent=`${ML[m]}의 중앙값입니다.`;
+ $('#t').replaceChildren(el('table',{},el('thead',{},el('tr',{},el('th',{},'학회'),YRS.map(q=>el('th',{},q+'년')))),el('tbody',{},vs.map(v=>el('tr',{},el('td',{},el('a',{href:'venues.html#'+v},v)),YRS.map(q=>el('td',{},fmt(S.stats[v]?.[q]?.metrics[m]?.median))))))));
+ const sv=vs.filter(v=>S.stats[v]?.[y]?.secs);$('#sn').textContent=`${y}년 섹션 유형별 평균 단어 수입니다. 그 섹션이 있는 논문만으로 계산했고, 10%가 안 되는 논문에만 있는 섹션은 비웠습니다.`;
+ $('#s').replaceChildren(el('table',{},el('thead',{},el('tr',{},el('th',{},'학회'),el('th',{},'섹션 수 평균'),el('th',{},'섹션당 단어'),S.sectypes.map(t=>el('th',{},t[1])))),el('tbody',{},sv.map(v=>{const c=S.stats[v][y].secs;return el('tr',{},el('td',{},el('a',{href:'venues.html#'+v},v)),el('td',{},c.count_mean.toFixed(1)),el('td',{},c.per_section.toLocaleString()),S.sectypes.map(([k])=>{const t=c.types.find(t=>t.id===k);return el('td',{},t&&t.share>=.1?t.mean.toLocaleString():'')}))}))));
+ const has=vs.filter(v=>S.stats[v]?.[y]),ts=S.topics.filter(t=>has.some(v=>(S.stats[v][y].topics[t.id]?.n||0)>=10));
+ $('#gn').textContent=`${y}년 ${ML[m]}의 주제별 중앙값입니다. 10편 이상인 칸만 채웠습니다.`;
+ $('#g').replaceChildren(el('table',{},el('thead',{},el('tr',{},el('th',{},'주제'),has.map(v=>el('th',{},v)))),el('tbody',{},ts.map(t=>el('tr',{},el('td',{},t.ko),has.map(v=>{const c=S.stats[v][y].topics[t.id];return el('td',{},c?.n>=10?fmt(c[m]):'')}))))));}
+draw();
+</script></body></html>

@@ -1,0 +1,3755 @@
+[
+{
+"title": "3D CVT-GAN: A 3D Convolutional Vision Transformer-GAN for PET Reconstruction",
+"url": "https://conferences.miccai.org/2022/papers/001-Paper1347.html",
+"pdf": null,
+"id": "MICCAI2022-00001"
+},
+{
+"title": "3D Global Fourier Network for Alzheimer’s Disease Diagnosis using Structural MRI",
+"url": "https://conferences.miccai.org/2022/papers/002-Paper1233.html",
+"pdf": null,
+"id": "MICCAI2022-00002"
+},
+{
+"title": "4D-OR: Semantic Scene Graphs for OR Domain Modeling",
+"url": "https://conferences.miccai.org/2022/papers/003-Paper1512.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.11937v1.pdf",
+"id": "MICCAI2022-00003",
+"arxiv": "2203.11937"
+},
+{
+"title": "A Comprehensive Study of Modern Architectures and Regularization Approaches on CheXpert5000",
+"url": "https://conferences.miccai.org/2022/papers/004-Paper2655.html",
+"pdf": null,
+"id": "MICCAI2022-00004"
+},
+{
+"title": "A Deep-Discrete Learning Framework for Spherical Surface Registration",
+"url": "https://conferences.miccai.org/2022/papers/005-Paper1525.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.12999v1.pdf",
+"id": "MICCAI2022-00005",
+"arxiv": "2203.12999"
+},
+{
+"title": "A Geometry-Constrainted Deformable Attention Network for Aortic Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/006-Paper1155.html",
+"pdf": null,
+"id": "MICCAI2022-00006"
+},
+{
+"title": "A Hybrid Propagation Network for Interactive Volumetric Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/007-Paper1247.html",
+"pdf": null,
+"id": "MICCAI2022-00007"
+},
+{
+"title": "A Learnable Variational Model for Joint Multimodal MRI Reconstruction and Synthesis",
+"url": "https://conferences.miccai.org/2022/papers/008-Paper0063.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2204/2204.03804v2.pdf",
+"id": "MICCAI2022-00008",
+"arxiv": "2204.03804"
+},
+{
+"title": "A Medical Semantic-Assisted Transformer for Radiographic Report Generation",
+"url": "https://conferences.miccai.org/2022/papers/009-Paper1374.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.10358v1.pdf",
+"id": "MICCAI2022-00009",
+"arxiv": "2208.10358"
+},
+{
+"title": "A Multi-task Network with Weight Decay Skip Connection Training for Anomaly Detection in Retinal Fundus Images",
+"url": "https://conferences.miccai.org/2022/papers/010-Paper1785.html",
+"pdf": null,
+"id": "MICCAI2022-00010"
+},
+{
+"title": "A New Dataset and A Baseline Model for Breast Lesion Detection in Ultrasound Videos",
+"url": "https://conferences.miccai.org/2022/papers/011-Paper1016.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00141v1.pdf",
+"id": "MICCAI2022-00011",
+"arxiv": "2207.00141"
+},
+{
+"title": "A Novel Deep Learning System for Breast Lesion Risk Stratification in Ultrasound Images",
+"url": "https://conferences.miccai.org/2022/papers/012-Paper0202.html",
+"pdf": null,
+"id": "MICCAI2022-00012"
+},
+{
+"title": "A Novel Fusion Network for Morphological Analysis of Common Iliac Artery",
+"url": "https://conferences.miccai.org/2022/papers/013-Paper0975.html",
+"pdf": null,
+"id": "MICCAI2022-00013"
+},
+{
+"title": "A Novel Knowledge Keeper Network for 7T-Free But 7T-Guided Brain Tissue Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/014-Paper1405.html",
+"pdf": null,
+"id": "MICCAI2022-00014"
+},
+{
+"title": "A Penalty Approach for Normalizing Feature Distributions to Build Confounder-Free Models",
+"url": "https://conferences.miccai.org/2022/papers/015-Paper1881.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.04607v1.pdf",
+"id": "MICCAI2022-00015",
+"arxiv": "2207.04607"
+},
+{
+"title": "A Projection-Based K-space Transformer Network for Undersampled Radial MRI Reconstruction with Limited Training Subjects",
+"url": "https://conferences.miccai.org/2022/papers/016-Paper2636.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.07219v2.pdf",
+"id": "MICCAI2022-00016",
+"arxiv": "2206.07219"
+},
+{
+"title": "A Robust Volumetric Transformer for Accurate 3D Tumor Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/017-Paper0545.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2111/2111.13300v2.pdf",
+"id": "MICCAI2022-00017",
+"arxiv": "2111.13300"
+},
+{
+"title": "A Self-Guided Framework for Radiology Report Generation",
+"url": "https://conferences.miccai.org/2022/papers/018-Paper0114.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.09378v1.pdf",
+"id": "MICCAI2022-00018",
+"arxiv": "2206.09378"
+},
+{
+"title": "A Sense of Direction in Biomedical Neural Networks",
+"url": "https://conferences.miccai.org/2022/papers/019-Paper0199.html",
+"pdf": null,
+"id": "MICCAI2022-00019"
+},
+{
+"title": "A Spatiotemporal Model for Precise and Efficient Fully-automatic 3D Motion Correction in OCT",
+"url": "https://conferences.miccai.org/2022/papers/020-Paper0395.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.07232v1.pdf",
+"id": "MICCAI2022-00020",
+"arxiv": "2209.07232"
+},
+{
+"title": "A Transformer-Based Iterative Reconstruction Model for Sparse-View CT Reconstruction",
+"url": "https://conferences.miccai.org/2022/papers/021-Paper0893.html",
+"pdf": null,
+"id": "MICCAI2022-00021"
+},
+{
+"title": "AANet: Artery-Aware Network for Pulmonary Embolism Detection in CTPA Images",
+"url": "https://conferences.miccai.org/2022/papers/022-Paper0036.html",
+"pdf": null,
+"id": "MICCAI2022-00022"
+},
+{
+"title": "Accelerated pseudo 3D dynamic speech MR imaging at 3T using unsupervised deep variational manifold learning",
+"url": "https://conferences.miccai.org/2022/papers/023-Paper2394.html",
+"pdf": null,
+"id": "MICCAI2022-00023"
+},
+{
+"title": "Accurate and Explainable Image-based Prediction Using a Lightweight Generative Model",
+"url": "https://conferences.miccai.org/2022/papers/024-Paper2344.html",
+"pdf": null,
+"id": "MICCAI2022-00024"
+},
+{
+"title": "Accurate and Robust Lesion RECIST Diameter Prediction and Segmentation with Transformers",
+"url": "https://conferences.miccai.org/2022/papers/025-Paper0249.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.13113v1.pdf",
+"id": "MICCAI2022-00025",
+"arxiv": "2208.13113"
+},
+{
+"title": "Accurate Corresponding Fiber Tract Segmentation via FiberGeoMap Learner",
+"url": "https://conferences.miccai.org/2022/papers/026-Paper1270.html",
+"pdf": null,
+"id": "MICCAI2022-00026"
+},
+{
+"title": "ACT: Semi-supervised Domain-adaptive Medical Image Segmentation with Asymmetric Co-Training",
+"url": "https://conferences.miccai.org/2022/papers/027-Paper0159.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.02288v3.pdf",
+"id": "MICCAI2022-00027",
+"arxiv": "2206.02288"
+},
+{
+"title": "Adaptation of Surgical Activity Recognition Models Across Operating Rooms",
+"url": "https://conferences.miccai.org/2022/papers/028-Paper2509.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.03083v1.pdf",
+"id": "MICCAI2022-00028",
+"arxiv": "2207.03083"
+},
+{
+"title": "Adapting the Mean Teacher for keypoint-based lung registration under geometric domain shifts",
+"url": "https://conferences.miccai.org/2022/papers/029-Paper2006.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00371v1.pdf",
+"id": "MICCAI2022-00029",
+"arxiv": "2207.00371"
+},
+{
+"title": "Adaptive 3D Localization of 2D Freehand Ultrasound Brain Images",
+"url": "https://conferences.miccai.org/2022/papers/030-Paper0272.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.05477v1.pdf",
+"id": "MICCAI2022-00030",
+"arxiv": "2209.05477"
+},
+{
+"title": "AdaTriplet: Adaptive Gradient Triplet Loss with Automatic Margin Learning for Forensic Medical Image Matching",
+"url": "https://conferences.miccai.org/2022/papers/031-Paper2848.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.02849v2.pdf",
+"id": "MICCAI2022-00031",
+"arxiv": "2205.02849"
+},
+{
+"title": "Addressing Class Imbalance in Semi-supervised Image Segmentation: A Study on Cardiac MRI",
+"url": "https://conferences.miccai.org/2022/papers/032-Paper1371.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.00123v1.pdf",
+"id": "MICCAI2022-00032",
+"arxiv": "2209.00123"
+},
+{
+"title": "Adversarial Consistency for Single Domain Generalization in Medical Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/033-Paper0332.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.13737v2.pdf",
+"id": "MICCAI2022-00033",
+"arxiv": "2206.13737"
+},
+{
+"title": "Adversarially Robust Prototypical Few-shot Segmentation with Neural-ODEs",
+"url": "https://conferences.miccai.org/2022/papers/034-Paper1829.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2210/2210.03429v1.pdf",
+"id": "MICCAI2022-00034",
+"arxiv": "2210.03429"
+},
+{
+"title": "Agent with Tangent-based Formulation and Anatomical Perception for Standard Plane Localization in 3D Ultrasound",
+"url": "https://conferences.miccai.org/2022/papers/035-Paper1248.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00475v1.pdf",
+"id": "MICCAI2022-00035",
+"arxiv": "2207.00475"
+},
+{
+"title": "Aggregative Self-Supervised Feature Learning from Limited Medical Images",
+"url": "https://conferences.miccai.org/2022/papers/036-Paper1552.html",
+"pdf": null,
+"id": "MICCAI2022-00036"
+},
+{
+"title": "An Accurate Unsupervised Liver Lesion Detection Method Using Pseudo-Lesions",
+"url": "https://conferences.miccai.org/2022/papers/037-Paper1305.html",
+"pdf": null,
+"id": "MICCAI2022-00037"
+},
+{
+"title": "An adaptive network with extragradient for diffusion MRI-based microstructure estimation",
+"url": "https://conferences.miccai.org/2022/papers/038-Paper1415.html",
+"pdf": null,
+"id": "MICCAI2022-00038"
+},
+{
+"title": "An Advanced Deep Learning Framework for Video-based Diagnosis of ASD",
+"url": "https://conferences.miccai.org/2022/papers/039-Paper2756.html",
+"pdf": null,
+"id": "MICCAI2022-00039"
+},
+{
+"title": "An End-to-End Combinatorial Optimization Method for R-band Chromosome Recognition with Grouping Guided Attention",
+"url": "https://conferences.miccai.org/2022/papers/040-Paper0031.html",
+"pdf": null,
+"id": "MICCAI2022-00040"
+},
+{
+"title": "An Inclusive Task-Aware Framework for Radiology Report Generation",
+"url": "https://conferences.miccai.org/2022/papers/041-Paper0049.html",
+"pdf": null,
+"id": "MICCAI2022-00041"
+},
+{
+"title": "An Optimal Control Problem for Elastic Registration and Force Estimation in Augmented Surgery",
+"url": "https://conferences.miccai.org/2022/papers/042-Paper1549.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.10931v1.pdf",
+"id": "MICCAI2022-00042",
+"arxiv": "2206.10931"
+},
+{
+"title": "Analyzing and Improving Low Dose CT Denoising Network via HU Level Slicing",
+"url": "https://conferences.miccai.org/2022/papers/043-Paper1625.html",
+"pdf": null,
+"id": "MICCAI2022-00043"
+},
+{
+"title": "Analyzing Brain Structural Connectivity as Continuous Random Functions",
+"url": "https://conferences.miccai.org/2022/papers/044-Paper1703.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.11191v2.pdf",
+"id": "MICCAI2022-00044",
+"arxiv": "2206.11191"
+},
+{
+"title": "Anatomy-Guided Weakly-Supervised Abnormality Localization in Chest X-rays",
+"url": "https://conferences.miccai.org/2022/papers/045-Paper1726.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.12704v1.pdf",
+"id": "MICCAI2022-00045",
+"arxiv": "2206.12704"
+},
+{
+"title": "Anomaly-aware multiple instance learning for rare anemia disorder classification",
+"url": "https://conferences.miccai.org/2022/papers/046-Paper2430.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.01742v1.pdf",
+"id": "MICCAI2022-00046",
+"arxiv": "2207.01742"
+},
+{
+"title": "Assessing the Performance of Automated Prediction and Ranking of Patient Age from Chest X-rays Against Clinicians",
+"url": "https://conferences.miccai.org/2022/papers/047-Paper1683.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.01302v1.pdf",
+"id": "MICCAI2022-00047",
+"arxiv": "2207.01302"
+},
+{
+"title": "Asymmetry Disentanglement Network for Interpretable Acute Ischemic Stroke Infarct Segmentation in Non-Contrast CT Scans",
+"url": "https://conferences.miccai.org/2022/papers/048-Paper1796.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.15445v1.pdf",
+"id": "MICCAI2022-00048",
+"arxiv": "2206.15445"
+},
+{
+"title": "Atlas-based Semantic Segmentation of Prostate Zones",
+"url": "https://conferences.miccai.org/2022/papers/049-Paper2434.html",
+"pdf": null,
+"id": "MICCAI2022-00049"
+},
+{
+"title": "Atlas-powered deep learning (ADL) - application to diffusion weighted MRI",
+"url": "https://conferences.miccai.org/2022/papers/050-Paper0345.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.03210v1.pdf",
+"id": "MICCAI2022-00050",
+"arxiv": "2205.03210"
+},
+{
+"title": "Attention mechanisms for physiological signal deep learning: which attention should we take?",
+"url": "https://conferences.miccai.org/2022/papers/051-Paper1798.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.06904v1.pdf",
+"id": "MICCAI2022-00051",
+"arxiv": "2207.06904"
+},
+{
+"title": "Attentional Generative Multimodal Network for Neonatal Postoperative Pain Estimation",
+"url": "https://conferences.miccai.org/2022/papers/052-Paper2482.html",
+"pdf": null,
+"id": "MICCAI2022-00052"
+},
+{
+"title": "Attention-enhanced Disentangled Representation Learning for Unsupervised Domain Adaptation in Cardiac Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/053-Paper1971.html",
+"pdf": null,
+"id": "MICCAI2022-00053"
+},
+{
+"title": "Attentive Symmetric Autoencoder for Brain MRI Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/054-Paper0676.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.08887v1.pdf",
+"id": "MICCAI2022-00054",
+"arxiv": "2209.08887"
+},
+{
+"title": "Autofocusing+: Noise-Resilient Motion Correction in Magnetic Resonance Imaging",
+"url": "https://conferences.miccai.org/2022/papers/055-Paper0121.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.05569v1.pdf",
+"id": "MICCAI2022-00055",
+"arxiv": "2203.05569"
+},
+{
+"title": "AutoGAN-Synthesizer: Neural Architecture Search for Cross-Modality MRI Synthesis",
+"url": "https://conferences.miccai.org/2022/papers/056-Paper0386.html",
+"pdf": null,
+"id": "MICCAI2022-00056"
+},
+{
+"title": "AutoLaparo: A New Dataset of Integrated Multi-tasks for Image-guided Surgical Automation in Laparoscopic Hysterectomy",
+"url": "https://conferences.miccai.org/2022/papers/057-Paper1988.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.02049v1.pdf",
+"id": "MICCAI2022-00057",
+"arxiv": "2208.02049"
+},
+{
+"title": "Automated Classification of General Movements in Infants Using Two-stream Spatiotemporal Fusion Network",
+"url": "https://conferences.miccai.org/2022/papers/058-Paper1919.html",
+"pdf": null,
+"id": "MICCAI2022-00058"
+},
+{
+"title": "Automatic Detection of Steatosis in Ultrasound Images with Comparative Visual Labeling",
+"url": "https://conferences.miccai.org/2022/papers/059-Paper2247.html",
+"pdf": null,
+"id": "MICCAI2022-00059"
+},
+{
+"title": "Automatic identification of segmentation errors for radiotherapy using geometric learning",
+"url": "https://conferences.miccai.org/2022/papers/060-Paper1361.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.13317v1.pdf",
+"id": "MICCAI2022-00060",
+"arxiv": "2206.13317"
+},
+{
+"title": "Automatic Segmentation of Hip Osteophytes in DXA Scans using U-Nets",
+"url": "https://conferences.miccai.org/2022/papers/061-Paper2252.html",
+"pdf": null,
+"id": "MICCAI2022-00061"
+},
+{
+"title": "Automating Blastocyst Formation and Quality Prediction in Time-Lapse Imaging with Adaptive Key Frame Selection",
+"url": "https://conferences.miccai.org/2022/papers/062-Paper0295.html",
+"pdf": null,
+"id": "MICCAI2022-00062"
+},
+{
+"title": "Automation of clinical measurements on radiographs of children's hips",
+"url": "https://conferences.miccai.org/2022/papers/063-Paper2315.html",
+"pdf": null,
+"id": "MICCAI2022-00063"
+},
+{
+"title": "BabyNet: Residual Transformer Module for Birth Weight Prediction on Fetal Ultrasound Video",
+"url": "https://conferences.miccai.org/2022/papers/064-Paper1731.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.09382v2.pdf",
+"id": "MICCAI2022-00064",
+"arxiv": "2205.09382"
+},
+{
+"title": "Bayesian dense inverse searching algorithm for real-time stereo matching in minimally invasive surgery",
+"url": "https://conferences.miccai.org/2022/papers/065-Paper0280.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2106/2106.07136v2.pdf",
+"id": "MICCAI2022-00065",
+"arxiv": "2106.07136"
+},
+{
+"title": "Bayesian Pseudo Labels: Expectation Maximization for Robust and Efficient Semi-Supervised Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/066-Paper2505.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.04435v3.pdf",
+"id": "MICCAI2022-00066",
+"arxiv": "2208.04435"
+},
+{
+"title": "Benchmarking the Robustness of Deep Neural Networks to Common Corruptions in Digital Pathology",
+"url": "https://conferences.miccai.org/2022/papers/067-Paper1462.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.14973v1.pdf",
+"id": "MICCAI2022-00067",
+"arxiv": "2206.14973"
+},
+{
+"title": "BERTHop: An Effective Vision-and-Language Model for Chest X-ray Disease Diagnosis",
+"url": "https://conferences.miccai.org/2022/papers/068-Paper2856.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2108/2108.04938v1.pdf",
+"id": "MICCAI2022-00068",
+"arxiv": "2108.04938"
+},
+{
+"title": "Bi-directional Encoding for Explicit Centerline Segmentation by Fully-Convolutional Networks",
+"url": "https://conferences.miccai.org/2022/papers/069-Paper1459.html",
+"pdf": null,
+"id": "MICCAI2022-00069"
+},
+{
+"title": "BiometryNet: Landmark-based Fetal Biometry Estimation from Standard Ultrasound Planes",
+"url": "https://conferences.miccai.org/2022/papers/070-Paper1108.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.14678v1.pdf",
+"id": "MICCAI2022-00070",
+"arxiv": "2206.14678"
+},
+{
+"title": "BMD-GAN: Bone mineral density estimation using x-ray image decomposition into projections of bone-segmented quantitative computed tomography using hierarchical learning",
+"url": "https://conferences.miccai.org/2022/papers/071-Paper1852.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.03210v1.pdf",
+"id": "MICCAI2022-00071",
+"arxiv": "2207.03210"
+},
+{
+"title": "Boundary-Enhanced Self-Supervised Learning for Brain Structure Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/072-Paper0820.html",
+"pdf": null,
+"id": "MICCAI2022-00072"
+},
+{
+"title": "BoxPolyp: Boost Generalized Polyp Segmentation using Extra Coarse Bounding Box Annotations",
+"url": "https://conferences.miccai.org/2022/papers/073-Paper0016.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2212/2212.03498v1.pdf",
+"id": "MICCAI2022-00073",
+"arxiv": "2212.03498"
+},
+{
+"title": "Brain-Aware Replacements for Supervised Contrastive Learning in Detection of Alzheimer’s Disease",
+"url": "https://conferences.miccai.org/2022/papers/074-Paper2706.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.04574v2.pdf",
+"id": "MICCAI2022-00074",
+"arxiv": "2207.04574"
+},
+{
+"title": "Breaking with Fixed Set Pathology Recognition through Report-Guided Contrastive Training",
+"url": "https://conferences.miccai.org/2022/papers/075-Paper2270.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.07139v1.pdf",
+"id": "MICCAI2022-00075",
+"arxiv": "2205.07139"
+},
+{
+"title": "Building Brains: Subvolume Recombination for Data Augmentation in Large Vessel Occlusion Detection",
+"url": "https://conferences.miccai.org/2022/papers/076-Paper1095.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.02848v2.pdf",
+"id": "MICCAI2022-00076",
+"arxiv": "2205.02848"
+},
+{
+"title": "CACTUSS: Common Anatomical CT-US Space for US examinations",
+"url": "https://conferences.miccai.org/2022/papers/077-Paper0239.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.08619v2.pdf",
+"id": "MICCAI2022-00077",
+"arxiv": "2207.08619"
+},
+{
+"title": "Calibrating Label Distribution for Class-Imbalanced Barely-Supervised Knee Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/078-Paper0017.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.03644v1.pdf",
+"id": "MICCAI2022-00078",
+"arxiv": "2205.03644"
+},
+{
+"title": "Calibration of Medical Imaging Classification Systems with Weight Scaling",
+"url": "https://conferences.miccai.org/2022/papers/079-Paper0963.html",
+"pdf": null,
+"id": "MICCAI2022-00079"
+},
+{
+"title": "Camera Adaptation for Fundus-Image-Based CVD Risk Estimation",
+"url": "https://conferences.miccai.org/2022/papers/080-Paper1145.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.09202v1.pdf",
+"id": "MICCAI2022-00080",
+"arxiv": "2206.09202"
+},
+{
+"title": "Capturing Shape Information with Multi-Scale Topological Loss Terms for 3D Reconstruction",
+"url": "https://conferences.miccai.org/2022/papers/081-Paper2332.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.01703v3.pdf",
+"id": "MICCAI2022-00081",
+"arxiv": "2203.01703"
+},
+{
+"title": "Carbon Footprint of Selecting and Training Deep Learning Models for Medical Image Analysis",
+"url": "https://conferences.miccai.org/2022/papers/082-Paper2156.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.02202v2.pdf",
+"id": "MICCAI2022-00082",
+"arxiv": "2203.02202"
+},
+{
+"title": "CaRTS: Causality-driven Robot Tool Segmentation from Vision and Kinematics Data",
+"url": "https://conferences.miccai.org/2022/papers/083-Paper0783.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.09475v3.pdf",
+"id": "MICCAI2022-00083",
+"arxiv": "2203.09475"
+},
+{
+"title": "CASHformer: Cognition Aware SHape Transformer for Longitudinal Analysis",
+"url": "https://conferences.miccai.org/2022/papers/084-Paper1369.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.02091v1.pdf",
+"id": "MICCAI2022-00084",
+"arxiv": "2207.02091"
+},
+{
+"title": "Censor-aware Semi-supervised Learning for Survival Time Prediction from Medical Images",
+"url": "https://conferences.miccai.org/2022/papers/085-Paper0894.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.13226v1.pdf",
+"id": "MICCAI2022-00085",
+"arxiv": "2205.13226"
+},
+{
+"title": "CephalFormer: Incorporating Global Structure Constraint into Visual Features for General Cephalometric Landmark Detection",
+"url": "https://conferences.miccai.org/2022/papers/086-Paper0497.html",
+"pdf": null,
+"id": "MICCAI2022-00086"
+},
+{
+"title": "Cerebral Microbleeds Detection Using a 3D Feature Fused Region Proposal Network with Hard Sample Prototype Learning",
+"url": "https://conferences.miccai.org/2022/papers/087-Paper2197.html",
+"pdf": null,
+"id": "MICCAI2022-00087"
+},
+{
+"title": "CFDA: Collaborative Feature Disentanglement and Augmentation for Pulmonary Airway Tree Modeling of COVID-19 CTs",
+"url": "https://conferences.miccai.org/2022/papers/088-Paper0402.html",
+"pdf": null,
+"id": "MICCAI2022-00088"
+},
+{
+"title": "Characterization of brain activity patterns across states of consciousness based on variational auto-encoders",
+"url": "https://conferences.miccai.org/2022/papers/089-Paper1601.html",
+"pdf": null,
+"id": "MICCAI2022-00089"
+},
+{
+"title": "CheXRelNet: An Anatomy-Aware Model for Tracking Longitudinal Relationships between Chest X-Rays",
+"url": "https://conferences.miccai.org/2022/papers/090-Paper1593.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.03873v2.pdf",
+"id": "MICCAI2022-00090",
+"arxiv": "2208.03873"
+},
+{
+"title": "ChrSNet: Chromosome Straightening using Self-attention Guided Networks",
+"url": "https://conferences.miccai.org/2022/papers/091-Paper1588.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00147v1.pdf",
+"id": "MICCAI2022-00091",
+"arxiv": "2207.00147"
+},
+{
+"title": "CIRDataset: A large-scale Dataset for Clinically-Interpretable lung nodule Radiomics and malignancy prediction",
+"url": "https://conferences.miccai.org/2022/papers/092-Paper2297.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.14903v1.pdf",
+"id": "MICCAI2022-00092",
+"arxiv": "2206.14903"
+},
+{
+"title": "Class Impression for Data-free Incremental Learning",
+"url": "https://conferences.miccai.org/2022/papers/093-Paper1320.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00005v2.pdf",
+"id": "MICCAI2022-00093",
+"arxiv": "2207.00005"
+},
+{
+"title": "Classification-aided High-quality PET Image Synthesis via Bidirectional Contrastive GAN with Shared Information Maximization",
+"url": "https://conferences.miccai.org/2022/papers/094-Paper1363.html",
+"pdf": null,
+"id": "MICCAI2022-00094"
+},
+{
+"title": "Clinical-realistic Annotation for Histopathology Images with Probabilistic Semi-supervision: A Worst-case Study",
+"url": "https://conferences.miccai.org/2022/papers/095-Paper0431.html",
+"pdf": null,
+"id": "MICCAI2022-00095"
+},
+{
+"title": "CLTS-GAN: Color-Lighting-Texture-Specular Reflection Augmentation for Colonoscopy",
+"url": "https://conferences.miccai.org/2022/papers/096-Paper2314.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.14951v1.pdf",
+"id": "MICCAI2022-00096",
+"arxiv": "2206.14951"
+},
+{
+"title": "Collaborative Quantization Embeddings for Intra-Subject Prostate MR Image Registration",
+"url": "https://conferences.miccai.org/2022/papers/097-Paper0726.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.06189v2.pdf",
+"id": "MICCAI2022-00097",
+"arxiv": "2207.06189"
+},
+{
+"title": "Combining mixed-format labels for AI-based pathology detection pipeline in a large-scale knee MRI study",
+"url": "https://conferences.miccai.org/2022/papers/098-Paper0779.html",
+"pdf": null,
+"id": "MICCAI2022-00098"
+},
+{
+"title": "Combining multiple atlases to estimate data-driven mappings between functional connectomes using optimal transport",
+"url": "https://conferences.miccai.org/2022/papers/099-Paper2128.html",
+"pdf": null,
+"id": "MICCAI2022-00099"
+},
+{
+"title": "Computer-aided Tuberculosis Diagnosis with Attribute Reasoning Assistance",
+"url": "https://conferences.miccai.org/2022/papers/100-Paper1882.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00251v1.pdf",
+"id": "MICCAI2022-00100",
+"arxiv": "2207.00251"
+},
+{
+"title": "Conditional Generative Data Augmentation for Clinical Audio Datasets",
+"url": "https://conferences.miccai.org/2022/papers/101-Paper0377.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.11570v3.pdf",
+"id": "MICCAI2022-00101",
+"arxiv": "2203.11570"
+},
+{
+"title": "Conditional VAEs for confound removal and normative modelling of neurodegenerative diseases",
+"url": "https://conferences.miccai.org/2022/papers/102-Paper1704.html",
+"pdf": null,
+"id": "MICCAI2022-00102"
+},
+{
+"title": "Consistency-based Semi-supervised Evidential Active Learning for Diagnostic Radiograph Classification",
+"url": "https://conferences.miccai.org/2022/papers/103-Paper2792.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.01858v1.pdf",
+"id": "MICCAI2022-00103",
+"arxiv": "2209.01858"
+},
+{
+"title": "Consistency-preserving Visual Question Answering in Medical Imaging",
+"url": "https://conferences.miccai.org/2022/papers/104-Paper0744.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.13296v1.pdf",
+"id": "MICCAI2022-00104",
+"arxiv": "2206.13296"
+},
+{
+"title": "Context-Aware Transformers For Spinal Cancer Detection and Radiological Grading",
+"url": "https://conferences.miccai.org/2022/papers/105-Paper0772.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.13173v1.pdf",
+"id": "MICCAI2022-00105",
+"arxiv": "2206.13173"
+},
+{
+"title": "Context-aware Voxel-wise Contrastive Learning for Label Efficient Multi-organ Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/106-Paper0991.html",
+"pdf": null,
+"id": "MICCAI2022-00106"
+},
+{
+"title": "ConTrans: Improving Transformer with Convolutional Attention for Medical Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/107-Paper1211.html",
+"pdf": null,
+"id": "MICCAI2022-00107"
+},
+{
+"title": "ContraReg: Contrastive Learning of Multi-modality Unsupervised Deformable Image Registration",
+"url": "https://conferences.miccai.org/2022/papers/108-Paper0616.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.13434v1.pdf",
+"id": "MICCAI2022-00108",
+"arxiv": "2206.13434"
+},
+{
+"title": "Contrast-free Liver Tumor Detection using Ternary Knowledge Transferred Teacher-student Deep Reinforcement Learning",
+"url": "https://conferences.miccai.org/2022/papers/109-Paper1057.html",
+"pdf": null,
+"id": "MICCAI2022-00109"
+},
+{
+"title": "Contrastive Functional Connectivity Graph Learning for Population-based fMRI Classification",
+"url": "https://conferences.miccai.org/2022/papers/110-Paper0148.html",
+"pdf": null,
+"id": "MICCAI2022-00110"
+},
+{
+"title": "Contrastive learning for echocardiographic view integration",
+"url": "https://conferences.miccai.org/2022/papers/111-Paper1698.html",
+"pdf": null,
+"id": "MICCAI2022-00111"
+},
+{
+"title": "Contrastive Masked Transformers for Forecasting Renal Transplant Function",
+"url": "https://conferences.miccai.org/2022/papers/112-Paper1582.html",
+"pdf": null,
+"id": "MICCAI2022-00112"
+},
+{
+"title": "Contrastive Re-localization and History Distillation in Federated CMR Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/113-Paper1027.html",
+"pdf": null,
+"id": "MICCAI2022-00113"
+},
+{
+"title": "Contrastive Transformer-based Multiple Instance Learning for Weakly Supervised Polyp Frame Detection",
+"url": "https://conferences.miccai.org/2022/papers/114-Paper0573.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.12121v2.pdf",
+"id": "MICCAI2022-00114",
+"arxiv": "2203.12121"
+},
+{
+"title": "Coronary R-CNN: Vessel-wise Method for Coronary Artery Lesion Detection and Analysis in Coronary CT Angiography",
+"url": "https://conferences.miccai.org/2022/papers/115-Paper0458.html",
+"pdf": null,
+"id": "MICCAI2022-00115"
+},
+{
+"title": "CorticalFlow++: Boosting Cortical Surface Reconstruction Accuracy, Regularity, and Interoperability",
+"url": "https://conferences.miccai.org/2022/papers/116-Paper2123.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.06598v1.pdf",
+"id": "MICCAI2022-00116",
+"arxiv": "2206.06598"
+},
+{
+"title": "CRISP - Reliable Uncertainty Estimation for Medical Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/117-Paper0775.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.07664v1.pdf",
+"id": "MICCAI2022-00117",
+"arxiv": "2206.07664"
+},
+{
+"title": "CS2: A Controllable and Simultaneous Synthesizer of Images and Annotations with Minimal Human Intervention",
+"url": "https://conferences.miccai.org/2022/papers/118-Paper0133.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.13394v1.pdf",
+"id": "MICCAI2022-00118",
+"arxiv": "2206.13394"
+},
+{
+"title": "Curvature-enhanced Implicit Function Network for High-quality Tooth Model Generation from CBCT Images",
+"url": "https://conferences.miccai.org/2022/papers/119-Paper0756.html",
+"pdf": null,
+"id": "MICCAI2022-00119"
+},
+{
+"title": "DA-Net: Dual Branch Transformer and Adaptive Strip Upsampling for Retinal Vessels Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/120-Paper0539.html",
+"pdf": null,
+"id": "MICCAI2022-00120"
+},
+{
+"title": "D'ARTAGNAN: Counterfactual Video Generation",
+"url": "https://conferences.miccai.org/2022/papers/121-Paper0233.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.01651v2.pdf",
+"id": "MICCAI2022-00121",
+"arxiv": "2206.01651"
+},
+{
+"title": "Data-Driven Deep Supervision for Skin Lesion Classification",
+"url": "https://conferences.miccai.org/2022/papers/122-Paper1816.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.01527v1.pdf",
+"id": "MICCAI2022-00122",
+"arxiv": "2209.01527"
+},
+{
+"title": "Data-driven Multi-Modal Partial Medical Image Preregistration by Template Space Patch Mapping",
+"url": "https://conferences.miccai.org/2022/papers/123-Paper1296.html",
+"pdf": null,
+"id": "MICCAI2022-00123"
+},
+{
+"title": "DDPNet: A novel dual-domain parallel network for low-dose CT reconstruction",
+"url": "https://conferences.miccai.org/2022/papers/124-Paper2698.html",
+"pdf": null,
+"id": "MICCAI2022-00124"
+},
+{
+"title": "Decoding Task Sub-type States with Group Deep Bidirectional Recurrent Neural Network",
+"url": "https://conferences.miccai.org/2022/papers/125-Paper0688.html",
+"pdf": null,
+"id": "MICCAI2022-00125"
+},
+{
+"title": "Decoupling Predictions in Distributed Learning for Multi-Center Left Atrial MRI Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/126-Paper0406.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.05284v1.pdf",
+"id": "MICCAI2022-00126",
+"arxiv": "2206.05284"
+},
+{
+"title": "Deep filter bank regression for super-resolution of anisotropic MR brain images",
+"url": "https://conferences.miccai.org/2022/papers/127-Paper1750.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.02611v1.pdf",
+"id": "MICCAI2022-00127",
+"arxiv": "2209.02611"
+},
+{
+"title": "Deep Geometric Supervision Improves Spatial Generalization in Orthopedic Surgery Planning",
+"url": "https://conferences.miccai.org/2022/papers/128-Paper2496.html",
+"pdf": null,
+"id": "MICCAI2022-00128"
+},
+{
+"title": "Deep is a Luxury We Don't Have",
+"url": "https://conferences.miccai.org/2022/papers/129-Paper0636.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.06066v1.pdf",
+"id": "MICCAI2022-00129",
+"arxiv": "2208.06066"
+},
+{
+"title": "Deep Laparoscopic Stereo Matching with Transformers",
+"url": "https://conferences.miccai.org/2022/papers/130-Paper1440.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.12152v1.pdf",
+"id": "MICCAI2022-00130",
+"arxiv": "2207.12152"
+},
+{
+"title": "Deep Learning based Modality-Independent Intracranial Aneurysm Detection",
+"url": "https://conferences.miccai.org/2022/papers/131-Paper2581.html",
+"pdf": null,
+"id": "MICCAI2022-00131"
+},
+{
+"title": "Deep Learning-based Facial Appearance Simulation Driven by Surgically Planned Craniomaxillofacial Bony Movement",
+"url": "https://conferences.miccai.org/2022/papers/132-Paper0144.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2210/2210.01685v1.pdf",
+"id": "MICCAI2022-00132",
+"arxiv": "2210.01685"
+},
+{
+"title": "Deep learning-based Head and Neck Radiotherapy Planning Dose Prediction via Beam-wise Dose Decomposition",
+"url": "https://conferences.miccai.org/2022/papers/133-Paper1387.html",
+"pdf": null,
+"id": "MICCAI2022-00133"
+},
+{
+"title": "Deep Motion Network for Freehand 3D Ultrasound Reconstruction",
+"url": "https://conferences.miccai.org/2022/papers/134-Paper1226.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00177v1.pdf",
+"id": "MICCAI2022-00134",
+"arxiv": "2207.00177"
+},
+{
+"title": "Deep Multimodal Guidance for Medical Image Classification",
+"url": "https://conferences.miccai.org/2022/papers/135-Paper2703.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.05683v2.pdf",
+"id": "MICCAI2022-00135",
+"arxiv": "2203.05683"
+},
+{
+"title": "Deep Regression with Spatial-Frequency Feature Coupling and Image Synthesis for Robot-Assisted Endomicroscopy",
+"url": "https://conferences.miccai.org/2022/papers/136-Paper2262.html",
+"pdf": null,
+"id": "MICCAI2022-00136"
+},
+{
+"title": "Deep Reinforcement Learning for Detection of Inner Ear Abnormal Anatomy in Computed Tomography",
+"url": "https://conferences.miccai.org/2022/papers/137-Paper2350.html",
+"pdf": null,
+"id": "MICCAI2022-00137"
+},
+{
+"title": "Deep Reinforcement Learning for Small Bowel Path Tracking using Different Types of Annotations",
+"url": "https://conferences.miccai.org/2022/papers/138-Paper2325.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.14847v1.pdf",
+"id": "MICCAI2022-00138",
+"arxiv": "2206.14847"
+},
+{
+"title": "Deep treatment response assessment and prediction of colorectal cancer liver metastases",
+"url": "https://conferences.miccai.org/2022/papers/139-Paper0232.html",
+"pdf": null,
+"id": "MICCAI2022-00139"
+},
+{
+"title": "DeepCRC: Colorectum and Colorectal Cancer Segmentation in CT Scans via Deep Colorectal Coordinate Transform",
+"url": "https://conferences.miccai.org/2022/papers/140-Paper0637.html",
+"pdf": null,
+"id": "MICCAI2022-00140"
+},
+{
+"title": "Deep-learning Based T1 and T2 Quantification from Undersampled Magnetic Resonance Fingerprinting Data to Track Tracer Kinetics in Small Laboratory Animals",
+"url": "https://conferences.miccai.org/2022/papers/141-Paper0970.html",
+"pdf": null,
+"id": "MICCAI2022-00141"
+},
+{
+"title": "DeepMIF: Deep learning based cell profiling for multispectral immunofluorescence images with graphical user interface",
+"url": "https://conferences.miccai.org/2022/papers/142-Paper2133.html",
+"pdf": null,
+"id": "MICCAI2022-00142"
+},
+{
+"title": "DeepPyramid: Enabling Pyramid View and Deformable Pyramid Reception for Semantic Segmentation in Cataract Surgery Videos",
+"url": "https://conferences.miccai.org/2022/papers/143-Paper1080.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.01453v1.pdf",
+"id": "MICCAI2022-00143",
+"arxiv": "2207.01453"
+},
+{
+"title": "DeepRecon: Joint 2D Cardiac Segmentation and 3D Volume Reconstruction via A Structure-Specific Generative Method",
+"url": "https://conferences.miccai.org/2022/papers/144-Paper0626.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.07163v1.pdf",
+"id": "MICCAI2022-00144",
+"arxiv": "2206.07163"
+},
+{
+"title": "Deformer: Towards Displacement Field Learning for Unsupervised Medical Image Registration",
+"url": "https://conferences.miccai.org/2022/papers/145-Paper1802.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.03180v1.pdf",
+"id": "MICCAI2022-00145",
+"arxiv": "2207.03180"
+},
+{
+"title": "Degradation-invariant Enhancement of Fundus Images via Pyramid Constraint Network",
+"url": "https://conferences.miccai.org/2022/papers/146-Paper0151.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2210/2210.09606v1.pdf",
+"id": "MICCAI2022-00146",
+"arxiv": "2210.09606"
+},
+{
+"title": "Delving into Local Features for Open-Set Domain Adaptation in Fundus Image Analysis",
+"url": "https://conferences.miccai.org/2022/papers/147-Paper0429.html",
+"pdf": null,
+"id": "MICCAI2022-00147"
+},
+{
+"title": "Denoising for Relaxing: Unsupervised Domain Adaptive Fundus Image Segmentation without Source Data",
+"url": "https://conferences.miccai.org/2022/papers/148-Paper0702.html",
+"pdf": null,
+"id": "MICCAI2022-00148"
+},
+{
+"title": "Denoising of 3D MR images using a voxel-wise hybrid residual MLP-CNN model to improve small lesion diagnostic confidence",
+"url": "https://conferences.miccai.org/2022/papers/149-Paper0796.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.13818v1.pdf",
+"id": "MICCAI2022-00149",
+"arxiv": "2209.13818"
+},
+{
+"title": "DentalPointNet: Landmark Localization on High-Resolution 3D Digital Dental Models",
+"url": "https://conferences.miccai.org/2022/papers/150-Paper0632.html",
+"pdf": null,
+"id": "MICCAI2022-00150"
+},
+{
+"title": "DeSD: Self-Supervised Learning with Deep Self-Distillation for 3D Medical Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/151-Paper0408.html",
+"pdf": null,
+"id": "MICCAI2022-00151"
+},
+{
+"title": "DeStripe: A Self2Self Spatio-Spectral Graph Neural Network with Unfolded Hessian for Stripe Artifact Removal in Light-sheet Microscopy",
+"url": "https://conferences.miccai.org/2022/papers/152-Paper1127.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.13419v1.pdf",
+"id": "MICCAI2022-00152",
+"arxiv": "2206.13419"
+},
+{
+"title": "Detecting Aortic Valve Pathology from the 3-Chamber Cine Cardiac MRI View",
+"url": "https://conferences.miccai.org/2022/papers/153-Paper1579.html",
+"pdf": null,
+"id": "MICCAI2022-00153"
+},
+{
+"title": "DEUE: Delta Ensemble Uncertainty Estimation for a More Robust Estimation of Ejection Fraction",
+"url": "https://conferences.miccai.org/2022/papers/154-Paper1426.html",
+"pdf": null,
+"id": "MICCAI2022-00154"
+},
+{
+"title": "DGMIL: Distribution Guided Multiple Instance Learning for Whole Slide Image Classification",
+"url": "https://conferences.miccai.org/2022/papers/155-Paper0164.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.08861v1.pdf",
+"id": "MICCAI2022-00155",
+"arxiv": "2206.08861"
+},
+{
+"title": "Did You Get What You Paid For? Rethinking Annotation Cost of Deep Learning Based Computer Aided Detection in Chest Radiographs",
+"url": "https://conferences.miccai.org/2022/papers/156-Paper0682.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.15314v1.pdf",
+"id": "MICCAI2022-00156",
+"arxiv": "2209.15314"
+},
+{
+"title": "Diffusion Deformable Model for 4D Temporal Medical Image Generation",
+"url": "https://conferences.miccai.org/2022/papers/157-Paper0467.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.13295v1.pdf",
+"id": "MICCAI2022-00157",
+"arxiv": "2206.13295"
+},
+{
+"title": "Diffusion Models for Medical Anomaly Detection",
+"url": "https://conferences.miccai.org/2022/papers/158-Paper0704.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.04306v2.pdf",
+"id": "MICCAI2022-00158",
+"arxiv": "2203.04306"
+},
+{
+"title": "Digestive Organ Recognition in Video Capsule Endoscopy based on Temporal Segmentation Network",
+"url": "https://conferences.miccai.org/2022/papers/159-Paper1952.html",
+"pdf": null,
+"id": "MICCAI2022-00159"
+},
+{
+"title": "Discrepancy and Gradient-guided Multi-Modal Knowledge Distillation for Pathological Glioma Grading",
+"url": "https://conferences.miccai.org/2022/papers/160-Paper1447.html",
+"pdf": null,
+"id": "MICCAI2022-00160"
+},
+{
+"title": "Discrepancy-based Active Learning for Weakly Supervised Bleeding Segmentation in Wireless Capsule Endoscopy Images",
+"url": "https://conferences.miccai.org/2022/papers/161-Paper0659.html",
+"pdf": null,
+"id": "MICCAI2022-00161"
+},
+{
+"title": "Disentangle then Calibrate: Selective Treasure Sharing for Generalized Rare Disease Diagnosis",
+"url": "https://conferences.miccai.org/2022/papers/162-Paper0353.html",
+"pdf": null,
+"id": "MICCAI2022-00162"
+},
+{
+"title": "DisQ: Disentangling Quantitative MRI Mapping of the Heart",
+"url": "https://conferences.miccai.org/2022/papers/163-Paper2193.html",
+"pdf": null,
+"id": "MICCAI2022-00163"
+},
+{
+"title": "Distilling Knowledge from Topological Representations for Pathological Complete Response Prediction",
+"url": "https://conferences.miccai.org/2022/papers/164-Paper0323.html",
+"pdf": null,
+"id": "MICCAI2022-00164"
+},
+{
+"title": "Domain Adaptive Mitochondria Segmentation via Enforcing Inter-Section Consistency",
+"url": "https://conferences.miccai.org/2022/papers/165-Paper1029.html",
+"pdf": null,
+"id": "MICCAI2022-00165"
+},
+{
+"title": "Domain Adaptive Nuclei Instance Segmentation and Classification via Category-aware Feature Alignment and Pseudo-labelling",
+"url": "https://conferences.miccai.org/2022/papers/166-Paper1242.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.01233v1.pdf",
+"id": "MICCAI2022-00166",
+"arxiv": "2207.01233"
+},
+{
+"title": "Domain Specific Convolution and High Frequency Reconstruction based Unsupervised Domain Adaptation for Medical Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/167-Paper0127.html",
+"pdf": null,
+"id": "MICCAI2022-00167"
+},
+{
+"title": "Domain-Adaptive 3D Medical Image Synthesis: An Efficient Unsupervised Approach",
+"url": "https://conferences.miccai.org/2022/papers/168-Paper1315.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00844v1.pdf",
+"id": "MICCAI2022-00168",
+"arxiv": "2207.00844"
+},
+{
+"title": "Domain-Prior-Induced Structural MRI Adaptation for Clinical Progression Prediction of Subjective Cognitive Decline",
+"url": "https://conferences.miccai.org/2022/papers/169-Paper0992.html",
+"pdf": null,
+"id": "MICCAI2022-00169"
+},
+{
+"title": "DOMINO: Domain-aware Model Calibration in Medical Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/170-Paper1693.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.06077v1.pdf",
+"id": "MICCAI2022-00170",
+"arxiv": "2209.06077"
+},
+{
+"title": "Double-Uncertainty Guided Spatial and Temporal Consistency Regularization Weighting for Learning-based Abdominal Registration",
+"url": "https://conferences.miccai.org/2022/papers/171-Paper0021.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2107/2107.02433v3.pdf",
+"id": "MICCAI2022-00171",
+"arxiv": "2107.02433"
+},
+{
+"title": "DRGen: Domain Generalization in Diabetic Retinopathy Classification",
+"url": "https://conferences.miccai.org/2022/papers/172-Paper1456.html",
+"pdf": null,
+"id": "MICCAI2022-00172"
+},
+{
+"title": "DS3-Net: Difficulty-perceived Common-to-T1ce Semi-Supervised Multimodal MRI Synthesis Network",
+"url": "https://conferences.miccai.org/2022/papers/173-Paper1510.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.06920v1.pdf",
+"id": "MICCAI2022-00173",
+"arxiv": "2203.06920"
+},
+{
+"title": "DSP-Net: Deeply-Supervised Pseudo-Siamese Network for Dynamic Angiographic Image Matching",
+"url": "https://conferences.miccai.org/2022/papers/174-Paper0950.html",
+"pdf": null,
+"id": "MICCAI2022-00174"
+},
+{
+"title": "DSR: Direct Simultaneous Registration for Multiple 3D Images",
+"url": "https://conferences.miccai.org/2022/papers/175-Paper1389.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2105/2105.10087v2.pdf",
+"id": "MICCAI2022-00175",
+"arxiv": "2105.10087"
+},
+{
+"title": "Dual-Branch Squeeze-Fusion-Excitation Module for Cross-Modality Registration of Cardiac SPECT and CT",
+"url": "https://conferences.miccai.org/2022/papers/176-Paper0333.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.05278v1.pdf",
+"id": "MICCAI2022-00176",
+"arxiv": "2206.05278"
+},
+{
+"title": "Dual-Distribution Discrepancy for Anomaly Detection in Chest X-Rays",
+"url": "https://conferences.miccai.org/2022/papers/177-Paper0838.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.03935v3.pdf",
+"id": "MICCAI2022-00177",
+"arxiv": "2206.03935"
+},
+{
+"title": "Dual-graph Learning Convolutional Networks for Interpretable Alzheimer’s Disease Diagnosis",
+"url": "https://conferences.miccai.org/2022/papers/178-Paper1476.html",
+"pdf": null,
+"id": "MICCAI2022-00178"
+},
+{
+"title": "Dual-HINet: Dual Hierarchical Integration Network of Multigraphs for Connectional Brain Template Learning",
+"url": "https://conferences.miccai.org/2022/papers/179-Paper1430.html",
+"pdf": null,
+"id": "MICCAI2022-00179"
+},
+{
+"title": "DuDoCAF: Dual-Domain Cross-Attention Fusion with Recurrent Transformer for Fast Multi-contrast MR Imaging",
+"url": "https://conferences.miccai.org/2022/papers/180-Paper1066.html",
+"pdf": null,
+"id": "MICCAI2022-00180"
+},
+{
+"title": "Dynamic Bank Learning for Semi-supervised Federated Image Diagnosis with Class Imbalance",
+"url": "https://conferences.miccai.org/2022/papers/181-Paper0434.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.13079v1.pdf",
+"id": "MICCAI2022-00181",
+"arxiv": "2206.13079"
+},
+{
+"title": "EchoCoTr: Estimation of the Left Ventricular Ejection Fraction from Spatiotemporal Echocardiography",
+"url": "https://conferences.miccai.org/2022/papers/182-Paper2304.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.04242v1.pdf",
+"id": "MICCAI2022-00182",
+"arxiv": "2209.04242"
+},
+{
+"title": "EchoGNN: Explainable Ejection Fraction Estimation with Graph Neural Networks",
+"url": "https://conferences.miccai.org/2022/papers/183-Paper1732.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.14003v2.pdf",
+"id": "MICCAI2022-00183",
+"arxiv": "2208.14003"
+},
+{
+"title": "Edge-oriented Point-cloud Transformer for 3D Intracranial Aneurysm Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/184-Paper0300.html",
+"pdf": null,
+"id": "MICCAI2022-00184"
+},
+{
+"title": "Effective Opportunistic Esophageal Cancer Screening using Noncontrast CT Imaging",
+"url": "https://conferences.miccai.org/2022/papers/185-Paper1159.html",
+"pdf": null,
+"id": "MICCAI2022-00185"
+},
+{
+"title": "Efficient Bayesian Uncertainty Estimation for nnU-Net",
+"url": "https://conferences.miccai.org/2022/papers/186-Paper2172.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2212/2212.06278v3.pdf",
+"id": "MICCAI2022-00186",
+"arxiv": "2212.06278"
+},
+{
+"title": "Efficient Biomedical Instance Segmentation via Knowledge Distillation",
+"url": "https://conferences.miccai.org/2022/papers/187-Paper0368.html",
+"pdf": null,
+"id": "MICCAI2022-00187"
+},
+{
+"title": "Efficient population based hyperparameter scheduling for medical image segmentation",
+"url": "https://conferences.miccai.org/2022/papers/188-Paper2377.html",
+"pdf": null,
+"id": "MICCAI2022-00188"
+},
+{
+"title": "Electron Microscope Image Registration using Laplacian Sharpening Transformer U-Net",
+"url": "https://conferences.miccai.org/2022/papers/189-Paper2746.html",
+"pdf": null,
+"id": "MICCAI2022-00189"
+},
+{
+"title": "Embedding Gradient-based Optimization in Image Registration Networks",
+"url": "https://conferences.miccai.org/2022/papers/190-Paper0420.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2112/2112.03915v2.pdf",
+"id": "MICCAI2022-00190",
+"arxiv": "2112.03915"
+},
+{
+"title": "Embedding Human Brain Function via Transformer",
+"url": "https://conferences.miccai.org/2022/papers/191-Paper1872.html",
+"pdf": null,
+"id": "MICCAI2022-00191"
+},
+{
+"title": "End-to-End cell recognition by point annotation",
+"url": "https://conferences.miccai.org/2022/papers/192-Paper1262.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00176v1.pdf",
+"id": "MICCAI2022-00192",
+"arxiv": "2207.00176"
+},
+{
+"title": "End-to-End Evidential-Efficient Net for Radiomics Analysis of Brain MRI to Predict Oncogene Expression and Overall Survival",
+"url": "https://conferences.miccai.org/2022/papers/193-Paper0791.html",
+"pdf": null,
+"id": "MICCAI2022-00193"
+},
+{
+"title": "End-to-end Learning for Image-based Detection of Molecular Alterations in Digital Pathology",
+"url": "https://conferences.miccai.org/2022/papers/194-Paper0506.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00095v2.pdf",
+"id": "MICCAI2022-00194",
+"arxiv": "2207.00095"
+},
+{
+"title": "End-to-end Multi-Slice-to-Volume Concurrent Registration and Multimodal Generation",
+"url": "https://conferences.miccai.org/2022/papers/195-Paper2010.html",
+"pdf": null,
+"id": "MICCAI2022-00195"
+},
+{
+"title": "End-to-End Segmentation of Medical Images via Patch-wise Polygons Prediction",
+"url": "https://conferences.miccai.org/2022/papers/196-Paper1271.html",
+"pdf": null,
+"id": "MICCAI2022-00196"
+},
+{
+"title": "Enforcing connectivity of 3D linear structures using their 2D projections",
+"url": "https://conferences.miccai.org/2022/papers/197-Paper2651.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.06832v2.pdf",
+"id": "MICCAI2022-00197",
+"arxiv": "2207.06832"
+},
+{
+"title": "Enhancing model generalization for substantia nigra segmentation using a test-time normalization-based method",
+"url": "https://conferences.miccai.org/2022/papers/198-Paper1940.html",
+"pdf": null,
+"id": "MICCAI2022-00198"
+},
+{
+"title": "Ensembled Prediction of Rheumatic Heart Disease from Ungated Doppler Echocardiography Acquired in Low-Resource Settings",
+"url": "https://conferences.miccai.org/2022/papers/199-Paper1749.html",
+"pdf": null,
+"id": "MICCAI2022-00199"
+},
+{
+"title": "Estimating Model Performance under Domain Shifts with Class-Specific Confidence Scores",
+"url": "https://conferences.miccai.org/2022/papers/200-Paper0439.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.09957v1.pdf",
+"id": "MICCAI2022-00200",
+"arxiv": "2207.09957"
+},
+{
+"title": "Evidence fusion with contextual discounting for multi-modality medical image segmentation",
+"url": "https://conferences.miccai.org/2022/papers/201-Paper1563.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.11739v3.pdf",
+"id": "MICCAI2022-00201",
+"arxiv": "2206.11739"
+},
+{
+"title": "Evolutionary Multi-objective Architecture Search Framework: Application to COVID-19 3D CT Classification",
+"url": "https://conferences.miccai.org/2022/papers/202-Paper0960.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2101/2101.10667v2.pdf",
+"id": "MICCAI2022-00202",
+"arxiv": "2101.10667"
+},
+{
+"title": "Explainable Contrastive Multiview Graph Representation of Brain, Mind, and Behavior",
+"url": "https://conferences.miccai.org/2022/papers/203-Paper1856.html",
+"pdf": null,
+"id": "MICCAI2022-00203"
+},
+{
+"title": "Explaining Chest X-ray Pathologies in Natural Language",
+"url": "https://conferences.miccai.org/2022/papers/204-Paper2558.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.04343v1.pdf",
+"id": "MICCAI2022-00204",
+"arxiv": "2207.04343"
+},
+{
+"title": "Exploring Smoothness and Class-Separation for Semi-supervised Medical Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/205-Paper0081.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.01324v3.pdf",
+"id": "MICCAI2022-00205",
+"arxiv": "2203.01324"
+},
+{
+"title": "Extended Electrophysiological Source Imaging with Spatial Graph Filters",
+"url": "https://conferences.miccai.org/2022/papers/206-Paper2742.html",
+"pdf": null,
+"id": "MICCAI2022-00206"
+},
+{
+"title": "FairPrune: Achieving Fairness Through Pruning for Dermatological Disease Diagnosis",
+"url": "https://conferences.miccai.org/2022/papers/207-Paper2316.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.02110v1.pdf",
+"id": "MICCAI2022-00207",
+"arxiv": "2203.02110"
+},
+{
+"title": "Fast Automatic Liver Tumor Radiofrequency Ablation Planning via Learned Physics Model",
+"url": "https://conferences.miccai.org/2022/papers/208-Paper2313.html",
+"pdf": null,
+"id": "MICCAI2022-00208"
+},
+{
+"title": "Fast FF-to-FFPE Whole Slide Image Translation via Laplacian Pyramid and Contrastive Learning",
+"url": "https://conferences.miccai.org/2022/papers/209-Paper2730.html",
+"pdf": null,
+"id": "MICCAI2022-00209"
+},
+{
+"title": "Fast Spherical Mapping of Cortical Surface Meshes using Deep Unsupervised Learning",
+"url": "https://conferences.miccai.org/2022/papers/210-Paper2428.html",
+"pdf": null,
+"id": "MICCAI2022-00210"
+},
+{
+"title": "Fast Unsupervised Brain Anomaly Detection and Segmentation with Diffusion Models",
+"url": "https://conferences.miccai.org/2022/papers/211-Paper1680.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.03461v1.pdf",
+"id": "MICCAI2022-00211",
+"arxiv": "2206.03461"
+},
+{
+"title": "Feature Re-calibration based Multiple Instance Learning for Whole Slide Image Classification",
+"url": "https://conferences.miccai.org/2022/papers/212-Paper2777.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.10878v2.pdf",
+"id": "MICCAI2022-00212",
+"arxiv": "2206.10878"
+},
+{
+"title": "Feature robustness and sex differences in medical imaging: a case study in MRI-based Alzheimer’s disease detection",
+"url": "https://conferences.miccai.org/2022/papers/213-Paper2407.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2204/2204.01737v3.pdf",
+"id": "MICCAI2022-00213",
+"arxiv": "2204.01737"
+},
+{
+"title": "Federated Medical Image Analysis with Virtual Sample Synthesis",
+"url": "https://conferences.miccai.org/2022/papers/214-Paper2425.html",
+"pdf": null,
+"id": "MICCAI2022-00214"
+},
+{
+"title": "Federated Stain Normalization for Computational Pathology",
+"url": "https://conferences.miccai.org/2022/papers/215-Paper0107.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.14849v1.pdf",
+"id": "MICCAI2022-00215",
+"arxiv": "2209.14849"
+},
+{
+"title": "FedHarmony: Unlearning Scanner Bias with Distributed Data",
+"url": "https://conferences.miccai.org/2022/papers/216-Paper1639.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.15970v1.pdf",
+"id": "MICCAI2022-00216",
+"arxiv": "2205.15970"
+},
+{
+"title": "Few-shot Generation of Personalized Neural Surrogates for Cardiac Simulation via Bayesian Meta-Learning",
+"url": "https://conferences.miccai.org/2022/papers/217-Paper0905.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2210/2210.02967v1.pdf",
+"id": "MICCAI2022-00217",
+"arxiv": "2210.02967"
+},
+{
+"title": "Few-shot Medical Image Segmentation Regularized with Self-reference and Contrastive Learning",
+"url": "https://conferences.miccai.org/2022/papers/218-Paper0176.html",
+"pdf": null,
+"id": "MICCAI2022-00218"
+},
+{
+"title": "FFCNet: Fourier Transform-Based Frequency Learning and Complex Convolutional Network for Colon Disease Classification",
+"url": "https://conferences.miccai.org/2022/papers/219-Paper0530.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.01287v1.pdf",
+"id": "MICCAI2022-00219",
+"arxiv": "2207.01287"
+},
+{
+"title": "Fine-grained Correlation Loss for Regression",
+"url": "https://conferences.miccai.org/2022/papers/220-Paper1280.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00347v1.pdf",
+"id": "MICCAI2022-00220",
+"arxiv": "2207.00347"
+},
+{
+"title": "Flat-aware Cross-stage Distilled Framework for Imbalanced Medical Image Classification",
+"url": "https://conferences.miccai.org/2022/papers/221-Paper0464.html",
+"pdf": null,
+"id": "MICCAI2022-00221"
+},
+{
+"title": "Flexible Sampling for Long-tailed Skin Lesion Classification",
+"url": "https://conferences.miccai.org/2022/papers/222-Paper0166.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2204/2204.03161v2.pdf",
+"id": "MICCAI2022-00222",
+"arxiv": "2204.03161"
+},
+{
+"title": "fMRI Neurofeedback Learning Patterns are Predictive of Personal and Clinical Traits",
+"url": "https://conferences.miccai.org/2022/papers/223-Paper1037.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2112/2112.11014v2.pdf",
+"id": "MICCAI2022-00223",
+"arxiv": "2112.11014"
+},
+{
+"title": "Free Lunch for Surgical Video Understanding by Distilling Self-Supervisions",
+"url": "https://conferences.miccai.org/2022/papers/224-Paper0656.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.09292v2.pdf",
+"id": "MICCAI2022-00224",
+"arxiv": "2205.09292"
+},
+{
+"title": "Frequency-Aware Inverse-Consistent Deep Learning for OCT-Angiogram Super-Resolution",
+"url": "https://conferences.miccai.org/2022/papers/225-Paper1550.html",
+"pdf": null,
+"id": "MICCAI2022-00225"
+},
+{
+"title": "From Images to Probabilistic Anatomical Shapes: A Deep Variational Bottleneck Approach",
+"url": "https://conferences.miccai.org/2022/papers/226-Paper2446.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.06862v1.pdf",
+"id": "MICCAI2022-00226",
+"arxiv": "2205.06862"
+},
+{
+"title": "FSE Compensated Motion Correction for MRI Using Data Driven Methods",
+"url": "https://conferences.miccai.org/2022/papers/227-Paper2489.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00656v1.pdf",
+"id": "MICCAI2022-00227",
+"arxiv": "2207.00656"
+},
+{
+"title": "Fusing Modalities by Multiplexed Graph Neural Networks for Outcome Prediction in Tuberculosis",
+"url": "https://conferences.miccai.org/2022/papers/228-Paper2619.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2210/2210.14377v1.pdf",
+"id": "MICCAI2022-00228",
+"arxiv": "2210.14377"
+},
+{
+"title": "FUSSNet: Fusing Two Sources of Uncertainty for Semi-Supervised Medical Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/229-Paper0029.html",
+"pdf": null,
+"id": "MICCAI2022-00229"
+},
+{
+"title": "GaitForeMer: Self-Supervised Pre-Training of Transformers via Human Motion Forecasting for Few-Shot Gait Impairment Severity Estimation",
+"url": "https://conferences.miccai.org/2022/papers/230-Paper0398.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00106v1.pdf",
+"id": "MICCAI2022-00230",
+"arxiv": "2207.00106"
+},
+{
+"title": "GazeRadar: A Gaze and Radiomics-guided Disease Localization Framework",
+"url": "https://conferences.miccai.org/2022/papers/231-Paper2241.html",
+"pdf": null,
+"id": "MICCAI2022-00231"
+},
+{
+"title": "Geometric Constraints for Self-supervised Monocular Depth Estimation on Laparoscopic Images with Dual-task Consistency",
+"url": "https://conferences.miccai.org/2022/papers/232-Paper2084.html",
+"pdf": null,
+"id": "MICCAI2022-00232"
+},
+{
+"title": "Gigapixel Whole-Slide Images Classification using Locally Supervised Learning",
+"url": "https://conferences.miccai.org/2022/papers/233-Paper1173.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.08267v2.pdf",
+"id": "MICCAI2022-00233",
+"arxiv": "2207.08267"
+},
+{
+"title": "Global Multi-modal 2D/3D Registration via Local Descriptors Learning",
+"url": "https://conferences.miccai.org/2022/papers/234-Paper1622.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.03439v1.pdf",
+"id": "MICCAI2022-00234",
+"arxiv": "2205.03439"
+},
+{
+"title": "GradMix for nuclei segmentation and classification in imbalanced pathology image datasets",
+"url": "https://conferences.miccai.org/2022/papers/235-Paper1165.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2210/2210.12938v1.pdf",
+"id": "MICCAI2022-00235",
+"arxiv": "2210.12938"
+},
+{
+"title": "Graph convolutional network with probabilistic spatial regression: application to craniofacial landmark detection from 3D photogrammetry",
+"url": "https://conferences.miccai.org/2022/papers/236-Paper0770.html",
+"pdf": null,
+"id": "MICCAI2022-00236"
+},
+{
+"title": "Graph Emotion Decoding from Visually Evoked Neural Responses",
+"url": "https://conferences.miccai.org/2022/papers/237-Paper0826.html",
+"pdf": null,
+"id": "MICCAI2022-00237"
+},
+{
+"title": "Graph-based Compression of Incomplete 3D Photoacoustic Data",
+"url": "https://conferences.miccai.org/2022/papers/238-Paper1499.html",
+"pdf": null,
+"id": "MICCAI2022-00238"
+},
+{
+"title": "Greedy Optimization of Electrode Arrangement for Epiretinal Prostheses",
+"url": "https://conferences.miccai.org/2022/papers/239-Paper1645.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.02493v2.pdf",
+"id": "MICCAI2022-00239",
+"arxiv": "2203.02493"
+},
+{
+"title": "Hand Hygiene Quality Assessment using Image-to-Image Translation",
+"url": "https://conferences.miccai.org/2022/papers/240-Paper1177.html",
+"pdf": null,
+"id": "MICCAI2022-00240"
+},
+{
+"title": "Harnessing Deep Bladder Tumor Segmentation with Logical Clinical Knowledge",
+"url": "https://conferences.miccai.org/2022/papers/241-Paper2141.html",
+"pdf": null,
+"id": "MICCAI2022-00241"
+},
+{
+"title": "Hierarchical Brain Networks Decomposition via Prior Knowledge Guided Deep Belief Network",
+"url": "https://conferences.miccai.org/2022/papers/242-Paper0695.html",
+"pdf": null,
+"id": "MICCAI2022-00242"
+},
+{
+"title": "Histogram-based unsupervised domain adaptation for medical image classification",
+"url": "https://conferences.miccai.org/2022/papers/243-Paper2461.html",
+"pdf": null,
+"id": "MICCAI2022-00243"
+},
+{
+"title": "How Much to Aggregate: Learning Adaptive Node-wise Scales on Graphs for Brain Networks",
+"url": "https://conferences.miccai.org/2022/papers/244-Paper2095.html",
+"pdf": null,
+"id": "MICCAI2022-00244"
+},
+{
+"title": "Hybrid Graph Transformer for Tissue Microstructure Estimation with Undersampled Diffusion MRI Data",
+"url": "https://conferences.miccai.org/2022/papers/245-Paper0053.html",
+"pdf": null,
+"id": "MICCAI2022-00245"
+},
+{
+"title": "Hybrid Spatio-Temporal Transformer Network for Predicting Ischemic Stroke Lesion Outcomes from 4D CT Perfusion Imaging",
+"url": "https://conferences.miccai.org/2022/papers/246-Paper1120.html",
+"pdf": null,
+"id": "MICCAI2022-00246"
+},
+{
+"title": "Ideal Midsagittal Plane Detection using Deep Hough Plane Network for Brain Surgical Planning",
+"url": "https://conferences.miccai.org/2022/papers/247-Paper1527.html",
+"pdf": null,
+"id": "MICCAI2022-00247"
+},
+{
+"title": "Identification of vascular cognitive impairment in adult moyamoya disease via integrated graph convolutional network",
+"url": "https://conferences.miccai.org/2022/papers/248-Paper1790.html",
+"pdf": null,
+"id": "MICCAI2022-00248"
+},
+{
+"title": "Identify Consistent Imaging Genomic Biomarkers for Characterizing the Survival-associated Interactions between Tumor-infiltrating Lymphocytes and Tumors",
+"url": "https://conferences.miccai.org/2022/papers/249-Paper1279.html",
+"pdf": null,
+"id": "MICCAI2022-00249"
+},
+{
+"title": "Identifying and Combating Bias in Segmentation Networks by leveraging multiple resolutions",
+"url": "https://conferences.miccai.org/2022/papers/250-Paper1422.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.14919v1.pdf",
+"id": "MICCAI2022-00250",
+"arxiv": "2206.14919"
+},
+{
+"title": "Identifying Phenotypic Concepts Discriminating Molecular Breast Cancer Sub-Types",
+"url": "https://conferences.miccai.org/2022/papers/251-Paper2056.html",
+"pdf": null,
+"id": "MICCAI2022-00251"
+},
+{
+"title": "Implicit Neural Representations for Generative Modeling of Living Cell Shapes",
+"url": "https://conferences.miccai.org/2022/papers/252-Paper0735.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.06283v2.pdf",
+"id": "MICCAI2022-00252",
+"arxiv": "2207.06283"
+},
+{
+"title": "Implicit Neural Representations for Medical Imaging Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/253-Paper1642.html",
+"pdf": null,
+"id": "MICCAI2022-00253"
+},
+{
+"title": "Improved Domain Generalization for Cell Detection in Histopathology Images via Test-Time Stain Augmentation",
+"url": "https://conferences.miccai.org/2022/papers/254-Paper0867.html",
+"pdf": null,
+"id": "MICCAI2022-00254"
+},
+{
+"title": "Improving Trustworthiness of AI Disease Severity Rating in Medical Imaging with Ordinal Conformal Prediction Sets",
+"url": "https://conferences.miccai.org/2022/papers/255-Paper2493.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.02238v1.pdf",
+"id": "MICCAI2022-00255",
+"arxiv": "2207.02238"
+},
+{
+"title": "Incorporating intratumoral heterogeneity into weakly-supervised deep learning models via variance pooling",
+"url": "https://conferences.miccai.org/2022/papers/256-Paper2533.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.08885v2.pdf",
+"id": "MICCAI2022-00256",
+"arxiv": "2206.08885"
+},
+{
+"title": "INSightR-Net: Interpretable Neural Network for Regression using Similarity-based Comparisons to Prototypical Examples",
+"url": "https://conferences.miccai.org/2022/papers/257-Paper0284.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.00457v1.pdf",
+"id": "MICCAI2022-00257",
+"arxiv": "2208.00457"
+},
+{
+"title": "InsMix: Towards Realistic Generative Data Augmentation for Nuclei Instance Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/258-Paper0807.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.15134v1.pdf",
+"id": "MICCAI2022-00258",
+"arxiv": "2206.15134"
+},
+{
+"title": "Instrument-tissue Interaction Quintuple Detection in Surgery Videos",
+"url": "https://conferences.miccai.org/2022/papers/259-Paper0939.html",
+"pdf": null,
+"id": "MICCAI2022-00259"
+},
+{
+"title": "Interaction-Oriented Feature Decomposition for Medical Image Lesion Detection",
+"url": "https://conferences.miccai.org/2022/papers/260-Paper0943.html",
+"pdf": null,
+"id": "MICCAI2022-00260"
+},
+{
+"title": "Interpretable differential diagnosis for Alzheimer’s disease and Frontotemporal dementia",
+"url": "https://conferences.miccai.org/2022/papers/261-Paper2064.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.07417v1.pdf",
+"id": "MICCAI2022-00261",
+"arxiv": "2206.07417"
+},
+{
+"title": "Interpretable Graph Neural Networks for Connectome-Based Brain Disorder Analysis",
+"url": "https://conferences.miccai.org/2022/papers/262-Paper0324.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00813v2.pdf",
+"id": "MICCAI2022-00262",
+"arxiv": "2207.00813"
+},
+{
+"title": "Interpretable Modeling and Reduction of Unknown Errors in Mechanistic Operators",
+"url": "https://conferences.miccai.org/2022/papers/263-Paper2611.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2211/2211.01373v1.pdf",
+"id": "MICCAI2022-00263",
+"arxiv": "2211.01373"
+},
+{
+"title": "Interpretable signature of consciousness in resting-state functional network brain activity",
+"url": "https://conferences.miccai.org/2022/papers/264-Paper0742.html",
+"pdf": null,
+"id": "MICCAI2022-00264"
+},
+{
+"title": "Intervention & Interaction Federated Abnormality Detection with Noisy Clients",
+"url": "https://conferences.miccai.org/2022/papers/265-Paper1987.html",
+"pdf": null,
+"id": "MICCAI2022-00265"
+},
+{
+"title": "Intra-class Contrastive Learning Improves Computer Aided Diagnosis of Breast Cancer in Mammography",
+"url": "https://conferences.miccai.org/2022/papers/266-Paper1938.html",
+"pdf": null,
+"id": "MICCAI2022-00266"
+},
+{
+"title": "Invertible Sharpening Network for MRI Reconstruction Enhancement",
+"url": "https://conferences.miccai.org/2022/papers/267-Paper1542.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.02838v1.pdf",
+"id": "MICCAI2022-00267",
+"arxiv": "2206.02838"
+},
+{
+"title": "Is a PET all you need? A multi-modal study for Alzheimer’s disease using 3D CNNs",
+"url": "https://conferences.miccai.org/2022/papers/268-Paper2202.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.02094v1.pdf",
+"id": "MICCAI2022-00268",
+"arxiv": "2207.02094"
+},
+{
+"title": "iSegFormer: Interactive Segmentation via Transformers with Application to 3D Knee MR Images",
+"url": "https://conferences.miccai.org/2022/papers/269-Paper1711.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2112/2112.11325v6.pdf",
+"id": "MICCAI2022-00269",
+"arxiv": "2112.11325"
+},
+{
+"title": "Joint Class-Affinity Loss Correction for Robust Medical Image Segmentation with Noisy Labels",
+"url": "https://conferences.miccai.org/2022/papers/270-Paper0679.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.07994v1.pdf",
+"id": "MICCAI2022-00270",
+"arxiv": "2206.07994"
+},
+{
+"title": "Joint Graph Convolution for Analyzing Brain Structural and Functional Connectome",
+"url": "https://conferences.miccai.org/2022/papers/271-Paper0179.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2211/2211.07363v1.pdf",
+"id": "MICCAI2022-00271",
+"arxiv": "2211.07363"
+},
+{
+"title": "Joint Modeling of Image and Label Statistics for Enhancing Model Generalizability of Medical Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/272-Paper1464.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.04336v1.pdf",
+"id": "MICCAI2022-00272",
+"arxiv": "2206.04336"
+},
+{
+"title": "Joint Prediction of Meningioma Grade and Brain Invasion via Task-Aware Contrastive Learning",
+"url": "https://conferences.miccai.org/2022/papers/273-Paper1557.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.01517v1.pdf",
+"id": "MICCAI2022-00273",
+"arxiv": "2209.01517"
+},
+{
+"title": "Joint Region-Attention and Multi-Scale Transformer for Microsatellite Instability Detection from Whole Slide Images in Gastrointestinal Cancer",
+"url": "https://conferences.miccai.org/2022/papers/274-Paper2040.html",
+"pdf": null,
+"id": "MICCAI2022-00274"
+},
+{
+"title": "Kernel Attention Transformer (KAT) for Histopathology Whole Slide Image Classification",
+"url": "https://conferences.miccai.org/2022/papers/275-Paper1974.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.13156v1.pdf",
+"id": "MICCAI2022-00275",
+"arxiv": "2206.13156"
+},
+{
+"title": "Key-frame Guided Network for Thyroid Nodule Recognition using Ultrasound Videos",
+"url": "https://conferences.miccai.org/2022/papers/276-Paper0419.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.13318v3.pdf",
+"id": "MICCAI2022-00276",
+"arxiv": "2206.13318"
+},
+{
+"title": "Knowledge Distillation to Ensemble Global and Interpretable Prototype-based Mammogram Classification Models",
+"url": "https://conferences.miccai.org/2022/papers/277-Paper0584.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.12420v2.pdf",
+"id": "MICCAI2022-00277",
+"arxiv": "2209.12420"
+},
+{
+"title": "Landmark-free Statistical Shape Modeling via Neural Flow Deformations",
+"url": "https://conferences.miccai.org/2022/papers/278-Paper2211.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.06861v1.pdf",
+"id": "MICCAI2022-00278",
+"arxiv": "2209.06861"
+},
+{
+"title": "Layer Ensembles: A Single-Pass Uncertainty Estimation in Deep Learning for Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/279-Paper1397.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.08878v1.pdf",
+"id": "MICCAI2022-00279",
+"arxiv": "2203.08878"
+},
+{
+"title": "Learn to Ignore: Domain Adaptation for Multi-Site MRI Analysis",
+"url": "https://conferences.miccai.org/2022/papers/280-Paper1555.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2110/2110.06803v3.pdf",
+"id": "MICCAI2022-00280",
+"arxiv": "2110.06803"
+},
+{
+"title": "Learning Incrementally to Segment Multiple Organs in a CT Image",
+"url": "https://conferences.miccai.org/2022/papers/281-Paper1959.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.02100v1.pdf",
+"id": "MICCAI2022-00281",
+"arxiv": "2203.02100"
+},
+{
+"title": "Learning iterative optimisation for deformable image registration of lung CT with recurrent convolutional networks",
+"url": "https://conferences.miccai.org/2022/papers/282-Paper2474.html",
+"pdf": null,
+"id": "MICCAI2022-00282"
+},
+{
+"title": "Learning Robust Representation for Joint Grading of Ophthalmic Diseases via Adaptive Curriculum and Feature Disentanglement",
+"url": "https://conferences.miccai.org/2022/papers/283-Paper0492.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.04183v2.pdf",
+"id": "MICCAI2022-00283",
+"arxiv": "2207.04183"
+},
+{
+"title": "Learning self-calibrated optic disc and cup segmentation from multi-rater annotations",
+"url": "https://conferences.miccai.org/2022/papers/284-Paper1319.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.05092v2.pdf",
+"id": "MICCAI2022-00284",
+"arxiv": "2206.05092"
+},
+{
+"title": "Learning shape distributions from large databases of healthy organs: applications to zero-shot and few-shot abnormal pancreas detection",
+"url": "https://conferences.miccai.org/2022/papers/285-Paper2366.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2210/2210.12095v1.pdf",
+"id": "MICCAI2022-00285",
+"arxiv": "2210.12095"
+},
+{
+"title": "Learning towards Synchronous Network Memorizability and Generalizability for Continual Segmentation across Multiple Sites",
+"url": "https://conferences.miccai.org/2022/papers/286-Paper1507.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.06813v2.pdf",
+"id": "MICCAI2022-00286",
+"arxiv": "2206.06813"
+},
+{
+"title": "Learning Tumor-Induced Deformations to Improve Tumor-Bearing Brain MR Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/287-Paper0967.html",
+"pdf": null,
+"id": "MICCAI2022-00287"
+},
+{
+"title": "Learning Underrepresented Classes from Decentralized Partially Labeled Medical Images",
+"url": "https://conferences.miccai.org/2022/papers/288-Paper1591.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.15353v1.pdf",
+"id": "MICCAI2022-00288",
+"arxiv": "2206.15353"
+},
+{
+"title": "Learning with Context Encoding for Single-Stage Cranial Bone Labeling and Landmark Localization",
+"url": "https://conferences.miccai.org/2022/papers/289-Paper1723.html",
+"pdf": null,
+"id": "MICCAI2022-00289"
+},
+{
+"title": "Learning-based and unrolled motion-compensated reconstruction for cardiac MR CINE imaging",
+"url": "https://conferences.miccai.org/2022/papers/290-Paper2333.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.03671v1.pdf",
+"id": "MICCAI2022-00290",
+"arxiv": "2209.03671"
+},
+{
+"title": "Learning-based US-MR Liver Image Registration with Spatial Priors",
+"url": "https://conferences.miccai.org/2022/papers/291-Paper0256.html",
+"pdf": null,
+"id": "MICCAI2022-00291"
+},
+{
+"title": "Lesion Guided Explainable Few Weak-shot Medical Report Generation",
+"url": "https://conferences.miccai.org/2022/papers/292-Paper1034.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2211/2211.08732v2.pdf",
+"id": "MICCAI2022-00292",
+"arxiv": "2211.08732"
+},
+{
+"title": "Lesion-Aware Contrastive Representation Learning for Histopathology Whole Slide Images Analysis",
+"url": "https://conferences.miccai.org/2022/papers/293-Paper1939.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.13115v1.pdf",
+"id": "MICCAI2022-00293",
+"arxiv": "2206.13115"
+},
+{
+"title": "Lesion-aware Dynamic Kernel for Polyp Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/294-Paper0847.html",
+"pdf": null,
+"id": "MICCAI2022-00294"
+},
+{
+"title": "Less is More: Adaptive Curriculum Learning for Thyroid Nodule Diagnosis",
+"url": "https://conferences.miccai.org/2022/papers/295-Paper0586.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00807v1.pdf",
+"id": "MICCAI2022-00295",
+"arxiv": "2207.00807"
+},
+{
+"title": "Leveraging Labeling Representations in Uncertainty-based Semi-supervised Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/296-Paper1674.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.05682v1.pdf",
+"id": "MICCAI2022-00296",
+"arxiv": "2203.05682"
+},
+{
+"title": "LIDP: A Lung Image Dataset with Pathological Information for Lung Cancer Screening",
+"url": "https://conferences.miccai.org/2022/papers/297-Paper2800.html",
+"pdf": null,
+"id": "MICCAI2022-00297"
+},
+{
+"title": "LifeLonger: A Benchmark for Continual Disease Classification",
+"url": "https://conferences.miccai.org/2022/papers/298-Paper2088.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2204/2204.05737v2.pdf",
+"id": "MICCAI2022-00298",
+"arxiv": "2204.05737"
+},
+{
+"title": "LiftReg: Limited Angle 2D/3D Deformable Registration",
+"url": "https://conferences.miccai.org/2022/papers/299-Paper0447.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.05565v2.pdf",
+"id": "MICCAI2022-00299",
+"arxiv": "2203.05565"
+},
+{
+"title": "Light-weight spatio-temporal graphs for segmentation and ejection fraction prediction in cardiac ultrasound",
+"url": "https://conferences.miccai.org/2022/papers/300-Paper2336.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.02549v1.pdf",
+"id": "MICCAI2022-00300",
+"arxiv": "2207.02549"
+},
+{
+"title": "Local Attention Graph-based Transformer for Multi-target Genetic Alteration Prediction",
+"url": "https://conferences.miccai.org/2022/papers/301-Paper2383.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.06672v2.pdf",
+"id": "MICCAI2022-00301",
+"arxiv": "2205.06672"
+},
+{
+"title": "Local Graph Fusion of Multi-View MR Images for Knee Osteoarthritis Diagnosis",
+"url": "https://conferences.miccai.org/2022/papers/302-Paper0578.html",
+"pdf": null,
+"id": "MICCAI2022-00302"
+},
+{
+"title": "Localizing the Recurrent Laryngeal Nerve via Ultrasound with a Bayesian Shape Framework",
+"url": "https://conferences.miccai.org/2022/papers/303-Paper0919.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.15254v1.pdf",
+"id": "MICCAI2022-00303",
+"arxiv": "2206.15254"
+},
+{
+"title": "Local-Region and Cross-Dataset Contrastive Learning for Retinal Vessel Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/304-Paper1059.html",
+"pdf": null,
+"id": "MICCAI2022-00304"
+},
+{
+"title": "Longitudinal Infant Functional Connectivity Prediction via Conditional Intensive Triplet Network",
+"url": "https://conferences.miccai.org/2022/papers/305-Paper1649.html",
+"pdf": null,
+"id": "MICCAI2022-00305"
+},
+{
+"title": "Long-tailed Multi-label Retinal Diseases Recognition via Relational Learning and Knowledge Distillation",
+"url": "https://conferences.miccai.org/2022/papers/306-Paper2874.html",
+"pdf": null,
+"id": "MICCAI2022-00306"
+},
+{
+"title": "Low-Dose CT Reconstruction via Dual-Domain Learning and Controllable Modulation",
+"url": "https://conferences.miccai.org/2022/papers/307-Paper1411.html",
+"pdf": null,
+"id": "MICCAI2022-00307"
+},
+{
+"title": "Low-Resource Adversarial Domain Adaptation for Cross-Modality Nucleus Detection",
+"url": "https://conferences.miccai.org/2022/papers/308-Paper0125.html",
+"pdf": null,
+"id": "MICCAI2022-00308"
+},
+{
+"title": "LSSANet: A Long Short Slice-Aware Network for Pulmonary Nodule Detection",
+"url": "https://conferences.miccai.org/2022/papers/309-Paper2658.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.02122v1.pdf",
+"id": "MICCAI2022-00309",
+"arxiv": "2208.02122"
+},
+{
+"title": "MAL: Multi-modal attention learning for tumor diagnosis based on bipartite graph and multiple branches",
+"url": "https://conferences.miccai.org/2022/papers/310-Paper0217.html",
+"pdf": null,
+"id": "MICCAI2022-00310"
+},
+{
+"title": "MaNi: Maximizing Mutual Information for Nuclei Cross-Domain Unsupervised Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/311-Paper2233.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.14437v1.pdf",
+"id": "MICCAI2022-00311",
+"arxiv": "2206.14437"
+},
+{
+"title": "Mapping in Cycles: Dual-Domain PET-CT Synthesis Framework with Cycle-Consistent Constraints",
+"url": "https://conferences.miccai.org/2022/papers/312-Paper2849.html",
+"pdf": null,
+"id": "MICCAI2022-00312"
+},
+{
+"title": "Mask Rearranging Data Augmentation for 3D Mitochondria Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/313-Paper0549.html",
+"pdf": null,
+"id": "MICCAI2022-00313"
+},
+{
+"title": "MaxStyle: Adversarial Style Composition for Robust Medical Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/314-Paper0438.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.01737v2.pdf",
+"id": "MICCAI2022-00314",
+"arxiv": "2206.01737"
+},
+{
+"title": "MCP-Net: Inter-frame Motion Correction with Patlak Regularization for Whole-body Dynamic PET",
+"url": "https://conferences.miccai.org/2022/papers/315-Paper0755.html",
+"pdf": null,
+"id": "MICCAI2022-00315"
+},
+{
+"title": "Measurement-conditioned Denoising Diffusion Probabilistic Model for Under-sampled Medical Image Reconstruction",
+"url": "https://conferences.miccai.org/2022/papers/316-Paper1909.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.03623v1.pdf",
+"id": "MICCAI2022-00316",
+"arxiv": "2203.03623"
+},
+{
+"title": "Mesh-based 3D Motion Tracking in Cardiac MRI using Deep Learning",
+"url": "https://conferences.miccai.org/2022/papers/317-Paper1138.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.02004v1.pdf",
+"id": "MICCAI2022-00317",
+"arxiv": "2209.02004"
+},
+{
+"title": "Meta-hallucinator: Towards few-shot cross-modality cardiac image segmentation",
+"url": "https://conferences.miccai.org/2022/papers/318-Paper0422.html",
+"pdf": null,
+"id": "MICCAI2022-00318"
+},
+{
+"title": "MIRST-DM: Multi-Instance RST with Drop-Max Layer for Robust Classification of Breast Cancer",
+"url": "https://conferences.miccai.org/2022/papers/319-Paper2696.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.01674v1.pdf",
+"id": "MICCAI2022-00319",
+"arxiv": "2205.01674"
+},
+{
+"title": "Mixed Reality and Deep Learning for External Ventricular Drainage Placement: a Fast and Automatic Workflow for Emergency Treatments",
+"url": "https://conferences.miccai.org/2022/papers/320-Paper1972.html",
+"pdf": null,
+"id": "MICCAI2022-00320"
+},
+{
+"title": "mmFormer: Multimodal Medical Transformer for Incomplete Multimodal Learning of Brain Tumor Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/321-Paper0363.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.02425v2.pdf",
+"id": "MICCAI2022-00321",
+"arxiv": "2206.02425"
+},
+{
+"title": "Modality-adaptive Feature Interaction for Brain Tumor Segmentation with Missing Modalities",
+"url": "https://conferences.miccai.org/2022/papers/322-Paper0649.html",
+"pdf": null,
+"id": "MICCAI2022-00322"
+},
+{
+"title": "ModDrop++: A Dynamic Filter Network with Intra-subject Co-training for Multiple Sclerosis Lesion Segmentation with Missing Modalities",
+"url": "https://conferences.miccai.org/2022/papers/323-Paper1690.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.04959v2.pdf",
+"id": "MICCAI2022-00323",
+"arxiv": "2203.04959"
+},
+{
+"title": "Modelling Cycles in Brain Networks with the Hodge Laplacian",
+"url": "https://conferences.miccai.org/2022/papers/324-Paper1665.html",
+"pdf": null,
+"id": "MICCAI2022-00324"
+},
+{
+"title": "Momentum Contrastive Voxel-wise Representation Learning for Semi-supervised Volumetric Medical Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/325-Paper0964.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2105/2105.07059v4.pdf",
+"id": "MICCAI2022-00325",
+"arxiv": "2105.07059"
+},
+{
+"title": "Morphology-Aware Interactive Keypoint Estimation",
+"url": "https://conferences.miccai.org/2022/papers/326-Paper2100.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.07163v2.pdf",
+"id": "MICCAI2022-00326",
+"arxiv": "2209.07163"
+},
+{
+"title": "Moving from 2D to 3D: volumetric medical image classification for rectal cancer staging",
+"url": "https://conferences.miccai.org/2022/papers/327-Paper2818.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.05771v1.pdf",
+"id": "MICCAI2022-00327",
+"arxiv": "2209.05771"
+},
+{
+"title": "MRI Reconstruction by Completing Under-sampled K-space Data with Learnable Fourier Interpolation",
+"url": "https://conferences.miccai.org/2022/papers/328-Paper2326.html",
+"pdf": null,
+"id": "MICCAI2022-00328"
+},
+{
+"title": "mulEEG: A Multi-View Representation Learning on EEG Signals",
+"url": "https://conferences.miccai.org/2022/papers/329-Paper1984.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2204/2204.03272v1.pdf",
+"id": "MICCAI2022-00329",
+"arxiv": "2204.03272"
+},
+{
+"title": "Multidimensional Hypergraph on Delineated Retinal Features for Pathological Myopia Task.",
+"url": "https://conferences.miccai.org/2022/papers/330-Paper0876.html",
+"pdf": null,
+"id": "MICCAI2022-00330"
+},
+{
+"title": "Multi-head Attention-based Masked Sequence Model for Mapping Functional Brain Networks",
+"url": "https://conferences.miccai.org/2022/papers/331-Paper1289.html",
+"pdf": null,
+"id": "MICCAI2022-00331"
+},
+{
+"title": "Multi-institutional Investigation of Model Generalizability for Virtual Contrast-enhanced MRI Synthesis",
+"url": "https://conferences.miccai.org/2022/papers/332-Paper2758.html",
+"pdf": null,
+"id": "MICCAI2022-00332"
+},
+{
+"title": "Multimodal Brain Tumor Segmentation Using Contrastive Learning based Feature Comparison with Monomodal Normal Brain Images",
+"url": "https://conferences.miccai.org/2022/papers/333-Paper0373.html",
+"pdf": null,
+"id": "MICCAI2022-00333"
+},
+{
+"title": "Multimodal Contrastive Learning for Prospective Personalized Estimation of CT Organ Dose",
+"url": "https://conferences.miccai.org/2022/papers/334-Paper1961.html",
+"pdf": null,
+"id": "MICCAI2022-00334"
+},
+{
+"title": "Multi-Modal Hypergraph Diffusion Network with Dual Prior for Alzheimer Classification",
+"url": "https://conferences.miccai.org/2022/papers/335-Paper2386.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2204/2204.02399v3.pdf",
+"id": "MICCAI2022-00335",
+"arxiv": "2204.02399"
+},
+{
+"title": "Multi-Modal Masked Autoencoders for Medical Vision-and-Language Pre-Training",
+"url": "https://conferences.miccai.org/2022/papers/336-Paper1841.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.07098v1.pdf",
+"id": "MICCAI2022-00336",
+"arxiv": "2209.07098"
+},
+{
+"title": "Multi-modal Retinal Image Registration Using a Keypoint-Based Vessel Structure Aligning Network",
+"url": "https://conferences.miccai.org/2022/papers/337-Paper1488.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.10506v1.pdf",
+"id": "MICCAI2022-00337",
+"arxiv": "2207.10506"
+},
+{
+"title": "Multi-Modal Unsupervised Pre-Training for Surgical Operating Room Workflow Analysis",
+"url": "https://conferences.miccai.org/2022/papers/338-Paper1274.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.07894v1.pdf",
+"id": "MICCAI2022-00338",
+"arxiv": "2207.07894"
+},
+{
+"title": "Multimodal-GuideNet: Gaze-Probe Bidirectional Guidance in Obstetric Ultrasound Scanning",
+"url": "https://conferences.miccai.org/2022/papers/339-Paper1682.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.12833v1.pdf",
+"id": "MICCAI2022-00339",
+"arxiv": "2207.12833"
+},
+{
+"title": "Multiple Instance Learning with Mixed Supervision in Gleason Grading",
+"url": "https://conferences.miccai.org/2022/papers/340-Paper0966.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.12798v1.pdf",
+"id": "MICCAI2022-00340",
+"arxiv": "2206.12798"
+},
+{
+"title": "Multi-scale Super-resolution Magnetic Resonance Spectroscopic Imaging with Adjustable Sharpness",
+"url": "https://conferences.miccai.org/2022/papers/341-Paper0404.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.08984v1.pdf",
+"id": "MICCAI2022-00341",
+"arxiv": "2206.08984"
+},
+{
+"title": "Multiscale Unsupervised Retinal Edema Area Segmentation in OCT Images",
+"url": "https://conferences.miccai.org/2022/papers/342-Paper1789.html",
+"pdf": null,
+"id": "MICCAI2022-00342"
+},
+{
+"title": "Multi-site Normative Modeling of Diffusion Tensor Imaging Metrics Using Hierarchical Bayesian Regression",
+"url": "https://conferences.miccai.org/2022/papers/343-Paper2517.html",
+"pdf": null,
+"id": "MICCAI2022-00343"
+},
+{
+"title": "Multi-Task Lung Nodule Detection in Chest Radiographs with a Dual Head Network",
+"url": "https://conferences.miccai.org/2022/papers/344-Paper0613.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.03050v1.pdf",
+"id": "MICCAI2022-00344",
+"arxiv": "2207.03050"
+},
+{
+"title": "Multi-task video enhancement for dental interventions",
+"url": "https://conferences.miccai.org/2022/papers/345-Paper2559.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2210/2210.16236v1.pdf",
+"id": "MICCAI2022-00345",
+"arxiv": "2210.16236"
+},
+{
+"title": "Multi-TransSP: Multimodal Transformer for Survival Prediction of Nasopharyngeal Carcinoma Patients",
+"url": "https://conferences.miccai.org/2022/papers/346-Paper1336.html",
+"pdf": null,
+"id": "MICCAI2022-00346"
+},
+{
+"title": "Multi-view Local Co-occurrence and Global Consistency Learning Improve Mammogram Classification Generalisation",
+"url": "https://conferences.miccai.org/2022/papers/347-Paper0568.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.10478v1.pdf",
+"id": "MICCAI2022-00347",
+"arxiv": "2209.10478"
+},
+{
+"title": "MUSCLE: Multi-task Self-supervised Continual Learning to Pre-train Deep Models for X-ray Images of Multiple Body Parts",
+"url": "https://conferences.miccai.org/2022/papers/348-Paper0534.html",
+"pdf": null,
+"id": "MICCAI2022-00348"
+},
+{
+"title": "NAF: Neural Attenuation Fields for Sparse-View CBCT Reconstruction",
+"url": "https://conferences.miccai.org/2022/papers/349-Paper0974.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.14540v1.pdf",
+"id": "MICCAI2022-00349",
+"arxiv": "2209.14540"
+},
+{
+"title": "NerveFormer: A Cross-Sample Aggregation Network for Corneal Nerve Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/350-Paper0929.html",
+"pdf": null,
+"id": "MICCAI2022-00350"
+},
+{
+"title": "NestedFormer: Nested Modality-Aware Transformer for Brain Tumor Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/351-Paper0436.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.14876v1.pdf",
+"id": "MICCAI2022-00351",
+"arxiv": "2208.14876"
+},
+{
+"title": "Neural Annotation Refinement: Development of a New 3D Dataset for Adrenal Gland Analysis",
+"url": "https://conferences.miccai.org/2022/papers/352-Paper0117.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.15328v2.pdf",
+"id": "MICCAI2022-00352",
+"arxiv": "2206.15328"
+},
+{
+"title": "Neural Rendering for Stereo 3D Reconstruction of Deformable Tissues in Robotic Surgery",
+"url": "https://conferences.miccai.org/2022/papers/353-Paper1091.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.15255v1.pdf",
+"id": "MICCAI2022-00353",
+"arxiv": "2206.15255"
+},
+{
+"title": "Neuro-RDM: An Explainable Neural Network Landscape of Reaction-Diffusion Model for Cognitive Task Recognition",
+"url": "https://conferences.miccai.org/2022/papers/354-Paper0240.html",
+"pdf": null,
+"id": "MICCAI2022-00354"
+},
+{
+"title": "Noise transfer for unsupervised domain adaptation of retinal OCT images",
+"url": "https://conferences.miccai.org/2022/papers/355-Paper2027.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.08097v1.pdf",
+"id": "MICCAI2022-00355",
+"arxiv": "2209.08097"
+},
+{
+"title": "Noise2SR: Learning to Denoise from Super-Resolved Single Noisy Fluorescence Image",
+"url": "https://conferences.miccai.org/2022/papers/356-Paper0041.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.06411v1.pdf",
+"id": "MICCAI2022-00356",
+"arxiv": "2209.06411"
+},
+{
+"title": "Non-iterative Coarse-to-fine Registration based on Single-pass Deep Cumulative Learning",
+"url": "https://conferences.miccai.org/2022/papers/357-Paper1103.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.12596v2.pdf",
+"id": "MICCAI2022-00357",
+"arxiv": "2206.12596"
+},
+{
+"title": "Nonlinear Conditional Time-varying Granger Causality of Task fMRI via Deep Stacking Networks and Adaptive Convolutional Kernels",
+"url": "https://conferences.miccai.org/2022/papers/358-Paper0915.html",
+"pdf": null,
+"id": "MICCAI2022-00358"
+},
+{
+"title": "Nonlinear Regression of Remaining Surgical Duration via Bayesian LSTM-based Deep Negative Correlation Learning",
+"url": "https://conferences.miccai.org/2022/papers/359-Paper0984.html",
+"pdf": null,
+"id": "MICCAI2022-00359"
+},
+{
+"title": "NVUM: Non-Volatile Unbiased Memory for Robust Medical Image Classification",
+"url": "https://conferences.miccai.org/2022/papers/360-Paper0560.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2103/2103.04053v6.pdf",
+"id": "MICCAI2022-00360",
+"arxiv": "2103.04053"
+},
+{
+"title": "On Surgical Planning of Percutaneous Nephrolithotomy with Patient-Specific CTRs",
+"url": "https://conferences.miccai.org/2022/papers/361-Paper2729.html",
+"pdf": null,
+"id": "MICCAI2022-00361"
+},
+{
+"title": "On the Dataset Quality Control for Image Registration Evaluation",
+"url": "https://conferences.miccai.org/2022/papers/362-Paper0175.html",
+"pdf": null,
+"id": "MICCAI2022-00362"
+},
+{
+"title": "On the Uncertain Single-View Depths in Colonoscopies",
+"url": "https://conferences.miccai.org/2022/papers/363-Paper1718.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2112/2112.08906v2.pdf",
+"id": "MICCAI2022-00363",
+"arxiv": "2112.08906"
+},
+{
+"title": "One-Shot Segmentation of Novel White Matter Tracts via Extensive Data Augmentation",
+"url": "https://conferences.miccai.org/2022/papers/364-Paper0816.html",
+"pdf": null,
+"id": "MICCAI2022-00364"
+},
+{
+"title": "Online Easy Example Mining for Weakly-supervised Gland Segmentation from Histology Images",
+"url": "https://conferences.miccai.org/2022/papers/365-Paper0658.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.06665v3.pdf",
+"id": "MICCAI2022-00365",
+"arxiv": "2206.06665"
+},
+{
+"title": "Online Reflective Learning for Robust Medical Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/366-Paper1267.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00476v1.pdf",
+"id": "MICCAI2022-00366",
+"arxiv": "2207.00476"
+},
+{
+"title": "OnlyCaps-Net, a capsule only based neural network for 2D and 3D semantic segmentation",
+"url": "https://conferences.miccai.org/2022/papers/367-Paper1419.html",
+"pdf": null,
+"id": "MICCAI2022-00367"
+},
+{
+"title": "Only-Train-Once MR Fingerprinting for Magnetization Transfer Contrast Quantification",
+"url": "https://conferences.miccai.org/2022/papers/368-Paper0347.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.04383v1.pdf",
+"id": "MICCAI2022-00368",
+"arxiv": "2206.04383"
+},
+{
+"title": "Opinions Vary? Diagnosis First!",
+"url": "https://conferences.miccai.org/2022/papers/369-Paper1164.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2202/2202.06505v3.pdf",
+"id": "MICCAI2022-00369",
+"arxiv": "2202.06505"
+},
+{
+"title": "Opportunistic Incidence Prediction of Multiple Chronic Diseases from Abdominal CT Imaging Using Multi-Task Learning",
+"url": "https://conferences.miccai.org/2022/papers/370-Paper2723.html",
+"pdf": null,
+"id": "MICCAI2022-00370"
+},
+{
+"title": "Optimal MRI Undersampling Patterns for Pathology Localization",
+"url": "https://conferences.miccai.org/2022/papers/371-Paper0303.html",
+"pdf": null,
+"id": "MICCAI2022-00371"
+},
+{
+"title": "Optimal Transport based Ordinal Pattern Tree Kernel for Brain Disease Diagnosis",
+"url": "https://conferences.miccai.org/2022/papers/372-Paper0371.html",
+"pdf": null,
+"id": "MICCAI2022-00372"
+},
+{
+"title": "ORF-Net: Deep Omni-supervised Rib Fracture Detection from Chest CT Scans",
+"url": "https://conferences.miccai.org/2022/papers/373-Paper0654.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.01842v1.pdf",
+"id": "MICCAI2022-00373",
+"arxiv": "2207.01842"
+},
+{
+"title": "Orientation-guided Graph Convolutional Network for Bone Surface Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/374-Paper1581.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.08481v1.pdf",
+"id": "MICCAI2022-00374",
+"arxiv": "2206.08481"
+},
+{
+"title": "Orientation-Shared Convolution Representation for CT Metal Artifact Learning",
+"url": "https://conferences.miccai.org/2022/papers/375-Paper2185.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2212/2212.13166v1.pdf",
+"id": "MICCAI2022-00375",
+"arxiv": "2212.13166"
+},
+{
+"title": "Out-of-Distribution Detection for Long-tailed and Fine-grained Skin Lesion Images",
+"url": "https://conferences.miccai.org/2022/papers/376-Paper1923.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.15186v1.pdf",
+"id": "MICCAI2022-00376",
+"arxiv": "2206.15186"
+},
+{
+"title": "Overlooked Trustworthiness of Saliency Maps",
+"url": "https://conferences.miccai.org/2022/papers/377-Paper0142.html",
+"pdf": null,
+"id": "MICCAI2022-00377"
+},
+{
+"title": "Parameter-free latent space transformer for zero-shot bidirectional cross-modality liver segmentation",
+"url": "https://conferences.miccai.org/2022/papers/378-Paper0938.html",
+"pdf": null,
+"id": "MICCAI2022-00378"
+},
+{
+"title": "Patcher: Patch Transformers with Mixture of Experts for Precise Medical Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/379-Paper1793.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.01741v2.pdf",
+"id": "MICCAI2022-00379",
+"arxiv": "2206.01741"
+},
+{
+"title": "Patch-wise Deep Metric Learning for Unsupervised Low-Dose CT Denoising",
+"url": "https://conferences.miccai.org/2022/papers/380-Paper1843.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.02377v2.pdf",
+"id": "MICCAI2022-00380",
+"arxiv": "2207.02377"
+},
+{
+"title": "PD-DWI: Predicting response to neoadjuvant chemotherapy in invasive breast cancer with Physiologically-Decomposed Diffusion-Weighted MRI machine-learning model",
+"url": "https://conferences.miccai.org/2022/papers/381-Paper1020.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.05695v1.pdf",
+"id": "MICCAI2022-00381",
+"arxiv": "2206.05695"
+},
+{
+"title": "Personalized Diagnostic Tool for Thyroid Cancer Classification using Multi-view Ultrasound",
+"url": "https://conferences.miccai.org/2022/papers/382-Paper1435.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00496v1.pdf",
+"id": "MICCAI2022-00382",
+"arxiv": "2207.00496"
+},
+{
+"title": "Personalized dMRI Harmonization on Cortical Surface",
+"url": "https://conferences.miccai.org/2022/papers/383-Paper2497.html",
+"pdf": null,
+"id": "MICCAI2022-00383"
+},
+{
+"title": "PET denoising and uncertainty estimation based on NVAE model using quantile regression loss",
+"url": "https://conferences.miccai.org/2022/papers/384-Paper0842.html",
+"pdf": null,
+"id": "MICCAI2022-00384"
+},
+{
+"title": "PHTrans: Parallelly Aggregating Global and Local Representations for Medical Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/385-Paper0844.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.04568v3.pdf",
+"id": "MICCAI2022-00385",
+"arxiv": "2203.04568"
+},
+{
+"title": "Physically Inspired Constraint for Unsupervised Regularized Ultrasound Elastography",
+"url": "https://conferences.miccai.org/2022/papers/386-Paper0288.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.02225v2.pdf",
+"id": "MICCAI2022-00386",
+"arxiv": "2206.02225"
+},
+{
+"title": "Physiological Model based Deep Learning Framework for Cardiac TMP Recovery",
+"url": "https://conferences.miccai.org/2022/papers/387-Paper0495.html",
+"pdf": null,
+"id": "MICCAI2022-00387"
+},
+{
+"title": "Physiology-based simulation of the retinal vasculature enables annotation-free segmentation of OCT angiographs",
+"url": "https://conferences.miccai.org/2022/papers/388-Paper2184.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.11102v1.pdf",
+"id": "MICCAI2022-00388",
+"arxiv": "2207.11102"
+},
+{
+"title": "Point Beyond Class: A Benchmark for Weakly Semi-Supervised Abnormality Localization in Chest X-Rays",
+"url": "https://conferences.miccai.org/2022/papers/389-Paper0677.html",
+"pdf": null,
+"id": "MICCAI2022-00389"
+},
+{
+"title": "Poisson2Sparse: Self-Supervised Poisson Denoising From a Single Image",
+"url": "https://conferences.miccai.org/2022/papers/390-Paper0008.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.01856v2.pdf",
+"id": "MICCAI2022-00390",
+"arxiv": "2206.01856"
+},
+{
+"title": "Pose-based Tremor Classification for Parkinson’s Disease Diagnosis from Video",
+"url": "https://conferences.miccai.org/2022/papers/391-Paper2552.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.06828v1.pdf",
+"id": "MICCAI2022-00391",
+"arxiv": "2207.06828"
+},
+{
+"title": "Position-prior Clustering-based Self-attention Module for Knee Cartilage Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/392-Paper0672.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.10286v1.pdf",
+"id": "MICCAI2022-00392",
+"arxiv": "2206.10286"
+},
+{
+"title": "Predicting molecular traits from tissue morphology through self-interactive multi-instance learning",
+"url": "https://conferences.miccai.org/2022/papers/393-Paper0764.html",
+"pdf": null,
+"id": "MICCAI2022-00393"
+},
+{
+"title": "Predicting Spatio-Temporal Human Brain Response Using fMRI",
+"url": "https://conferences.miccai.org/2022/papers/394-Paper1668.html",
+"pdf": null,
+"id": "MICCAI2022-00394"
+},
+{
+"title": "Privacy Preserving Image Registration",
+"url": "https://conferences.miccai.org/2022/papers/395-Paper1700.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.10120v7.pdf",
+"id": "MICCAI2022-00395",
+"arxiv": "2205.10120"
+},
+{
+"title": "ProCo: Prototype-aware Contrastive Learning for Long-tailed Medical Image Classification",
+"url": "https://conferences.miccai.org/2022/papers/396-Paper0683.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.00183v1.pdf",
+"id": "MICCAI2022-00396",
+"arxiv": "2209.00183"
+},
+{
+"title": "Prognostic Imaging Biomarker Discovery in Survival Analysis for Idiopathic Pulmonary Fibrosis",
+"url": "https://conferences.miccai.org/2022/papers/397-Paper1110.html",
+"pdf": null,
+"id": "MICCAI2022-00397"
+},
+{
+"title": "Progression models for imaging data with Longitudinal Variational Auto Encoders",
+"url": "https://conferences.miccai.org/2022/papers/398-Paper0362.html",
+"pdf": null,
+"id": "MICCAI2022-00398"
+},
+{
+"title": "Progressive Deep Segmentation of Coronary Artery via Hierarchical Topology Learning",
+"url": "https://conferences.miccai.org/2022/papers/399-Paper1523.html",
+"pdf": null,
+"id": "MICCAI2022-00399"
+},
+{
+"title": "Progressive Subsampling for Oversampled Data - Application to Quantitative MRI",
+"url": "https://conferences.miccai.org/2022/papers/400-Paper0603.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.09268v5.pdf",
+"id": "MICCAI2022-00400",
+"arxiv": "2203.09268"
+},
+{
+"title": "Prostate Cancer Histology Synthesis using StyleGAN Latent Space Annotation",
+"url": "https://conferences.miccai.org/2022/papers/401-Paper2710.html",
+"pdf": null,
+"id": "MICCAI2022-00401"
+},
+{
+"title": "PRO-TIP: Phantom for RObust automatic ultrasound calibration by TIP detection",
+"url": "https://conferences.miccai.org/2022/papers/402-Paper1589.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.05962v1.pdf",
+"id": "MICCAI2022-00402",
+"arxiv": "2206.05962"
+},
+{
+"title": "Prototype Learning of Inter-network Connectivity for ASD Diagnosis and Personalized Analysis",
+"url": "https://conferences.miccai.org/2022/papers/403-Paper1074.html",
+"pdf": null,
+"id": "MICCAI2022-00403"
+},
+{
+"title": "Pseudo Bias-Balanced Learning for Debiased Chest X-ray Classification",
+"url": "https://conferences.miccai.org/2022/papers/404-Paper0648.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.09860v2.pdf",
+"id": "MICCAI2022-00404",
+"arxiv": "2203.09860"
+},
+{
+"title": "Radiological Reports Improve Pre-Training for Localized Imaging Tasks on Chest X-Rays",
+"url": "https://conferences.miccai.org/2022/papers/405-Paper1613.html",
+"pdf": null,
+"id": "MICCAI2022-00405"
+},
+{
+"title": "RandStainNA: Learning Stain-Agnostic Features from Histology Slides by Bridging Stain Augmentation and Normalization",
+"url": "https://conferences.miccai.org/2022/papers/406-Paper1231.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.12694v1.pdf",
+"id": "MICCAI2022-00406",
+"arxiv": "2206.12694"
+},
+{
+"title": "Real-Time 3D Reconstruction of Human Vocal Folds via High-Speed Laser-Endoscopy",
+"url": "https://conferences.miccai.org/2022/papers/407-Paper0281.html",
+"pdf": null,
+"id": "MICCAI2022-00407"
+},
+{
+"title": "Recurrent Implicit Neural Graph for Deformable Tracking in Endoscopic Videos",
+"url": "https://conferences.miccai.org/2022/papers/408-Paper2438.html",
+"pdf": null,
+"id": "MICCAI2022-00408"
+},
+{
+"title": "Reducing Positional Variance in Cross-sectional Abdominal CT Slices with Deep Conditional Generative Models",
+"url": "https://conferences.miccai.org/2022/papers/409-Paper0524.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.14467v1.pdf",
+"id": "MICCAI2022-00409",
+"arxiv": "2209.14467"
+},
+{
+"title": "RefineNet: An Automated Framework to Generate Task and Subject-Specific Brain Parcellations for Resting-State fMRI Analysis",
+"url": "https://conferences.miccai.org/2022/papers/410-Paper1513.html",
+"pdf": null,
+"id": "MICCAI2022-00410"
+},
+{
+"title": "Region Proposal Rectification Towards Robust Instance Segmentation of Biological Images",
+"url": "https://conferences.miccai.org/2022/papers/411-Paper2050.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.02846v4.pdf",
+"id": "MICCAI2022-00411",
+"arxiv": "2203.02846"
+},
+{
+"title": "Region-guided CycleGANs for Stain Transfer in Whole Slide Images",
+"url": "https://conferences.miccai.org/2022/papers/412-Paper2308.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.12847v1.pdf",
+"id": "MICCAI2022-00412",
+"arxiv": "2208.12847"
+},
+{
+"title": "Regression Metric Loss: Learning a Semantic Representation Space for Medical Images",
+"url": "https://conferences.miccai.org/2022/papers/413-Paper1821.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.05231v1.pdf",
+"id": "MICCAI2022-00413",
+"arxiv": "2207.05231"
+},
+{
+"title": "Reinforcement Learning Driven Intra-modal and Inter-modal Representation Learning for 3D Medical Image Classification",
+"url": "https://conferences.miccai.org/2022/papers/414-Paper1003.html",
+"pdf": null,
+"id": "MICCAI2022-00414"
+},
+{
+"title": "Reinforcement learning for active modality selection during diagnosis",
+"url": "https://conferences.miccai.org/2022/papers/415-Paper1608.html",
+"pdf": null,
+"id": "MICCAI2022-00415"
+},
+{
+"title": "Reliability of quantification estimates in MR Spectroscopy: CNNs vs. traditional model fitting",
+"url": "https://conferences.miccai.org/2022/papers/416-Paper2249.html",
+"pdf": null,
+"id": "MICCAI2022-00416"
+},
+{
+"title": "Reliability-aware Contrastive Self-ensembling for Semi-supervised Medical Image Classification",
+"url": "https://conferences.miccai.org/2022/papers/417-Paper0724.html",
+"pdf": null,
+"id": "MICCAI2022-00417"
+},
+{
+"title": "ReMix: A General and Efficient Framework for Multiple Instance Learning based Whole Slide Image Classification",
+"url": "https://conferences.miccai.org/2022/papers/418-Paper0235.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.01805v1.pdf",
+"id": "MICCAI2022-00418",
+"arxiv": "2207.01805"
+},
+{
+"title": "RemixFormer: A Transformer Model for Precision Skin Tumor Differential Diagnosis via Multi-modal Imaging and Non-imaging Data",
+"url": "https://conferences.miccai.org/2022/papers/419-Paper1023.html",
+"pdf": null,
+"id": "MICCAI2022-00419"
+},
+{
+"title": "Removal of Confounders via Invariant Risk Minimization for Medical Diagnosis",
+"url": "https://conferences.miccai.org/2022/papers/420-Paper0090.html",
+"pdf": null,
+"id": "MICCAI2022-00420"
+},
+{
+"title": "RepsNet: Combining Vision with Language for Automated Medical Reports",
+"url": "https://conferences.miccai.org/2022/papers/421-Paper2844.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.13171v1.pdf",
+"id": "MICCAI2022-00421",
+"arxiv": "2209.13171"
+},
+{
+"title": "Residual Wavelon Convolutional Networks for Characterization of Disease Response on MRI",
+"url": "https://conferences.miccai.org/2022/papers/422-Paper1632.html",
+"pdf": null,
+"id": "MICCAI2022-00422"
+},
+{
+"title": "Rethinking Breast Lesion Segmentation in Ultrasound: A New Video Dataset and A Baseline Network",
+"url": "https://conferences.miccai.org/2022/papers/423-Paper2639.html",
+"pdf": null,
+"id": "MICCAI2022-00423"
+},
+{
+"title": "Rethinking Surgical Captioning: End-to-End Window-Based MLP Transformer Using Patches",
+"url": "https://conferences.miccai.org/2022/papers/424-Paper0739.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00113v1.pdf",
+"id": "MICCAI2022-00424",
+"arxiv": "2207.00113"
+},
+{
+"title": "Rethinking Surgical Instrument Segmentation: A Background Image Can Be All You Need",
+"url": "https://conferences.miccai.org/2022/papers/425-Paper0641.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.11804v4.pdf",
+"id": "MICCAI2022-00425",
+"arxiv": "2206.11804"
+},
+{
+"title": "Retrieval of surgical phase transitions using reinforcement learning",
+"url": "https://conferences.miccai.org/2022/papers/426-Paper2077.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.00902v1.pdf",
+"id": "MICCAI2022-00426",
+"arxiv": "2208.00902"
+},
+{
+"title": "Revealing Continuous Brain Dynamical Organization with Multimodal Graph Transformer",
+"url": "https://conferences.miccai.org/2022/papers/427-Paper1808.html",
+"pdf": null,
+"id": "MICCAI2022-00427"
+},
+{
+"title": "Rib Suppression in Digital Chest Tomosynthesis",
+"url": "https://conferences.miccai.org/2022/papers/428-Paper0359.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.02772v1.pdf",
+"id": "MICCAI2022-00428",
+"arxiv": "2203.02772"
+},
+{
+"title": "Robust Segmentation of Brain MRI in the Wild with Hierarchical CNNs and no Retraining",
+"url": "https://conferences.miccai.org/2022/papers/429-Paper2294.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.01969v3.pdf",
+"id": "MICCAI2022-00429",
+"arxiv": "2203.01969"
+},
+{
+"title": "RPLHR-CT Dataset and Transformer Baseline for Volumetric Super-Resolution from CT Scans",
+"url": "https://conferences.miccai.org/2022/papers/430-Paper0042.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.06253v1.pdf",
+"id": "MICCAI2022-00430",
+"arxiv": "2206.06253"
+},
+{
+"title": "RT-DNAS: Real-time Constrained Differentiable Neural Architecture Search for 3D Cardiac Cine MRI Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/431-Paper2738.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.04682v2.pdf",
+"id": "MICCAI2022-00431",
+"arxiv": "2206.04682"
+},
+{
+"title": "RTN: Reinforced Transformer Network for Coronary CT Angiography Vessel-level Image Quality Assessment",
+"url": "https://conferences.miccai.org/2022/papers/432-Paper2234.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.06177v1.pdf",
+"id": "MICCAI2022-00432",
+"arxiv": "2207.06177"
+},
+{
+"title": "S3R: Self-supervised Spectral Regression for Hyperspectral Histopathology Image Classification",
+"url": "https://conferences.miccai.org/2022/papers/433-Paper0279.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.08770v1.pdf",
+"id": "MICCAI2022-00433",
+"arxiv": "2209.08770"
+},
+{
+"title": "S5CL: Unifying Fully-Supervised, Self-Supervised, and Semi-Supervised Learning Through Hierarchical Contrastive Learning",
+"url": "https://conferences.miccai.org/2022/papers/434-Paper0610.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.07307v1.pdf",
+"id": "MICCAI2022-00434",
+"arxiv": "2203.07307"
+},
+{
+"title": "Sample hardness based gradient loss for long-tailed cervical cell detection",
+"url": "https://conferences.miccai.org/2022/papers/435-Paper0710.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.03779v1.pdf",
+"id": "MICCAI2022-00435",
+"arxiv": "2208.03779"
+},
+{
+"title": "SAPJNet: Sequence-Adaptive Prototype-Joint Network for Small Sample Multi-Sequence MRI Diagnosis",
+"url": "https://conferences.miccai.org/2022/papers/436-Paper0559.html",
+"pdf": null,
+"id": "MICCAI2022-00436"
+},
+{
+"title": "SATr: Slice Attention with Transformer for Universal Lesion Detection",
+"url": "https://conferences.miccai.org/2022/papers/437-Paper0153.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.07373v1.pdf",
+"id": "MICCAI2022-00437",
+"arxiv": "2203.07373"
+},
+{
+"title": "Scale-Equivariant Unrolled Neural Networks for Data-Efficient Accelerated MRI Reconstruction",
+"url": "https://conferences.miccai.org/2022/papers/438-Paper2686.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2204/2204.10436v1.pdf",
+"id": "MICCAI2022-00438",
+"arxiv": "2204.10436"
+},
+{
+"title": "Screening of Dementia on OCTA Images via Multi-projection Consistency and Complementarity",
+"url": "https://conferences.miccai.org/2022/papers/439-Paper1966.html",
+"pdf": null,
+"id": "MICCAI2022-00439"
+},
+{
+"title": "Scribble2D5: Weakly-Supervised Volumetric Image Segmentation via Scribble Annotations",
+"url": "https://conferences.miccai.org/2022/papers/440-Paper1416.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.06779v2.pdf",
+"id": "MICCAI2022-00440",
+"arxiv": "2205.06779"
+},
+{
+"title": "Scribble-Supervised Medical Image Segmentation via Dual-Branch Network and Dynamically Mixed Pseudo Labels Supervision",
+"url": "https://conferences.miccai.org/2022/papers/441-Paper0453.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.02106v1.pdf",
+"id": "MICCAI2022-00441",
+"arxiv": "2203.02106"
+},
+{
+"title": "SD-LayerNet: Semi-supervised retinal layer segmentation in OCT using disentangled representation with anatomical priors",
+"url": "https://conferences.miccai.org/2022/papers/442-Paper1998.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00458v1.pdf",
+"id": "MICCAI2022-00442",
+"arxiv": "2207.00458"
+},
+{
+"title": "SeATrans: Learning Segmentation-Assisted diagnosis model via Transformer",
+"url": "https://conferences.miccai.org/2022/papers/443-Paper1826.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.05763v2.pdf",
+"id": "MICCAI2022-00443",
+"arxiv": "2206.05763"
+},
+{
+"title": "Segmentation of Whole-brain Tractography: A Deep Learning Algorithm Based on 3D Raw Curve Points",
+"url": "https://conferences.miccai.org/2022/papers/444-Paper2257.html",
+"pdf": null,
+"id": "MICCAI2022-00444"
+},
+{
+"title": "Self-Ensembling Vision Transformer (SEViT) for Robust Medical Image Classification",
+"url": "https://conferences.miccai.org/2022/papers/445-Paper1676.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.02851v1.pdf",
+"id": "MICCAI2022-00445",
+"arxiv": "2208.02851"
+},
+{
+"title": "Self-learning and One-shot Learning based Single-slice Annotation for 3D Medical Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/446-Paper1504.html",
+"pdf": null,
+"id": "MICCAI2022-00446"
+},
+{
+"title": "SelfMix: A Self-adaptive Data Augmentation Method for Lesion Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/447-Paper1341.html",
+"pdf": null,
+"id": "MICCAI2022-00447"
+},
+{
+"title": "Self-Rating Curriculum Learning for Localization and Segmentation of Tuberculosis on Chest Radiograph",
+"url": "https://conferences.miccai.org/2022/papers/448-Paper2822.html",
+"pdf": null,
+"id": "MICCAI2022-00448"
+},
+{
+"title": "Self-supervised 3D anatomy segmentation using self-distilled masked image transformer (SMIT)",
+"url": "https://conferences.miccai.org/2022/papers/449-Paper0442.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.10342v1.pdf",
+"id": "MICCAI2022-00449",
+"arxiv": "2205.10342"
+},
+{
+"title": "Self-supervised 3D Patient Modeling with Multi-modal Attentive Fusion",
+"url": "https://conferences.miccai.org/2022/papers/450-Paper1766.html",
+"pdf": null,
+"id": "MICCAI2022-00450"
+},
+{
+"title": "Self-Supervised Depth Estimation in Laparoscopic Image using 3D Geometric Consistency",
+"url": "https://conferences.miccai.org/2022/papers/451-Paper0450.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.08407v2.pdf",
+"id": "MICCAI2022-00451",
+"arxiv": "2208.08407"
+},
+{
+"title": "Self-Supervised Learning of Morphological Representation for 3D EM Segments with Cluster-Instance Correlations",
+"url": "https://conferences.miccai.org/2022/papers/452-Paper2634.html",
+"pdf": null,
+"id": "MICCAI2022-00452"
+},
+{
+"title": "Self-Supervised Pre-Training for Nuclei Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/453-Paper2043.html",
+"pdf": null,
+"id": "MICCAI2022-00453"
+},
+{
+"title": "Semi-supervised histological image segmentation via hierarchical consistency enforcement",
+"url": "https://conferences.miccai.org/2022/papers/454-Paper0106.html",
+"pdf": null,
+"id": "MICCAI2022-00454"
+},
+{
+"title": "Semi-supervised Learning for Nerve Segmentation in Corneal Confocal Microscope Photography",
+"url": "https://conferences.miccai.org/2022/papers/455-Paper0597.html",
+"pdf": null,
+"id": "MICCAI2022-00455"
+},
+{
+"title": "Semi-supervised learning with data harmonisation for biomarker discovery from resting state fMRI",
+"url": "https://conferences.miccai.org/2022/papers/456-Paper1900.html",
+"pdf": null,
+"id": "MICCAI2022-00456"
+},
+{
+"title": "Semi-Supervised Medical Image Classification with Temporal Knowledge-Aware Regularization",
+"url": "https://conferences.miccai.org/2022/papers/457-Paper0358.html",
+"pdf": null,
+"id": "MICCAI2022-00457"
+},
+{
+"title": "Semi-Supervised Medical Image Segmentation Using Cross-Model Pseudo-Supervision with Shape Awareness and Local Context Constraints",
+"url": "https://conferences.miccai.org/2022/papers/458-Paper0427.html",
+"pdf": null,
+"id": "MICCAI2022-00458"
+},
+{
+"title": "Semi-Supervised PR Virtual Staining for Breast Histopathological Images",
+"url": "https://conferences.miccai.org/2022/papers/459-Paper1441.html",
+"pdf": null,
+"id": "MICCAI2022-00459"
+},
+{
+"title": "Semi-Supervised Spatial Temporal Attention Network for Video Polyp Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/460-Paper0482.html",
+"pdf": null,
+"id": "MICCAI2022-00460"
+},
+{
+"title": "Sensor Geometry Generalization to Untrained Conditions in Quantitative Ultrasound Imaging",
+"url": "https://conferences.miccai.org/2022/papers/461-Paper0543.html",
+"pdf": null,
+"id": "MICCAI2022-00461"
+},
+{
+"title": "SETMIL: Spatial Encoding Transformer-based Multiple Instance Learning for Pathological Image Analysis",
+"url": "https://conferences.miccai.org/2022/papers/462-Paper0415.html",
+"pdf": null,
+"id": "MICCAI2022-00462"
+},
+{
+"title": "SGT: Scene Graph-Guided Transformer for Surgical Report Generation",
+"url": "https://conferences.miccai.org/2022/papers/463-Paper2204.html",
+"pdf": null,
+"id": "MICCAI2022-00463"
+},
+{
+"title": "Shape-Aware Weakly/Semi-Supervised Optic Disc and Cup Segmentation with Regional/Marginal Consistency",
+"url": "https://conferences.miccai.org/2022/papers/464-Paper0193.html",
+"pdf": null,
+"id": "MICCAI2022-00464"
+},
+{
+"title": "Shape-based features of white matter fiber-tracts associated with outcome in Major Depression Disorder",
+"url": "https://conferences.miccai.org/2022/papers/465-Paper1627.html",
+"pdf": null,
+"id": "MICCAI2022-00465"
+},
+{
+"title": "ShapePU: A New PU Learning Framework Regularized by Global Consistency for Scribble Supervised Cardiac Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/466-Paper0537.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.02118v1.pdf",
+"id": "MICCAI2022-00466",
+"arxiv": "2206.02118"
+},
+{
+"title": "Show, Attend and Detect: Towards Fine-grained Assessment of Abdominal Aortic Calcification on Vertebral Fracture Assessment Scans",
+"url": "https://conferences.miccai.org/2022/papers/467-Paper2725.html",
+"pdf": null,
+"id": "MICCAI2022-00467"
+},
+{
+"title": "Siamese Encoder-based Spatial-Temporal Mixer for Growth Trend Prediction of Lung Nodules on CT Scans",
+"url": "https://conferences.miccai.org/2022/papers/468-Paper0060.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.03049v1.pdf",
+"id": "MICCAI2022-00468",
+"arxiv": "2206.03049"
+},
+{
+"title": "Simultaneous Bone and Shadow Segmentation Network using Task Correspondence Consistency",
+"url": "https://conferences.miccai.org/2022/papers/469-Paper1539.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.08936v1.pdf",
+"id": "MICCAI2022-00469",
+"arxiv": "2206.08936"
+},
+{
+"title": "Skin Lesion Recognition with Class-Hierarchy Regularized Hyperbolic Embeddings",
+"url": "https://conferences.miccai.org/2022/papers/470-Paper0924.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.05842v1.pdf",
+"id": "MICCAI2022-00470",
+"arxiv": "2209.05842"
+},
+{
+"title": "SLAM-TKA: Real-time Intra-operative Measurement of Tibial Resection Plane in Conventional Total Knee Arthroplasty",
+"url": "https://conferences.miccai.org/2022/papers/471-Paper1806.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.03945v1.pdf",
+"id": "MICCAI2022-00471",
+"arxiv": "2208.03945"
+},
+{
+"title": "SMESwin Unet: Merging CNN and Transformer for Medical Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/472-Paper2190.html",
+"pdf": null,
+"id": "MICCAI2022-00472"
+},
+{
+"title": "Sparse Interpretation of Graph Convolutional Networks for Multi-Modal Diagnosis of Alzheimer’s Disease",
+"url": "https://conferences.miccai.org/2022/papers/473-Paper2715.html",
+"pdf": null,
+"id": "MICCAI2022-00473"
+},
+{
+"title": "Spatial-hierarchical Graph Neural Network with Dynamic Structure Learning for Histological Image Classification",
+"url": "https://conferences.miccai.org/2022/papers/474-Paper1168.html",
+"pdf": null,
+"id": "MICCAI2022-00474"
+},
+{
+"title": "Spatiotemporal Attention for Early Prediction of Hepatocellular Carcinoma based on Longitudinal Ultrasound Images",
+"url": "https://conferences.miccai.org/2022/papers/475-Paper0557.html",
+"pdf": null,
+"id": "MICCAI2022-00475"
+},
+{
+"title": "Spatio-temporal motion correction and iterative reconstruction of in-utero fetal fMRI",
+"url": "https://conferences.miccai.org/2022/papers/476-Paper1715.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.08272v1.pdf",
+"id": "MICCAI2022-00476",
+"arxiv": "2209.08272"
+},
+{
+"title": "Stabilize, Decompose, and Denoise: Self-Supervised Fluoroscopy Denoising",
+"url": "https://conferences.miccai.org/2022/papers/477-Paper0361.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.14022v1.pdf",
+"id": "MICCAI2022-00477",
+"arxiv": "2208.14022"
+},
+{
+"title": "Stay focused - Enhancing model interpretability through guided feature training",
+"url": "https://conferences.miccai.org/2022/papers/478-Paper1623.html",
+"pdf": null,
+"id": "MICCAI2022-00478"
+},
+{
+"title": "Stepwise Feature Fusion: Local Guides Global",
+"url": "https://conferences.miccai.org/2022/papers/479-Paper1049.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.03635v3.pdf",
+"id": "MICCAI2022-00479",
+"arxiv": "2203.03635"
+},
+{
+"title": "Stereo Depth Estimation via Self-Supervised Contrastive Representation Learning",
+"url": "https://conferences.miccai.org/2022/papers/480-Paper2108.html",
+"pdf": null,
+"id": "MICCAI2022-00480"
+},
+{
+"title": "Stroke lesion segmentation from low-quality and few-shot MRIs via similarity-weighted self-ensembling framework",
+"url": "https://conferences.miccai.org/2022/papers/481-Paper0252.html",
+"pdf": null,
+"id": "MICCAI2022-00481"
+},
+{
+"title": "Structure-consistent Restoration Network for Cataract Fundus Image Enhancement",
+"url": "https://conferences.miccai.org/2022/papers/482-Paper0050.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.04684v1.pdf",
+"id": "MICCAI2022-00482",
+"arxiv": "2206.04684"
+},
+{
+"title": "Super-Focus: Domain Adaptation for Embryo Imaging via Self-Supervised Focal Plane Regression",
+"url": "https://conferences.miccai.org/2022/papers/483-Paper1454.html",
+"pdf": null,
+"id": "MICCAI2022-00483"
+},
+{
+"title": "SUPER-IVIM-DC: Intra-voxel incoherent motion based Fetal lung maturity assessment from limited DWI data using supervised learning coupled with data-consistency",
+"url": "https://conferences.miccai.org/2022/papers/484-Paper1684.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.03820v3.pdf",
+"id": "MICCAI2022-00484",
+"arxiv": "2206.03820"
+},
+{
+"title": "Supervised Contrastive Learning to Classify Paranasal Anomalies in the Maxillary Sinus",
+"url": "https://conferences.miccai.org/2022/papers/485-Paper2448.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.01937v1.pdf",
+"id": "MICCAI2022-00485",
+"arxiv": "2209.01937"
+},
+{
+"title": "Supervised Deep Learning for Head Motion Correction in PET",
+"url": "https://conferences.miccai.org/2022/papers/486-Paper1659.html",
+"pdf": null,
+"id": "MICCAI2022-00486"
+},
+{
+"title": "Suppressing Poisoning Attacks on Federated Learning for Medical Imaging",
+"url": "https://conferences.miccai.org/2022/papers/487-Paper1418.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.10804v1.pdf",
+"id": "MICCAI2022-00487",
+"arxiv": "2207.10804"
+},
+{
+"title": "Surgical Scene Segmentation Using Semantic Image Synthesis with a Virtual Surgery Environment",
+"url": "https://conferences.miccai.org/2022/papers/489-Paper2739.html",
+"pdf": null,
+"id": "MICCAI2022-00488"
+},
+{
+"title": "Surgical Skill Assessment via Video Semantic Aggregation",
+"url": "https://conferences.miccai.org/2022/papers/490-Paper0951.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.02611v1.pdf",
+"id": "MICCAI2022-00489",
+"arxiv": "2208.02611"
+},
+{
+"title": "Surgical-VQA: Visual Question Answering in Surgical Scenes using Transformer",
+"url": "https://conferences.miccai.org/2022/papers/491-Paper0916.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.11053v2.pdf",
+"id": "MICCAI2022-00490",
+"arxiv": "2206.11053"
+},
+{
+"title": "Survival Prediction of Brain Cancer with Incomplete Radiology, Pathology, Genomic, and Demographic Data",
+"url": "https://conferences.miccai.org/2022/papers/492-Paper1119.html",
+"pdf": null,
+"id": "MICCAI2022-00491"
+},
+{
+"title": "SVoRT: Iterative Transformer for Slice-to-Volume Registration in Fetal Brain MRI",
+"url": "https://conferences.miccai.org/2022/papers/493-Paper0015.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.10802v1.pdf",
+"id": "MICCAI2022-00492",
+"arxiv": "2206.10802"
+},
+{
+"title": "Swin Deformable Attention U-Net Transformer (SDAUT) for Explainable Fast MRI",
+"url": "https://conferences.miccai.org/2022/papers/494-Paper1401.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.02390v1.pdf",
+"id": "MICCAI2022-00493",
+"arxiv": "2207.02390"
+},
+{
+"title": "Swin-VoxelMorph: A Symmetric Unsupervised Learning Model for Deformable Medical Image Registration Using Swin Transformer",
+"url": "https://conferences.miccai.org/2022/papers/495-Paper0819.html",
+"pdf": null,
+"id": "MICCAI2022-00494"
+},
+{
+"title": "Tagged-MRI Sequence to Audio Synthesis via Self Residual Attention Guided Heterogeneous Translator",
+"url": "https://conferences.miccai.org/2022/papers/496-Paper0194.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.02284v3.pdf",
+"id": "MICCAI2022-00495",
+"arxiv": "2206.02284"
+},
+{
+"title": "Task-oriented Self-supervised Learning for Anomaly Detection in Electroencephalography",
+"url": "https://conferences.miccai.org/2022/papers/497-Paper0832.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.01391v1.pdf",
+"id": "MICCAI2022-00496",
+"arxiv": "2207.01391"
+},
+{
+"title": "Task-relevant Feature Replenishment for Cross-centre Polyp Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/498-Paper0887.html",
+"pdf": null,
+"id": "MICCAI2022-00497"
+},
+{
+"title": "TBraTS: Trusted Brain Tumor Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/499-Paper1318.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.09309v3.pdf",
+"id": "MICCAI2022-00498",
+"arxiv": "2206.09309"
+},
+{
+"title": "Test Time Transform Prediction for Open Set Histopathological Image Recognition",
+"url": "https://conferences.miccai.org/2022/papers/500-Paper1738.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.10033v2.pdf",
+"id": "MICCAI2022-00499",
+"arxiv": "2206.10033"
+},
+{
+"title": "Test-time Adaptation with Calibration of Medical Image Classification Nets for Label Distribution Shift",
+"url": "https://conferences.miccai.org/2022/papers/501-Paper0841.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00769v2.pdf",
+"id": "MICCAI2022-00500",
+"arxiv": "2207.00769"
+},
+{
+"title": "Test-Time Adaptation with Shape Moments for Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/502-Paper2231.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.07983v1.pdf",
+"id": "MICCAI2022-00501",
+"arxiv": "2205.07983"
+},
+{
+"title": "Test-time image-to-image translation ensembling improves out-of-distribution generalization in histopathology",
+"url": "https://conferences.miccai.org/2022/papers/503-Paper0733.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.09769v3.pdf",
+"id": "MICCAI2022-00502",
+"arxiv": "2206.09769"
+},
+{
+"title": "TGANet: Text-guided attention for improved polyp segmentation",
+"url": "https://conferences.miccai.org/2022/papers/504-Paper2524.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.04280v1.pdf",
+"id": "MICCAI2022-00503",
+"arxiv": "2205.04280"
+},
+{
+"title": "The (de)biasing effect of GAN-based augmentation methods on skin lesion images",
+"url": "https://conferences.miccai.org/2022/papers/505-Paper2266.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.15182v1.pdf",
+"id": "MICCAI2022-00504",
+"arxiv": "2206.15182"
+},
+{
+"title": "The Dice loss in the context of missing or empty labels: introducing Φ and ϵ",
+"url": "https://conferences.miccai.org/2022/papers/506-Paper2284.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.09521v2.pdf",
+"id": "MICCAI2022-00505",
+"arxiv": "2207.09521"
+},
+{
+"title": "The Intrinsic Manifolds of Radiological Images and their Role in Deep Learning",
+"url": "https://conferences.miccai.org/2022/papers/507-Paper1636.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.02797v1.pdf",
+"id": "MICCAI2022-00506",
+"arxiv": "2207.02797"
+},
+{
+"title": "The Semi-constrained Network-Based Statistic (scNBS): integrating local and global information for brain network inference",
+"url": "https://conferences.miccai.org/2022/papers/508-Paper2523.html",
+"pdf": null,
+"id": "MICCAI2022-00507"
+},
+{
+"title": "Thoracic Lymph Node Segmentation in CT imaging via Lymph Node Station Stratification and Size Encoding",
+"url": "https://conferences.miccai.org/2022/papers/509-Paper0158.html",
+"pdf": null,
+"id": "MICCAI2022-00508"
+},
+{
+"title": "TINC: Temporally Informed Non-Contrastive Learning for Disease Progression Modeling in Retinal OCT Volumes",
+"url": "https://conferences.miccai.org/2022/papers/510-Paper1449.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.15282v1.pdf",
+"id": "MICCAI2022-00509",
+"arxiv": "2206.15282"
+},
+{
+"title": "TMSS: An End-to-End Transformer-based Multimodal Network for Segmentation and Survival Prediction",
+"url": "https://conferences.miccai.org/2022/papers/511-Paper2727.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.05036v1.pdf",
+"id": "MICCAI2022-00510",
+"arxiv": "2209.05036"
+},
+{
+"title": "Toward Clinically Assisted Colorectal Polyp Recognition via Structured Cross-modal Representation Consistency",
+"url": "https://conferences.miccai.org/2022/papers/512-Paper2295.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.11826v2.pdf",
+"id": "MICCAI2022-00511",
+"arxiv": "2206.11826"
+},
+{
+"title": "Towards Confident Detection of Prostate Cancer using High Resolution Micro-ultrasound",
+"url": "https://conferences.miccai.org/2022/papers/513-Paper2769.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.10485v1.pdf",
+"id": "MICCAI2022-00512",
+"arxiv": "2207.10485"
+},
+{
+"title": "Towards Holistic Surgical Scene Understanding",
+"url": "https://conferences.miccai.org/2022/papers/514-Paper1162.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2212/2212.04582v4.pdf",
+"id": "MICCAI2022-00513",
+"arxiv": "2212.04582"
+},
+{
+"title": "Towards performant and reliable undersampled MR reconstruction via diffusion model sampling",
+"url": "https://conferences.miccai.org/2022/papers/515-Paper1782.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.04292v2.pdf",
+"id": "MICCAI2022-00514",
+"arxiv": "2203.04292"
+},
+{
+"title": "Towards Unsupervised Ultrasound Video Clinical Quality Assessment with Multi-Modality Data",
+"url": "https://conferences.miccai.org/2022/papers/516-Paper0313.html",
+"pdf": null,
+"id": "MICCAI2022-00515"
+},
+{
+"title": "Tracking by weakly-supervised learning and graph optimization for whole-embryo C. elegans lineages",
+"url": "https://conferences.miccai.org/2022/papers/517-Paper0500.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.11467v1.pdf",
+"id": "MICCAI2022-00516",
+"arxiv": "2208.11467"
+},
+{
+"title": "TractoFormer: A Novel Fiber-level Whole Brain Tractography Analysis Framework Using Spectral Embedding and Vision Transformers",
+"url": "https://conferences.miccai.org/2022/papers/518-Paper2282.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.02327v3.pdf",
+"id": "MICCAI2022-00517",
+"arxiv": "2207.02327"
+},
+{
+"title": "TransEM: Residual Swin-Transformer based regularized PET image reconstruction",
+"url": "https://conferences.miccai.org/2022/papers/519-Paper1253.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.04204v2.pdf",
+"id": "MICCAI2022-00518",
+"arxiv": "2205.04204"
+},
+{
+"title": "Transformer based feature fusion for left ventricle segmentation in 4D flow MRI",
+"url": "https://conferences.miccai.org/2022/papers/520-Paper1473.html",
+"pdf": null,
+"id": "MICCAI2022-00519"
+},
+{
+"title": "Transformer based multiple instance learning for weakly supervised histopathology image segmentation",
+"url": "https://conferences.miccai.org/2022/papers/521-Paper0965.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.08878v1.pdf",
+"id": "MICCAI2022-00520",
+"arxiv": "2205.08878"
+},
+{
+"title": "Transformer Based Multi-task Deep Learning with Intravoxel Incoherent Motion Model Fitting for Microvascular Invasion Prediction of Hepatocellular Carcinoma",
+"url": "https://conferences.miccai.org/2022/papers/522-Paper1805.html",
+"pdf": null,
+"id": "MICCAI2022-00521"
+},
+{
+"title": "Transformer Based Multi-View Network for Mammographic Image Classification",
+"url": "https://conferences.miccai.org/2022/papers/523-Paper1238.html",
+"pdf": null,
+"id": "MICCAI2022-00522"
+},
+{
+"title": "Transformer Lesion Tracker",
+"url": "https://conferences.miccai.org/2022/papers/524-Paper0423.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.06252v1.pdf",
+"id": "MICCAI2022-00523",
+"arxiv": "2206.06252"
+},
+{
+"title": "Transforming the Interactive Segmentation for Medical Imaging",
+"url": "https://conferences.miccai.org/2022/papers/525-Paper1461.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.09592v2.pdf",
+"id": "MICCAI2022-00524",
+"arxiv": "2208.09592"
+},
+{
+"title": "TransFusion: Multi-view Divergent Fusion for Medical Image Segmentation with Transformers",
+"url": "https://conferences.miccai.org/2022/papers/526-Paper1860.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.10726v4.pdf",
+"id": "MICCAI2022-00525",
+"arxiv": "2203.10726"
+},
+{
+"title": "TranSQ: Transformer-based Semantic Query for Medical Report Generation",
+"url": "https://conferences.miccai.org/2022/papers/527-Paper0417.html",
+"pdf": null,
+"id": "MICCAI2022-00526"
+},
+{
+"title": "Trichomonas Vaginalis Segmentation in Microscope Images",
+"url": "https://conferences.miccai.org/2022/papers/528-Paper0837.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00973v1.pdf",
+"id": "MICCAI2022-00527",
+"arxiv": "2207.00973"
+},
+{
+"title": "UASSR:Unsupervised Arbitrary Scale Super-resolution Reconstruction of Single Anisotropic 3D images via Disentangled Representation Learning?",
+"url": "https://conferences.miccai.org/2022/papers/529-Paper0983.html",
+"pdf": null,
+"id": "MICCAI2022-00528"
+},
+{
+"title": "ULTRA: Uncertainty-aware Label Distribution Learning for Breast Tumor Cellularity Assessment",
+"url": "https://conferences.miccai.org/2022/papers/530-Paper0805.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.06623v1.pdf",
+"id": "MICCAI2022-00529",
+"arxiv": "2206.06623"
+},
+{
+"title": "Uncertainty Aware Sampling Framework of Weak-Label Learning for Histology Image Classification",
+"url": "https://conferences.miccai.org/2022/papers/531-Paper2324.html",
+"pdf": null,
+"id": "MICCAI2022-00530"
+},
+{
+"title": "Uncertainty-aware Cascade Network for Ultrasound Image Segmentation with Ambiguous Boundary",
+"url": "https://conferences.miccai.org/2022/papers/532-Paper1024.html",
+"pdf": null,
+"id": "MICCAI2022-00531"
+},
+{
+"title": "Uncertainty-Guided Lung Nodule Segmentation with Feature-Aware Attention",
+"url": "https://conferences.miccai.org/2022/papers/533-Paper0136.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2110/2110.12372v4.pdf",
+"id": "MICCAI2022-00532",
+"arxiv": "2110.12372"
+},
+{
+"title": "Undersampled MRI Reconstruction with Side Information-Guided Normalisation",
+"url": "https://conferences.miccai.org/2022/papers/534-Paper0010.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.03196v1.pdf",
+"id": "MICCAI2022-00533",
+"arxiv": "2203.03196"
+},
+{
+"title": "UNeXt: MLP-based Rapid Medical Image Segmentation Network",
+"url": "https://conferences.miccai.org/2022/papers/535-Paper0077.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.04967v1.pdf",
+"id": "MICCAI2022-00534",
+"arxiv": "2203.04967"
+},
+{
+"title": "Uni4Eye: Unified 2D and 3D Self-supervised Pre-training via Masked Image Modeling Transformer for Ophthalmic Image Classification",
+"url": "https://conferences.miccai.org/2022/papers/536-Paper1888.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.04614v2.pdf",
+"id": "MICCAI2022-00535",
+"arxiv": "2203.04614"
+},
+{
+"title": "Unified Embeddings of Structural and Functional Connectome via a Function-Constrained Structural Graph Variational Auto-Encoder",
+"url": "https://conferences.miccai.org/2022/papers/537-Paper2587.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.02328v1.pdf",
+"id": "MICCAI2022-00536",
+"arxiv": "2207.02328"
+},
+{
+"title": "Unsupervised Contrastive Learning of Image Representations from Ultrasound Videos with Hard Negative Mining",
+"url": "https://conferences.miccai.org/2022/papers/538-Paper1638.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.13148v1.pdf",
+"id": "MICCAI2022-00537",
+"arxiv": "2207.13148"
+},
+{
+"title": "Unsupervised Cross-Disease Domain Adaptation by Lesion Scale Matching",
+"url": "https://conferences.miccai.org/2022/papers/539-Paper0316.html",
+"pdf": null,
+"id": "MICCAI2022-00538"
+},
+{
+"title": "Unsupervised Cross-Domain Feature Extraction for Single Blood Cell Image Classification",
+"url": "https://conferences.miccai.org/2022/papers/540-Paper2464.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00501v1.pdf",
+"id": "MICCAI2022-00539",
+"arxiv": "2207.00501"
+},
+{
+"title": "Unsupervised Deep Non-Rigid Alignment by Low-Rank Loss and Multi-Input Attention",
+"url": "https://conferences.miccai.org/2022/papers/541-Paper0421.html",
+"pdf": null,
+"id": "MICCAI2022-00540"
+},
+{
+"title": "Unsupervised Deformable Image Registration with Absent Correspondences in Pre-operative and Post-Recurrence Brain Tumor MRI Scans",
+"url": "https://conferences.miccai.org/2022/papers/542-Paper0045.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.03900v1.pdf",
+"id": "MICCAI2022-00541",
+"arxiv": "2206.03900"
+},
+{
+"title": "Unsupervised Domain Adaptation with Contrastive Learning for OCT Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/543-Paper2562.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2203/2203.03664v2.pdf",
+"id": "MICCAI2022-00542",
+"arxiv": "2203.03664"
+},
+{
+"title": "Unsupervised Domain Adaptive Fundus Image Segmentation with Category-level Regularization",
+"url": "https://conferences.miccai.org/2022/papers/544-Paper0139.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.03684v1.pdf",
+"id": "MICCAI2022-00543",
+"arxiv": "2207.03684"
+},
+{
+"title": "Unsupervised Lesion-Aware Transfer Learning for Diabetic Retinopathy Grading in Ultra-Wide-Field Fundus Photography",
+"url": "https://conferences.miccai.org/2022/papers/545-Paper0928.html",
+"pdf": null,
+"id": "MICCAI2022-00544"
+},
+{
+"title": "Unsupervised Nuclei Segmentation using Spatial Organization Priors",
+"url": "https://conferences.miccai.org/2022/papers/546-Paper2097.html",
+"pdf": null,
+"id": "MICCAI2022-00545"
+},
+{
+"title": "Unsupervised Representation Learning of Cingulate Cortical Folding Patterns",
+"url": "https://conferences.miccai.org/2022/papers/547-Paper2242.html",
+"pdf": null,
+"id": "MICCAI2022-00546"
+},
+{
+"title": "Usable Region Estimate for Assessing Practical Usability of Medical Image Segmentation Models",
+"url": "https://conferences.miccai.org/2022/papers/548-Paper0547.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00156v1.pdf",
+"id": "MICCAI2022-00547",
+"arxiv": "2207.00156"
+},
+{
+"title": "USG-Net: Deep Learning-based Ultrasound Scanning-Guide for an Orthopedic Sonographer",
+"url": "https://conferences.miccai.org/2022/papers/549-Paper0871.html",
+"pdf": null,
+"id": "MICCAI2022-00548"
+},
+{
+"title": "Using Guided Self-Attention with Local Information for Polyp Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/550-Paper0962.html",
+"pdf": null,
+"id": "MICCAI2022-00549"
+},
+{
+"title": "USPoint: Self-Supervised Interest Point Detection and Description for Ultrasound-Probe Motion Estimation during Fine-Adjustment Standard Fetal Plane Finding",
+"url": "https://conferences.miccai.org/2022/papers/551-Paper1714.html",
+"pdf": null,
+"id": "MICCAI2022-00550"
+},
+{
+"title": "Vector Quantisation for Robust Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/552-Paper1036.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.01919v1.pdf",
+"id": "MICCAI2022-00551",
+"arxiv": "2207.01919"
+},
+{
+"title": "Video-based Surgical Skills Assessment using Long term Tool Tracking",
+"url": "https://conferences.miccai.org/2022/papers/553-Paper2513.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.02247v1.pdf",
+"id": "MICCAI2022-00552",
+"arxiv": "2207.02247"
+},
+{
+"title": "Vision-Language Contrastive Learning Approach to Robust Automatic Placenta Analysis Using Photographic Images",
+"url": "https://conferences.miccai.org/2022/papers/554-Paper2365.html",
+"pdf": null,
+"id": "MICCAI2022-00553"
+},
+{
+"title": "Visual deep learning-based explanation for neuritic plaques segmentation in Alzheimer’s Disease using weakly annotated whole slide histopathological images",
+"url": "https://conferences.miccai.org/2022/papers/555-Paper2116.html",
+"pdf": null,
+"id": "MICCAI2022-00554"
+},
+{
+"title": "Visual explanations for the detection of diabetic retinopathy from retinal fundus images",
+"url": "https://conferences.miccai.org/2022/papers/556-Paper0718.html",
+"pdf": null,
+"id": "MICCAI2022-00555"
+},
+{
+"title": "vMFNet: Compositionality Meets Domain-generalised Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/557-Paper0634.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.14538v1.pdf",
+"id": "MICCAI2022-00556",
+"arxiv": "2206.14538"
+},
+{
+"title": "Vol2Flow: Segment 3D Volumes using a Sequence of Registration Flows",
+"url": "https://conferences.miccai.org/2022/papers/558-Paper0897.html",
+"pdf": null,
+"id": "MICCAI2022-00557"
+},
+{
+"title": "Warm Start Active Learning with Proxy Labels & Selection via Semi-Supervised Fine-Tuning",
+"url": "https://conferences.miccai.org/2022/papers/559-Paper1748.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2209/2209.06285v1.pdf",
+"id": "MICCAI2022-00558",
+"arxiv": "2209.06285"
+},
+{
+"title": "WavTrans: Synergizing Wavelet and Cross-Attention Transformer for Multi-Contrast MRI Super-resolution",
+"url": "https://conferences.miccai.org/2022/papers/560-Paper1064.html",
+"pdf": null,
+"id": "MICCAI2022-00559"
+},
+{
+"title": "Weakly Supervised MR-TRUS Image Synthesis for Brachytherapy of Prostate Cancer",
+"url": "https://conferences.miccai.org/2022/papers/561-Paper1100.html",
+"pdf": null,
+"id": "MICCAI2022-00560"
+},
+{
+"title": "Weakly Supervised Online Action Detection for Infant General Movements",
+"url": "https://conferences.miccai.org/2022/papers/562-Paper0890.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2208/2208.03648v1.pdf",
+"id": "MICCAI2022-00561",
+"arxiv": "2208.03648"
+},
+{
+"title": "Weakly Supervised Segmentation by Tensor Graph Learning for Whole Slide Images",
+"url": "https://conferences.miccai.org/2022/papers/563-Paper1515.html",
+"pdf": null,
+"id": "MICCAI2022-00562"
+},
+{
+"title": "Weakly Supervised Volumetric Image Segmentation with Deformed Templates",
+"url": "https://conferences.miccai.org/2022/papers/564-Paper1599.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2106/2106.03987v3.pdf",
+"id": "MICCAI2022-00563",
+"arxiv": "2106.03987"
+},
+{
+"title": "Weakly-supervised Biomechanically-constrained CT/MRI Registration of the Spine",
+"url": "https://conferences.miccai.org/2022/papers/565-Paper0507.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2205/2205.07568v1.pdf",
+"id": "MICCAI2022-00564",
+"arxiv": "2205.07568"
+},
+{
+"title": "Weakly-supervised High-fidelity Ultrasound Video Synthesis with Feature Decoupling",
+"url": "https://conferences.miccai.org/2022/papers/566-Paper1283.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.00474v1.pdf",
+"id": "MICCAI2022-00565",
+"arxiv": "2207.00474"
+},
+{
+"title": "Weighted Concordance Index Loss-based Multimodal Survival Modeling for Radiation Encephalopathy Assessment in Nasopharyngeal Carcinoma Radiotherapy",
+"url": "https://conferences.miccai.org/2022/papers/567-Paper0130.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.11458v1.pdf",
+"id": "MICCAI2022-00566",
+"arxiv": "2206.11458"
+},
+{
+"title": "What can we learn about a generated image corrupting its latent representation?",
+"url": "https://conferences.miccai.org/2022/papers/568-Paper1328.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2210/2210.06257v1.pdf",
+"id": "MICCAI2022-00567",
+"arxiv": "2210.06257"
+},
+{
+"title": "What Makes for Automatic Reconstruction of Pulmonary Segments",
+"url": "https://conferences.miccai.org/2022/papers/569-Paper0115.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.03078v3.pdf",
+"id": "MICCAI2022-00568",
+"arxiv": "2207.03078"
+},
+{
+"title": "White Matter Tracts are Point Clouds: Neuropsychological Score Prediction and Critical Region Localization via Geometric Deep Learning",
+"url": "https://conferences.miccai.org/2022/papers/570-Paper2080.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2207/2207.02402v1.pdf",
+"id": "MICCAI2022-00569",
+"arxiv": "2207.02402"
+},
+{
+"title": "Whole Slide Cervical Cancer Screening Using Graph Attention Network and Supervised Contrastive Learning",
+"url": "https://conferences.miccai.org/2022/papers/571-Paper1180.html",
+"pdf": null,
+"id": "MICCAI2022-00570"
+},
+{
+"title": "Why patient data cannot be easily forgotten?",
+"url": "https://conferences.miccai.org/2022/papers/572-Paper0898.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.14541v1.pdf",
+"id": "MICCAI2022-00571",
+"arxiv": "2206.14541"
+},
+{
+"title": "XMorpher: Full Transformer for Deformable Medical Image Registration via Cross Attention",
+"url": "https://conferences.miccai.org/2022/papers/573-Paper0475.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2206/2206.07349v1.pdf",
+"id": "MICCAI2022-00572",
+"arxiv": "2206.07349"
+},
+{
+"title": "Y-Net: A Spatiospectral Dual-Encoder Network for Medical Image Segmentation",
+"url": "https://conferences.miccai.org/2022/papers/574-Paper1063.html",
+"pdf": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/2204/2204.07613v2.pdf",
+"id": "MICCAI2022-00573",
+"arxiv": "2204.07613"
+}
+]

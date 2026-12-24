@@ -1,0 +1,1122 @@
+[
+{
+"title": "Limits of Approximating the Median Treatment Effect",
+"pdf": "https://proceedings.mlr.press/v247/addanki24a/addanki24a.pdf",
+"url": "https://proceedings.mlr.press/v247/addanki24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00001"
+},
+{
+"title": "Majority-of-Three: The Simplest Optimal Learner?",
+"pdf": "https://proceedings.mlr.press/v247/aden-ali24a/aden-ali24a.pdf",
+"url": "https://proceedings.mlr.press/v247/aden-ali24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00002"
+},
+{
+"title": "Metalearning with Very Few Samples Per Task",
+"pdf": "https://proceedings.mlr.press/v247/aliakbarpour24a/aliakbarpour24a.pdf",
+"url": "https://proceedings.mlr.press/v247/aliakbarpour24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00003"
+},
+{
+"title": "A Unified Characterization of Private Learnability via Graph Theory",
+"pdf": "https://proceedings.mlr.press/v247/alon24a/alon24a.pdf",
+"url": "https://proceedings.mlr.press/v247/alon24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00004"
+},
+{
+"title": "Mitigating Covariate Shift in Misspecified Regression with Applications to Reinforcement Learning",
+"pdf": "https://proceedings.mlr.press/v247/amortila24a/amortila24a.pdf",
+"url": "https://proceedings.mlr.press/v247/amortila24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00005"
+},
+{
+"title": "Fast parallel sampling under isoperimetry",
+"pdf": "https://proceedings.mlr.press/v247/anari24a/anari24a.pdf",
+"url": "https://proceedings.mlr.press/v247/anari24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00006"
+},
+{
+"title": "Two fundamental limits for uncertainty quantification in predictive inference",
+"pdf": "https://proceedings.mlr.press/v247/areces24a/areces24a.pdf",
+"url": "https://proceedings.mlr.press/v247/areces24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00007"
+},
+{
+"title": "Mode Estimation with Partial Feedback",
+"pdf": "https://proceedings.mlr.press/v247/arnal24a/arnal24a.pdf",
+"url": "https://proceedings.mlr.press/v247/arnal24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00008"
+},
+{
+"title": "Universally Instance-Optimal Mechanisms for Private Statistical Estimation",
+"pdf": "https://proceedings.mlr.press/v247/asi24a/asi24a.pdf",
+"url": "https://proceedings.mlr.press/v247/asi24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00009"
+},
+{
+"title": "Regularization and Optimal Multiclass Learning",
+"pdf": "https://proceedings.mlr.press/v247/asilis24a/asilis24a.pdf",
+"url": "https://proceedings.mlr.press/v247/asilis24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00010"
+},
+{
+"title": "The Best Arm Evades: Near-optimal Multi-pass Streaming Lower Bounds for Pure Exploration in Multi-armed Bandits",
+"pdf": "https://proceedings.mlr.press/v247/assadi24a/assadi24a.pdf",
+"url": "https://proceedings.mlr.press/v247/assadi24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00011"
+},
+{
+"title": "Universal Rates for Regression: Separations between Cut-Off and Absolute Loss",
+"pdf": "https://proceedings.mlr.press/v247/attias24a/attias24a.pdf",
+"url": "https://proceedings.mlr.press/v247/attias24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00012"
+},
+{
+"title": "Learning Neural Networks with Sparse Activations",
+"pdf": "https://proceedings.mlr.press/v247/awasthi24a/awasthi24a.pdf",
+"url": "https://proceedings.mlr.press/v247/awasthi24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00013"
+},
+{
+"title": "The SMART approach to instance-optimal online learning",
+"pdf": "https://proceedings.mlr.press/v247/banerjee24a/banerjee24a.pdf",
+"url": "https://proceedings.mlr.press/v247/banerjee24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00014"
+},
+{
+"title": "Detection of $L_∞$ Geometry in Random Geometric Graphs: Suboptimality of Triangles and Cluster Expansion",
+"pdf": "https://proceedings.mlr.press/v247/bangachev24a/bangachev24a.pdf",
+"url": "https://proceedings.mlr.press/v247/bangachev24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00015"
+},
+{
+"title": "Metric Clustering and MST with Strong and Weak Distance Oracles",
+"pdf": "https://proceedings.mlr.press/v247/bateni24a/bateni24a.pdf",
+"url": "https://proceedings.mlr.press/v247/bateni24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00016"
+},
+{
+"title": "Correlated Binomial Process",
+"pdf": "https://proceedings.mlr.press/v247/blanchard24a/blanchard24a.pdf",
+"url": "https://proceedings.mlr.press/v247/blanchard24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00017"
+},
+{
+"title": "On the Performance of Empirical Risk Minimization with Smoothed Data",
+"pdf": "https://proceedings.mlr.press/v247/block24a/block24a.pdf",
+"url": "https://proceedings.mlr.press/v247/block24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00018"
+},
+{
+"title": "Errors are Robustly Tamed in Cumulative Knowledge Processes",
+"pdf": "https://proceedings.mlr.press/v247/brandenberger24a/brandenberger24a.pdf",
+"url": "https://proceedings.mlr.press/v247/brandenberger24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00019"
+},
+{
+"title": "Thresholds for Reconstruction of Random Hypergraphs From Graph Projections",
+"pdf": "https://proceedings.mlr.press/v247/bresler24a/bresler24a.pdf",
+"url": "https://proceedings.mlr.press/v247/bresler24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00020"
+},
+{
+"title": "A Theory of Interpretable Approximations",
+"pdf": "https://proceedings.mlr.press/v247/bressan24a/bressan24a.pdf",
+"url": "https://proceedings.mlr.press/v247/bressan24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00021"
+},
+{
+"title": "Efficient Algorithms for Learning Monophonic Halfspaces in Graphs",
+"pdf": "https://proceedings.mlr.press/v247/bressan24b/bressan24b.pdf",
+"url": "https://proceedings.mlr.press/v247/bressan24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00022"
+},
+{
+"title": "Online Stackelberg Optimization via Nonlinear Control",
+"pdf": "https://proceedings.mlr.press/v247/brown24a/brown24a.pdf",
+"url": "https://proceedings.mlr.press/v247/brown24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00023"
+},
+{
+"title": "Insufficient Statistics Perturbation: Stable Estimators for Private Least Squares Extended Abstract",
+"pdf": "https://proceedings.mlr.press/v247/brown24b/brown24b.pdf",
+"url": "https://proceedings.mlr.press/v247/brown24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00024"
+},
+{
+"title": "Computational-Statistical Gaps for Improper Learning in Sparse Linear Regression",
+"pdf": "https://proceedings.mlr.press/v247/buhai24a/buhai24a.pdf",
+"url": "https://proceedings.mlr.press/v247/buhai24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00025"
+},
+{
+"title": "The Price of Adaptivity in Stochastic Convex Optimization",
+"pdf": "https://proceedings.mlr.press/v247/carmon24a/carmon24a.pdf",
+"url": "https://proceedings.mlr.press/v247/carmon24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00026"
+},
+{
+"title": "Information-theoretic generalization bounds for learning from quantum data",
+"pdf": "https://proceedings.mlr.press/v247/caro24a/caro24a.pdf",
+"url": "https://proceedings.mlr.press/v247/caro24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00027"
+},
+{
+"title": "Non-Clashing Teaching Maps for Balls in Graphs",
+"pdf": "https://proceedings.mlr.press/v247/chalopin24a/chalopin24a.pdf",
+"url": "https://proceedings.mlr.press/v247/chalopin24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00028"
+},
+{
+"title": "Smoothed Analysis for Learning Concepts with Low Intrinsic Dimension",
+"pdf": "https://proceedings.mlr.press/v247/chandrasekaran24a/chandrasekaran24a.pdf",
+"url": "https://proceedings.mlr.press/v247/chandrasekaran24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00029"
+},
+{
+"title": "Dual VC Dimension Obstructs Sample Compression by Embeddings",
+"pdf": "https://proceedings.mlr.press/v247/chase24a/chase24a.pdf",
+"url": "https://proceedings.mlr.press/v247/chase24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00030"
+},
+{
+"title": "On Finding Small Hyper-Gradients in Bilevel Optimization: Hardness Results and Improved Analysis",
+"pdf": "https://proceedings.mlr.press/v247/chen24a/chen24a.pdf",
+"url": "https://proceedings.mlr.press/v247/chen24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00031"
+},
+{
+"title": "A faster and simpler algorithm for learning shallow networks",
+"pdf": "https://proceedings.mlr.press/v247/chen24b/chen24b.pdf",
+"url": "https://proceedings.mlr.press/v247/chen24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00032"
+},
+{
+"title": "Near-Optimal Learning and Planning in Separated Latent MDPs",
+"pdf": "https://proceedings.mlr.press/v247/chen24c/chen24c.pdf",
+"url": "https://proceedings.mlr.press/v247/chen24c.html",
+"sub": "Original Papers",
+"id": "COLT2024-00033"
+},
+{
+"title": "Scale-free Adversarial Reinforcement Learning",
+"pdf": "https://proceedings.mlr.press/v247/chen24d/chen24d.pdf",
+"url": "https://proceedings.mlr.press/v247/chen24d.html",
+"sub": "Original Papers",
+"id": "COLT2024-00034"
+},
+{
+"title": "The power of an adversary in Glauber dynamics",
+"pdf": "https://proceedings.mlr.press/v247/chin24a/chin24a.pdf",
+"url": "https://proceedings.mlr.press/v247/chin24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00035"
+},
+{
+"title": "Undetectable Watermarks for Language Models",
+"pdf": "https://proceedings.mlr.press/v247/christ24a/christ24a.pdf",
+"url": "https://proceedings.mlr.press/v247/christ24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00036"
+},
+{
+"title": "Risk-Sensitive Online Algorithms (Extended Abstract)",
+"pdf": "https://proceedings.mlr.press/v247/christianson24a/christianson24a.pdf",
+"url": "https://proceedings.mlr.press/v247/christianson24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00037"
+},
+{
+"title": "Statistical curriculum learning: An elimination algorithm achieving an oracle risk",
+"pdf": "https://proceedings.mlr.press/v247/cohen24a/cohen24a.pdf",
+"url": "https://proceedings.mlr.press/v247/cohen24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00038"
+},
+{
+"title": "Lower Bounds for Differential Privacy Under Continual Observation and Online Threshold Queries",
+"pdf": "https://proceedings.mlr.press/v247/cohen24b/cohen24b.pdf",
+"url": "https://proceedings.mlr.press/v247/cohen24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00039"
+},
+{
+"title": "Learnability Gaps of Strategic Classification",
+"pdf": "https://proceedings.mlr.press/v247/cohen24c/cohen24c.pdf",
+"url": "https://proceedings.mlr.press/v247/cohen24c.html",
+"sub": "Original Papers",
+"id": "COLT2024-00040"
+},
+{
+"title": "Refined Sample Complexity for Markov Games with Independent Linear Function Approximation (Extended Abstract)",
+"pdf": "https://proceedings.mlr.press/v247/dai24a/dai24a.pdf",
+"url": "https://proceedings.mlr.press/v247/dai24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00041"
+},
+{
+"title": "Computational-Statistical Gaps in Gaussian Single-Index Models (Extended Abstract)",
+"pdf": "https://proceedings.mlr.press/v247/damian24a/damian24a.pdf",
+"url": "https://proceedings.mlr.press/v247/damian24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00042"
+},
+{
+"title": "Is Efficient PAC Learning Possible with an Oracle That Responds \"Yes\" or \"No\"?",
+"pdf": "https://proceedings.mlr.press/v247/daskalakis24a/daskalakis24a.pdf",
+"url": "https://proceedings.mlr.press/v247/daskalakis24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00043"
+},
+{
+"title": "Testable Learning of General Halfspaces with Adversarial Label Noise",
+"pdf": "https://proceedings.mlr.press/v247/diakonikolas24a/diakonikolas24a.pdf",
+"url": "https://proceedings.mlr.press/v247/diakonikolas24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00044"
+},
+{
+"title": "Statistical Query Lower Bounds for Learning Truncated Gaussians",
+"pdf": "https://proceedings.mlr.press/v247/diakonikolas24b/diakonikolas24b.pdf",
+"url": "https://proceedings.mlr.press/v247/diakonikolas24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00045"
+},
+{
+"title": "Efficiently Learning One-Hidden-Layer ReLU Networks via SchurPolynomials",
+"pdf": "https://proceedings.mlr.press/v247/diakonikolas24c/diakonikolas24c.pdf",
+"url": "https://proceedings.mlr.press/v247/diakonikolas24c.html",
+"sub": "Original Papers",
+"id": "COLT2024-00046"
+},
+{
+"title": "On the Growth of Mistakes in Differentially Private Online Learning: A Lower Bound Perspective",
+"pdf": "https://proceedings.mlr.press/v247/dmitriev24a/dmitriev24a.pdf",
+"url": "https://proceedings.mlr.press/v247/dmitriev24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00047"
+},
+{
+"title": "Physics-informed machine learning as a kernel method",
+"pdf": "https://proceedings.mlr.press/v247/doumeche24a/doumeche24a.pdf",
+"url": "https://proceedings.mlr.press/v247/doumeche24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00048"
+},
+{
+"title": "Universal Lower Bounds and Optimal Rates: Achieving Minimax Clustering Error in Sub-Exponential Mixture Models",
+"pdf": "https://proceedings.mlr.press/v247/dreveton24a/dreveton24a.pdf",
+"url": "https://proceedings.mlr.press/v247/dreveton24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00049"
+},
+{
+"title": "An information-theoretic lower bound in time-uniform estimation",
+"pdf": "https://proceedings.mlr.press/v247/duchi24a/duchi24a.pdf",
+"url": "https://proceedings.mlr.press/v247/duchi24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00050"
+},
+{
+"title": "On sampling diluted Spin-Glasses using Glauber Dynamics",
+"pdf": "https://proceedings.mlr.press/v247/efthymiou24a/efthymiou24a.pdf",
+"url": "https://proceedings.mlr.press/v247/efthymiou24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00051"
+},
+{
+"title": "Minimax Linear Regression under the Quantile Risk",
+"pdf": "https://proceedings.mlr.press/v247/el-hanchi24a/el-hanchi24a.pdf",
+"url": "https://proceedings.mlr.press/v247/el-hanchi24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00052"
+},
+{
+"title": "The Real Price of Bandit Information in Multiclass Classification",
+"pdf": "https://proceedings.mlr.press/v247/erez24a/erez24a.pdf",
+"url": "https://proceedings.mlr.press/v247/erez24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00053"
+},
+{
+"title": "Topological Expressivity of ReLU Neural Networks",
+"pdf": "https://proceedings.mlr.press/v247/ergen24a/ergen24a.pdf",
+"url": "https://proceedings.mlr.press/v247/ergen24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00054"
+},
+{
+"title": "Contraction of Markovian Operators in Orlicz Spaces and Error Bounds for Markov Chain Monte Carlo (Extended Abstract)",
+"pdf": "https://proceedings.mlr.press/v247/esposito24a/esposito24a.pdf",
+"url": "https://proceedings.mlr.press/v247/esposito24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00055"
+},
+{
+"title": "Computation-information gap in high-dimensional clustering",
+"pdf": "https://proceedings.mlr.press/v247/even24a/even24a.pdf",
+"url": "https://proceedings.mlr.press/v247/even24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00056"
+},
+{
+"title": "Online Newton Method for Bandit Convex Optimisation Extended Abstract",
+"pdf": "https://proceedings.mlr.press/v247/fokkema24a/fokkema24a.pdf",
+"url": "https://proceedings.mlr.press/v247/fokkema24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00057"
+},
+{
+"title": "Agnostic Active Learning of Single Index Models with Linear Sample Complexity",
+"pdf": "https://proceedings.mlr.press/v247/gajjar24a/gajjar24a.pdf",
+"url": "https://proceedings.mlr.press/v247/gajjar24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00058"
+},
+{
+"title": "Safe Linear Bandits over Unknown Polytopes",
+"pdf": "https://proceedings.mlr.press/v247/gangrade24a/gangrade24a.pdf",
+"url": "https://proceedings.mlr.press/v247/gangrade24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00059"
+},
+{
+"title": "Sampling Polytopes with Riemannian HMC: Faster Mixing via the Lewis Weights Barrier",
+"pdf": "https://proceedings.mlr.press/v247/gatmiry24a/gatmiry24a.pdf",
+"url": "https://proceedings.mlr.press/v247/gatmiry24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00060"
+},
+{
+"title": "(ε, u)-Adaptive Regret Minimization in Heavy-Tailed Bandits",
+"pdf": "https://proceedings.mlr.press/v247/genalti24a/genalti24a.pdf",
+"url": "https://proceedings.mlr.press/v247/genalti24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00061"
+},
+{
+"title": "On Convex Optimization with Semi-Sensitive Features",
+"pdf": "https://proceedings.mlr.press/v247/ghazi24a/ghazi24a.pdf",
+"url": "https://proceedings.mlr.press/v247/ghazi24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00062"
+},
+{
+"title": "Linear Bellman Completeness Suffices for Efficient Online Reinforcement Learning with Few Actions",
+"pdf": "https://proceedings.mlr.press/v247/golowich24a/golowich24a.pdf",
+"url": "https://proceedings.mlr.press/v247/golowich24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00063"
+},
+{
+"title": "Mirror Descent Algorithms with Nearly Dimension-Independent Rates for Differentially-Private Stochastic Saddle-Point Problems extended abstract",
+"pdf": "https://proceedings.mlr.press/v247/gonzalez24a/gonzalez24a.pdf",
+"url": "https://proceedings.mlr.press/v247/gonzalez24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00064"
+},
+{
+"title": "On Computationally Efficient Multi-Class Calibration",
+"pdf": "https://proceedings.mlr.press/v247/gopalan24a/gopalan24a.pdf",
+"url": "https://proceedings.mlr.press/v247/gopalan24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00065"
+},
+{
+"title": "Omnipredictors for regression and the approximate rank of convex functions",
+"pdf": "https://proceedings.mlr.press/v247/gopalan24b/gopalan24b.pdf",
+"url": "https://proceedings.mlr.press/v247/gopalan24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00066"
+},
+{
+"title": "Identification of mixtures of discrete product distributions in near-optimal sample and time complexity",
+"pdf": "https://proceedings.mlr.press/v247/gordon24a/gordon24a.pdf",
+"url": "https://proceedings.mlr.press/v247/gordon24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00067"
+},
+{
+"title": "On the Computability of Robust PAC Learning",
+"pdf": "https://proceedings.mlr.press/v247/gourdeau24a/gourdeau24a.pdf",
+"url": "https://proceedings.mlr.press/v247/gourdeau24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00068"
+},
+{
+"title": "Principal eigenstate classical shadows",
+"pdf": "https://proceedings.mlr.press/v247/grier24a/grier24a.pdf",
+"url": "https://proceedings.mlr.press/v247/grier24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00069"
+},
+{
+"title": "Community detection in the hypergraph stochastic block model and reconstruction on hypertrees",
+"pdf": "https://proceedings.mlr.press/v247/gu24a/gu24a.pdf",
+"url": "https://proceedings.mlr.press/v247/gu24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00070"
+},
+{
+"title": "Stochastic Constrained Contextual Bandits via Lyapunov Optimization Based Estimation to Decision Framework",
+"pdf": "https://proceedings.mlr.press/v247/guo24a/guo24a.pdf",
+"url": "https://proceedings.mlr.press/v247/guo24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00071"
+},
+{
+"title": "Beyond Catoni: Sharper Rates for Heavy-Tailed and Robust Mean Estimation",
+"pdf": "https://proceedings.mlr.press/v247/gupta24a/gupta24a.pdf",
+"url": "https://proceedings.mlr.press/v247/gupta24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00072"
+},
+{
+"title": "Prediction from compression for models with infinite memory, with applications to hidden Markov and renewal processes",
+"pdf": "https://proceedings.mlr.press/v247/han24a/han24a.pdf",
+"url": "https://proceedings.mlr.press/v247/han24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00073"
+},
+{
+"title": "The Star Number and Eluder Dimension: Elementary Observations About the Dimensions of Disagreement",
+"pdf": "https://proceedings.mlr.press/v247/hanneke24a/hanneke24a.pdf",
+"url": "https://proceedings.mlr.press/v247/hanneke24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00074"
+},
+{
+"title": "List Sample Compression and Uniform Convergence",
+"pdf": "https://proceedings.mlr.press/v247/hanneke24b/hanneke24b.pdf",
+"url": "https://proceedings.mlr.press/v247/hanneke24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00075"
+},
+{
+"title": "Adversarially-Robust Inference on Trees via Belief Propagation",
+"pdf": "https://proceedings.mlr.press/v247/hopkins24a/hopkins24a.pdf",
+"url": "https://proceedings.mlr.press/v247/hopkins24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00076"
+},
+{
+"title": "On the sample complexity of parameter estimation in logistic regression with normal design",
+"pdf": "https://proceedings.mlr.press/v247/hsu24a/hsu24a.pdf",
+"url": "https://proceedings.mlr.press/v247/hsu24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00077"
+},
+{
+"title": "Faster Sampling without Isoperimetry via Diffusion-based Monte Carlo",
+"pdf": "https://proceedings.mlr.press/v247/huang24a/huang24a.pdf",
+"url": "https://proceedings.mlr.press/v247/huang24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00078"
+},
+{
+"title": "Information-Theoretic Thresholds for the Alignments of Partially Correlated Graphs",
+"pdf": "https://proceedings.mlr.press/v247/huang24b/huang24b.pdf",
+"url": "https://proceedings.mlr.press/v247/huang24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00079"
+},
+{
+"title": "Reconstructing the Geometry of Random Geometric Graphs (Extended Abstract)",
+"pdf": "https://proceedings.mlr.press/v247/huang24c/huang24c.pdf",
+"url": "https://proceedings.mlr.press/v247/huang24c.html",
+"sub": "Original Papers",
+"id": "COLT2024-00080"
+},
+{
+"title": "Adaptive Learning Rate for Follow-the-Regularized-Leader: Competitive Analysis and Best-of-Both-Worlds",
+"pdf": "https://proceedings.mlr.press/v247/ito24a/ito24a.pdf",
+"url": "https://proceedings.mlr.press/v247/ito24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00081"
+},
+{
+"title": "Black-Box k-to-1-PCA Reductions: Theory and Applications",
+"pdf": "https://proceedings.mlr.press/v247/jambulapati24a/jambulapati24a.pdf",
+"url": "https://proceedings.mlr.press/v247/jambulapati24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00082"
+},
+{
+"title": "Closing the Computational-Query Depth Gap in Parallel Stochastic Convex Optimization",
+"pdf": "https://proceedings.mlr.press/v247/jambulapati24b/jambulapati24b.pdf",
+"url": "https://proceedings.mlr.press/v247/jambulapati24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00083"
+},
+{
+"title": "Offline Reinforcement Learning: Role of State Aggregation and Trajectory Data",
+"pdf": "https://proceedings.mlr.press/v247/jia24a/jia24a.pdf",
+"url": "https://proceedings.mlr.press/v247/jia24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00084"
+},
+{
+"title": "Algorithms for mean-field variational inference via polyhedral optimization in the Wasserstein space",
+"pdf": "https://proceedings.mlr.press/v247/jiang24a/jiang24a.pdf",
+"url": "https://proceedings.mlr.press/v247/jiang24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00085"
+},
+{
+"title": "Faster Spectral Density Estimation and Sparsification in the Nuclear Norm (Extended Abstract)",
+"pdf": "https://proceedings.mlr.press/v247/jin24a/jin24a.pdf",
+"url": "https://proceedings.mlr.press/v247/jin24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00086"
+},
+{
+"title": "Some Constructions of Private, Efficient, and Optimal $K$-Norm and Elliptic Gaussian Noise",
+"pdf": "https://proceedings.mlr.press/v247/joseph24a/joseph24a.pdf",
+"url": "https://proceedings.mlr.press/v247/joseph24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00087"
+},
+{
+"title": "Smaller Confidence Intervals From IPW Estimators via Data-Dependent Coarsening (Extended Abstract)",
+"pdf": "https://proceedings.mlr.press/v247/kalavasis24a/kalavasis24a.pdf",
+"url": "https://proceedings.mlr.press/v247/kalavasis24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00088"
+},
+{
+"title": "New Lower Bounds for Testing Monotonicity and Log Concavity of Distributions",
+"pdf": "https://proceedings.mlr.press/v247/cheng24a/cheng24a.pdf",
+"url": "https://proceedings.mlr.press/v247/cheng24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00089"
+},
+{
+"title": "Choosing the p in Lp Loss: Adaptive Rates for Symmetric Mean Estimation",
+"pdf": "https://proceedings.mlr.press/v247/kao24a/kao24a.pdf",
+"url": "https://proceedings.mlr.press/v247/kao24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00090"
+},
+{
+"title": "Lasso with Latents: Efficient Estimation, Covariate Rescaling, and Computational-Statistical Gaps",
+"pdf": "https://proceedings.mlr.press/v247/kelner24a/kelner24a.pdf",
+"url": "https://proceedings.mlr.press/v247/kelner24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00091"
+},
+{
+"title": "Testable Learning with Distribution Shift",
+"pdf": "https://proceedings.mlr.press/v247/klivans24a/klivans24a.pdf",
+"url": "https://proceedings.mlr.press/v247/klivans24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00092"
+},
+{
+"title": "Learning Intersections of Halfspaces with Distribution Shift: Improved Algorithms and SQ Lower Bounds",
+"pdf": "https://proceedings.mlr.press/v247/klivans24b/klivans24b.pdf",
+"url": "https://proceedings.mlr.press/v247/klivans24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00093"
+},
+{
+"title": "Superconstant Inapproximability of Decision Tree Learning",
+"pdf": "https://proceedings.mlr.press/v247/koch24a/koch24a.pdf",
+"url": "https://proceedings.mlr.press/v247/koch24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00094"
+},
+{
+"title": "Convergence of Kinetic Langevin Monte Carlo on Lie groups",
+"pdf": "https://proceedings.mlr.press/v247/kong24a/kong24a.pdf",
+"url": "https://proceedings.mlr.press/v247/kong24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00095"
+},
+{
+"title": "Active Learning with Simple Questions",
+"pdf": "https://proceedings.mlr.press/v247/vasilis24a/vasilis24a.pdf",
+"url": "https://proceedings.mlr.press/v247/vasilis24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00096"
+},
+{
+"title": "Sampling from the Mean-Field Stationary Distribution",
+"pdf": "https://proceedings.mlr.press/v247/kook24a/kook24a.pdf",
+"url": "https://proceedings.mlr.press/v247/kook24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00097"
+},
+{
+"title": "Gaussian Cooling and Dikin Walks: The Interior-Point Method for Logconcave Sampling",
+"pdf": "https://proceedings.mlr.press/v247/kook24b/kook24b.pdf",
+"url": "https://proceedings.mlr.press/v247/kook24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00098"
+},
+{
+"title": "Simple online learning with consistent oracle",
+"pdf": "https://proceedings.mlr.press/v247/kozachinskiy24a/kozachinskiy24a.pdf",
+"url": "https://proceedings.mlr.press/v247/kozachinskiy24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00099"
+},
+{
+"title": "Accelerated Parameter-Free Stochastic Optimization",
+"pdf": "https://proceedings.mlr.press/v247/kreisler24a/kreisler24a.pdf",
+"url": "https://proceedings.mlr.press/v247/kreisler24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00100"
+},
+{
+"title": "Better-than-KL PAC-Bayes Bounds",
+"pdf": "https://proceedings.mlr.press/v247/kuzborskij24a/kuzborskij24a.pdf",
+"url": "https://proceedings.mlr.press/v247/kuzborskij24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00101"
+},
+{
+"title": "Inherent limitations of dimensions for characterizing learnability of distribution classes",
+"pdf": "https://proceedings.mlr.press/v247/lechner24a/lechner24a.pdf",
+"url": "https://proceedings.mlr.press/v247/lechner24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00102"
+},
+{
+"title": "Follow-the-Perturbed-Leader with Fréchet-type Tail Distributions: Optimality in Adversarial Bandits and Best-of-Both-Worlds",
+"pdf": "https://proceedings.mlr.press/v247/lee24a/lee24a.pdf",
+"url": "https://proceedings.mlr.press/v247/lee24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00103"
+},
+{
+"title": "Minimax-optimal reward-agnostic exploration in reinforcement learning",
+"pdf": "https://proceedings.mlr.press/v247/li24a/li24a.pdf",
+"url": "https://proceedings.mlr.press/v247/li24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00104"
+},
+{
+"title": "Optimistic Rates for Learning from Label Proportions",
+"pdf": "https://proceedings.mlr.press/v247/li24b/li24b.pdf",
+"url": "https://proceedings.mlr.press/v247/li24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00105"
+},
+{
+"title": "Online Policy Optimization in Unknown Nonlinear Systems",
+"pdf": "https://proceedings.mlr.press/v247/lin24a/lin24a.pdf",
+"url": "https://proceedings.mlr.press/v247/lin24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00106"
+},
+{
+"title": "The role of randomness in quantum state certification with unentangled measurements",
+"pdf": "https://proceedings.mlr.press/v247/liu24a/liu24a.pdf",
+"url": "https://proceedings.mlr.press/v247/liu24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00107"
+},
+{
+"title": "Spatial properties of Bayesian unsupervised trees",
+"pdf": "https://proceedings.mlr.press/v247/liu24b/liu24b.pdf",
+"url": "https://proceedings.mlr.press/v247/liu24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00108"
+},
+{
+"title": "The Predicted-Updates Dynamic Model: Offline, Incremental, and Decremental to Fully Dynamic Transformations",
+"pdf": "https://proceedings.mlr.press/v247/liu24c/liu24c.pdf",
+"url": "https://proceedings.mlr.press/v247/liu24c.html",
+"sub": "Original Papers",
+"id": "COLT2024-00109"
+},
+{
+"title": "Autobidders with Budget and ROI Constraints: Efficiency, Regret, and Pacing Dynamics",
+"pdf": "https://proceedings.mlr.press/v247/lucier24a/lucier24a.pdf",
+"url": "https://proceedings.mlr.press/v247/lucier24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00110"
+},
+{
+"title": "Linear bandits with polylogarithmic minimax regret",
+"pdf": "https://proceedings.mlr.press/v247/lumbreras24a/lumbreras24a.pdf",
+"url": "https://proceedings.mlr.press/v247/lumbreras24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00111"
+},
+{
+"title": "Convergence of Gradient Descent with Small Initialization for Unregularized Matrix Completion",
+"pdf": "https://proceedings.mlr.press/v247/ma24a/ma24a.pdf",
+"url": "https://proceedings.mlr.press/v247/ma24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00112"
+},
+{
+"title": "Projection by Convolution: Optimal Sample Complexity for Reinforcement Learning in Continuous-Space MDPs",
+"pdf": "https://proceedings.mlr.press/v247/maran24a/maran24a.pdf",
+"url": "https://proceedings.mlr.press/v247/maran24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00113"
+},
+{
+"title": "Harmonics of Learning: Universal Fourier Features Emerge in Invariant Networks",
+"pdf": "https://proceedings.mlr.press/v247/marchetti24a/marchetti24a.pdf",
+"url": "https://proceedings.mlr.press/v247/marchetti24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00114"
+},
+{
+"title": "Low-degree phase transitions for detecting a planted clique in sublinear time",
+"pdf": "https://proceedings.mlr.press/v247/mardia24a/mardia24a.pdf",
+"url": "https://proceedings.mlr.press/v247/mardia24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00115"
+},
+{
+"title": "Fast, blind, and accurate: Tuning-free sparse regression with global linear convergence",
+"pdf": "https://proceedings.mlr.press/v247/mayrink-verdun24a/mayrink-verdun24a.pdf",
+"url": "https://proceedings.mlr.press/v247/mayrink-verdun24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00116"
+},
+{
+"title": "Fundamental Limits of Non-Linear Low-Rank Matrix Estimation",
+"pdf": "https://proceedings.mlr.press/v247/mergny24a/mergny24a.pdf",
+"url": "https://proceedings.mlr.press/v247/mergny24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00117"
+},
+{
+"title": "Finding Super-spreaders in Network Cascades",
+"pdf": "https://proceedings.mlr.press/v247/mossel24a/mossel24a.pdf",
+"url": "https://proceedings.mlr.press/v247/mossel24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00118"
+},
+{
+"title": "Exact Mean Square Linear Stability Analysis for SGD",
+"pdf": "https://proceedings.mlr.press/v247/mulayoff24a/mulayoff24a.pdf",
+"url": "https://proceedings.mlr.press/v247/mulayoff24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00119"
+},
+{
+"title": "Optimistic Information Directed Sampling",
+"pdf": "https://proceedings.mlr.press/v247/neu24a/neu24a.pdf",
+"url": "https://proceedings.mlr.press/v247/neu24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00120"
+},
+{
+"title": "Robust Distribution Learning with Local and Global Adversarial Corruptions (extended abstract)",
+"pdf": "https://proceedings.mlr.press/v247/nietert24a/nietert24a.pdf",
+"url": "https://proceedings.mlr.press/v247/nietert24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00121"
+},
+{
+"title": "Learning sum of diverse features: computational hardness and efficient gradient-based training for ridge combinations",
+"pdf": "https://proceedings.mlr.press/v247/oko24a/oko24a.pdf",
+"url": "https://proceedings.mlr.press/v247/oko24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00122"
+},
+{
+"title": "Depth Separation in Norm-Bounded Infinite-Width Neural Networks",
+"pdf": "https://proceedings.mlr.press/v247/parkinson24a/parkinson24a.pdf",
+"url": "https://proceedings.mlr.press/v247/parkinson24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00123"
+},
+{
+"title": "The Limits and Potentials of Local SGD for Distributed Heterogeneous Learning with Intermittent Communication",
+"pdf": "https://proceedings.mlr.press/v247/patel24a/patel24a.pdf",
+"url": "https://proceedings.mlr.press/v247/patel24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00124"
+},
+{
+"title": "The complexity of approximate (coarse) correlated equilibrium for incomplete information games",
+"pdf": "https://proceedings.mlr.press/v247/peng24a/peng24a.pdf",
+"url": "https://proceedings.mlr.press/v247/peng24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00125"
+},
+{
+"title": "The sample complexity of multi-distribution learning",
+"pdf": "https://proceedings.mlr.press/v247/peng24b/peng24b.pdf",
+"url": "https://proceedings.mlr.press/v247/peng24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00126"
+},
+{
+"title": "The Sample Complexity of Simple Binary Hypothesis Testing",
+"pdf": "https://proceedings.mlr.press/v247/pensia24a/pensia24a.pdf",
+"url": "https://proceedings.mlr.press/v247/pensia24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00127"
+},
+{
+"title": "Smooth Lower Bounds for Differentially Private Algorithms via Padding-and-Permuting Fingerprinting Codes",
+"pdf": "https://proceedings.mlr.press/v247/peter24a/peter24a.pdf",
+"url": "https://proceedings.mlr.press/v247/peter24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00128"
+},
+{
+"title": "Sample-Optimal Locally Private Hypothesis Selection and the Provable Benefits of Interactivity",
+"pdf": "https://proceedings.mlr.press/v247/pour24a/pour24a.pdf",
+"url": "https://proceedings.mlr.press/v247/pour24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00129"
+},
+{
+"title": "Dimension-free Structured Covariance Estimation",
+"pdf": "https://proceedings.mlr.press/v247/puchkin24a/puchkin24a.pdf",
+"url": "https://proceedings.mlr.press/v247/puchkin24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00130"
+},
+{
+"title": "On the Distance from Calibration in Sequential Prediction",
+"pdf": "https://proceedings.mlr.press/v247/qiao24a/qiao24a.pdf",
+"url": "https://proceedings.mlr.press/v247/qiao24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00131"
+},
+{
+"title": "Apple Tasting: Combinatorial Dimensions and Minimax Rates",
+"pdf": "https://proceedings.mlr.press/v247/raman24a/raman24a.pdf",
+"url": "https://proceedings.mlr.press/v247/raman24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00132"
+},
+{
+"title": "Online Learning with Set-valued Feedback",
+"pdf": "https://proceedings.mlr.press/v247/raman24b/raman24b.pdf",
+"url": "https://proceedings.mlr.press/v247/raman24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00133"
+},
+{
+"title": "Fit Like You Sample: Sample-Efficient Generalized Score Matching from Fast Mixing Diffusions",
+"pdf": "https://proceedings.mlr.press/v247/qin24a/qin24a.pdf",
+"url": "https://proceedings.mlr.press/v247/qin24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00134"
+},
+{
+"title": "Online Structured Prediction with Fenchel–Young Losses and Improved Surrogate Regret for Online Multiclass Classification with Logistic Loss",
+"pdf": "https://proceedings.mlr.press/v247/sakaue24a/sakaue24a.pdf",
+"url": "https://proceedings.mlr.press/v247/sakaue24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00135"
+},
+{
+"title": "Provable Advantage in Quantum PAC Learning",
+"pdf": "https://proceedings.mlr.press/v247/salmon24a/salmon24a.pdf",
+"url": "https://proceedings.mlr.press/v247/salmon24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00136"
+},
+{
+"title": "Improved High-Probability Bounds for the Temporal Difference Learning Algorithm via Exponential Stability",
+"pdf": "https://proceedings.mlr.press/v247/samsonov24a/samsonov24a.pdf",
+"url": "https://proceedings.mlr.press/v247/samsonov24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00137"
+},
+{
+"title": "Adversarial Online Learning with Temporal Feedback Graphs",
+"pdf": "https://proceedings.mlr.press/v247/gatmiry24b/gatmiry24b.pdf",
+"url": "https://proceedings.mlr.press/v247/gatmiry24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00138"
+},
+{
+"title": "Training Dynamics of Multi-Head Softmax Attention for In-Context Learning: Emergence, Convergence, and Optimality (extended abstract)",
+"pdf": "https://proceedings.mlr.press/v247/siyu24a/siyu24a.pdf",
+"url": "https://proceedings.mlr.press/v247/siyu24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00139"
+},
+{
+"title": "A Non-Adaptive Algorithm for the Quantitative Group Testing Problem",
+"pdf": "https://proceedings.mlr.press/v247/soleymani24a/soleymani24a.pdf",
+"url": "https://proceedings.mlr.press/v247/soleymani24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00140"
+},
+{
+"title": "Fast sampling from constrained spaces using the Metropolis-adjusted Mirror Langevin algorithm",
+"pdf": "https://proceedings.mlr.press/v247/srinivasan24a/srinivasan24a.pdf",
+"url": "https://proceedings.mlr.press/v247/srinivasan24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00141"
+},
+{
+"title": "A non-backtracking method for long matrix and tensor completion",
+"pdf": "https://proceedings.mlr.press/v247/stephan24a/stephan24a.pdf",
+"url": "https://proceedings.mlr.press/v247/stephan24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00142"
+},
+{
+"title": "Second Order Methods for Bandit Optimization and Control",
+"pdf": "https://proceedings.mlr.press/v247/suggala24a/suggala24a.pdf",
+"url": "https://proceedings.mlr.press/v247/suggala24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00143"
+},
+{
+"title": "Improved Hardness Results for Learning Intersections of Halfspaces",
+"pdf": "https://proceedings.mlr.press/v247/tiegel24a/tiegel24a.pdf",
+"url": "https://proceedings.mlr.press/v247/tiegel24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00144"
+},
+{
+"title": "Pruning is Optimal for Learning Sparse Features in High-Dimensions",
+"pdf": "https://proceedings.mlr.press/v247/vural24a/vural24a.pdf",
+"url": "https://proceedings.mlr.press/v247/vural24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00145"
+},
+{
+"title": "Nearly Optimal Regret for Decentralized Online Convex Optimization",
+"pdf": "https://proceedings.mlr.press/v247/wan24a/wan24a.pdf",
+"url": "https://proceedings.mlr.press/v247/wan24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00146"
+},
+{
+"title": "Efficient Algorithms for Attributed Graph Alignment with Vanishing Edge Correlation Extended Abstract",
+"pdf": "https://proceedings.mlr.press/v247/wang24a/wang24a.pdf",
+"url": "https://proceedings.mlr.press/v247/wang24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00147"
+},
+{
+"title": "Nonlinear spiked covariance matrices and signal propagation in deep neural networks",
+"pdf": "https://proceedings.mlr.press/v247/wang24b/wang24b.pdf",
+"url": "https://proceedings.mlr.press/v247/wang24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00148"
+},
+{
+"title": "Optimal score estimation via empirical Bayes smoothing",
+"pdf": "https://proceedings.mlr.press/v247/wibisono24a/wibisono24a.pdf",
+"url": "https://proceedings.mlr.press/v247/wibisono24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00149"
+},
+{
+"title": "Oracle-Efficient Hybrid Online Learning with Unknown Distribution",
+"pdf": "https://proceedings.mlr.press/v247/wu24a/wu24a.pdf",
+"url": "https://proceedings.mlr.press/v247/wu24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00150"
+},
+{
+"title": "Large Stepsize Gradient Descent for Logistic Loss: Non-Monotonicity of the Loss Improves Optimization Efficiency",
+"pdf": "https://proceedings.mlr.press/v247/wu24b/wu24b.pdf",
+"url": "https://proceedings.mlr.press/v247/wu24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00151"
+},
+{
+"title": "Bridging the Gap: Rademacher Complexity in Robust and Standard Generalization",
+"pdf": "https://proceedings.mlr.press/v247/xiao24a/xiao24a.pdf",
+"url": "https://proceedings.mlr.press/v247/xiao24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00152"
+},
+{
+"title": "Multiple-output composite quantile regression through an optimal transport lens",
+"pdf": "https://proceedings.mlr.press/v247/yang24a/yang24a.pdf",
+"url": "https://proceedings.mlr.press/v247/yang24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00153"
+},
+{
+"title": "Top-$K$ ranking with a monotone adversary",
+"pdf": "https://proceedings.mlr.press/v247/yang24b/yang24b.pdf",
+"url": "https://proceedings.mlr.press/v247/yang24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00154"
+},
+{
+"title": "Counting Stars is Constant-Degree Optimal For Detecting Any Planted Subgraph: Extended Abstract",
+"pdf": "https://proceedings.mlr.press/v247/yu24a/yu24a.pdf",
+"url": "https://proceedings.mlr.press/v247/yu24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00155"
+},
+{
+"title": "Fast two-time-scale stochastic gradient method with applications in reinforcement learning",
+"pdf": "https://proceedings.mlr.press/v247/zeng24a/zeng24a.pdf",
+"url": "https://proceedings.mlr.press/v247/zeng24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00156"
+},
+{
+"title": "Settling the sample complexity of online reinforcement learning",
+"pdf": "https://proceedings.mlr.press/v247/zhang24a/zhang24a.pdf",
+"url": "https://proceedings.mlr.press/v247/zhang24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00157"
+},
+{
+"title": "Optimal Multi-Distribution Learning",
+"pdf": "https://proceedings.mlr.press/v247/zhang24b/zhang24b.pdf",
+"url": "https://proceedings.mlr.press/v247/zhang24b.html",
+"sub": "Original Papers",
+"id": "COLT2024-00158"
+},
+{
+"title": "Spectral Estimators for Structured Generalized Linear Models via Approximate Message Passing (Extended Abstract)",
+"pdf": "https://proceedings.mlr.press/v247/zhang24c/zhang24c.pdf",
+"url": "https://proceedings.mlr.press/v247/zhang24c.html",
+"sub": "Original Papers",
+"id": "COLT2024-00159"
+},
+{
+"title": "Gap-Free Clustering: Sensitivity and Robustness of SDP",
+"pdf": "https://proceedings.mlr.press/v247/zurek24a/zurek24a.pdf",
+"url": "https://proceedings.mlr.press/v247/zurek24a.html",
+"sub": "Original Papers",
+"id": "COLT2024-00160"
+}
+]

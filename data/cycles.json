@@ -1,0 +1,2450 @@
+{
+ "NeurIPS": {
+  "field": "ML",
+  "full": "Conference on Neural Information Processing Systems",
+  "score": 1.0,
+  "freq": "매년",
+  "editions": [
+   {
+    "year": 2022,
+    "start": "2022-11-28",
+    "end": "2022-12-01",
+    "date": "November 28-December 1 (In-person) and December 6-8 (Virtual), 2022",
+    "place": "New Orleans, Louisiana, USA (Hybrid)",
+    "link": "https://neurips.cc/Conferences/2022",
+    "tz": "UTC+0",
+    "deadlines": [
+     {
+      "date": "2022-05-19",
+      "abstract": "2022-05-16",
+      "note": ""
+     }
+    ],
+    "submit": "2022-05-19",
+    "abstract": "2022-05-16",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 10411,
+    "accepted": 2672,
+    "rate": 0.256651618480453,
+    "rate_source": "https://blog.neurips.cc/2023/12/09/reflections-on-the-neurips-2023-ethics-review-process/"
+   },
+   {
+    "year": 2023,
+    "start": "2023-12-12",
+    "end": "2023-12-14",
+    "date": "December 12-14, 2023",
+    "place": "New Orleans, Louisiana, USA",
+    "link": "https://neurips.cc/Conferences/2023",
+    "tz": "UTC+0",
+    "deadlines": [
+     {
+      "date": "2023-05-17",
+      "abstract": "2023-05-11",
+      "note": ""
+     }
+    ],
+    "submit": "2023-05-17",
+    "abstract": "2023-05-11",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 12343,
+    "accepted": 3218,
+    "rate": 0.260714575062789,
+    "rate_source": "https://media.neurips.cc/Conferences/NeurIPS2023/NeurIPS2023-Fact_Sheet.pdf"
+   },
+   {
+    "year": 2024,
+    "start": "2024-12-11",
+    "end": "2024-12-13",
+    "date": "December 11-13, 2024",
+    "place": "Vancouver, Canada",
+    "link": "https://neurips.cc/Conferences/2024",
+    "tz": "UTC+0",
+    "deadlines": [
+     {
+      "date": "2024-05-22",
+      "abstract": "2024-05-15",
+      "note": ""
+     }
+    ],
+    "submit": "2024-05-22",
+    "abstract": "2024-05-15",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 15671,
+    "accepted": 4037,
+    "rate": 0.257609597345415,
+    "rate_source": "https://media.neurips.cc/Conferences/NeurIPS2024/NeurIPS2024-Fact_Sheet.pdf"
+   },
+   {
+    "year": 2025,
+    "start": "2025-12-03",
+    "end": "2025-12-05",
+    "date": "December 3-5 (San Diego and Mexico City), 2025",
+    "place": "San Diego Convention Center, USA; Mexico City, Mexico",
+    "link": "https://neurips.cc/Conferences/2025",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2025-05-15",
+      "abstract": "2025-05-11",
+      "note": ""
+     }
+    ],
+    "submit": "2025-05-15",
+    "abstract": "2025-05-11",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 21575,
+    "accepted": 5290,
+    "rate": 0.245191193511008,
+    "rate_source": "https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf"
+   },
+   {
+    "year": 2026,
+    "start": "2026-12-08",
+    "end": "2026-12-10",
+    "date": "December 8-10 (Sydney), December 9-11 (Atlanta and Paris), 2026",
+    "place": "Sydney, Australia; Atlanta, USA; Paris, France",
+    "link": "https://neurips.cc/Conferences/2026",
+    "tz": "UTC+0",
+    "deadlines": [
+     {
+      "date": "2026-05-07",
+      "abstract": "2026-05-05",
+      "note": ""
+     }
+    ],
+    "submit": "2026-05-07",
+    "abstract": "2026-05-05",
+    "rebuttal": "2026-08-04",
+    "decision": "2026-09-25",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   }
+  ]
+ },
+ "ICML": {
+  "field": "ML",
+  "full": "International Conference on Machine Learning",
+  "score": 1.0,
+  "freq": "매년",
+  "editions": [
+   {
+    "year": 2022,
+    "start": "2022-07-17",
+    "end": "2022-07-23",
+    "date": "July 17-23, 2022",
+    "place": "Baltimore, Maryland USA",
+    "link": "https://icml.cc/Conferences/2022",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2022-01-27",
+      "abstract": "2022-01-20",
+      "note": "Mandatory abstract deadline on Jan 20, 2022."
+     }
+    ],
+    "submit": "2022-01-27",
+    "abstract": "2022-01-20",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   },
+   {
+    "year": 2023,
+    "start": "2023-07-23",
+    "end": "2023-07-29",
+    "date": "July 23-29, 2023",
+    "place": "Hawaii Convention Center,Hawaii, USA",
+    "link": "https://icml.cc/Conferences/2023",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2023-01-26",
+      "abstract": "",
+      "note": "Single paper deadline at 15:00 EST; no separate abstract deadline."
+     }
+    ],
+    "submit": "2023-01-26",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 6538,
+    "accepted": 1827,
+    "rate": 0.279443254817987,
+    "rate_source": "https://github.com/lixin4ever/Conference-Acceptance-Rate"
+   },
+   {
+    "year": 2024,
+    "start": "2024-07-21",
+    "end": "2024-07-27",
+    "date": "July 21-27, 2024",
+    "place": "Messe Wien Exhibition Congress Center, Vienna, Austria",
+    "link": "https://icml.cc/Conferences/2024",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2024-02-01",
+      "abstract": "",
+      "note": "Paper Submissions Open on OpenReview Jan 09 2024 02:00 PM UTC"
+     }
+    ],
+    "submit": "2024-02-01",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 9473,
+    "accepted": 2609,
+    "rate": 0.2754143,
+    "rate_source": "https://csconfstats.xoveexu.com/"
+   },
+   {
+    "year": 2025,
+    "start": "2025-07-13",
+    "end": "2025-07-19",
+    "date": "July 13-19, 2025",
+    "place": "Vancouver Convention Center, Vancouver, Canada",
+    "link": "https://icml.cc/Conferences/2025",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2025-01-30",
+      "abstract": "2025-01-23",
+      "note": "Paper Submissions Open on OpenReview Jan 08 2025 11:59 PM UTC"
+     }
+    ],
+    "submit": "2025-01-30",
+    "abstract": "2025-01-23",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 12107,
+    "accepted": 3260,
+    "rate": 0.2692657140497233,
+    "rate_source": "https://x.com/CSProfKGD/status/1917934488295768526"
+   },
+   {
+    "year": 2026,
+    "start": "2026-07-06",
+    "end": "2026-07-11",
+    "date": "July 6-11, 2026",
+    "place": "Seoul, Korea",
+    "link": "https://icml.cc/Conferences/2026",
+    "tz": "UTC+0",
+    "deadlines": [
+     {
+      "date": "2026-01-29",
+      "abstract": "2026-01-24",
+      "note": "Paper Submissions Open on OpenReview Jan 08 2026 12:00AM UTC-0"
+     }
+    ],
+    "submit": "2026-01-29",
+    "abstract": "2026-01-24",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 24661,
+    "accepted": 6552,
+    "rate": 0.2656826568265683,
+    "rate_source": "https://media.icml.cc/Conferences/ICML2026/ICML2026_Fact_Sheet.pdf"
+   },
+   {
+    "year": 2027,
+    "start": "2027-08-02",
+    "end": "2027-08-04",
+    "date": "August 2-4, 2027",
+    "place": "Riocentro, Rio de Janeiro, Brazil",
+    "link": "https://icml.cc/Conferences/2027",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2027-01-22",
+      "abstract": "2027-01-14",
+      "note": ""
+     }
+    ],
+    "submit": "2027-01-22",
+    "abstract": "2027-01-14",
+    "rebuttal": "",
+    "decision": "2027-05-03",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   }
+  ]
+ },
+ "AAAI": {
+  "field": "ML",
+  "full": "AAAI Conference on Artificial Intelligence",
+  "score": 1.0,
+  "freq": "매년",
+  "editions": [
+   {
+    "year": 2022,
+    "start": "2022-02-24",
+    "end": "2022-02-27",
+    "date": "February 24-27, 2022",
+    "place": "Virtual",
+    "link": "https://aaai.org/Conferences/AAAI-22/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2021-09-08",
+      "abstract": "2021-08-30",
+      "note": "Regular round"
+     },
+     {
+      "date": "2021-10-01",
+      "abstract": "2021-10-01",
+      "note": "NeurIPS fast track"
+     }
+    ],
+    "submit": "2021-09-08",
+    "abstract": "2021-08-30",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   },
+   {
+    "year": 2023,
+    "start": "2023-02-09",
+    "end": "2023-02-12",
+    "date": "February 9-12, 2023",
+    "place": "Washington, DC, USA",
+    "link": "https://www.aaai.org/Conferences/AAAI-23/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2022-08-15",
+      "abstract": "2022-08-08",
+      "note": "Regular round"
+     },
+     {
+      "date": "2022-09-16",
+      "abstract": "2022-09-16",
+      "note": "NeurIPS fast track"
+     }
+    ],
+    "submit": "2022-08-15",
+    "abstract": "2022-08-08",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   },
+   {
+    "year": 2024,
+    "start": "2024-02-22",
+    "end": "2024-02-25",
+    "date": "February 22-25, 2024",
+    "place": "Vancouver, British Columbia, Canada",
+    "link": "https://aaai.org/conference/aaai/aaai-24/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2023-08-15",
+      "abstract": "2023-08-08",
+      "note": "Regular round"
+     },
+     {
+      "date": "2023-09-25",
+      "abstract": "2023-09-25",
+      "note": "NeurIPS fast track"
+     }
+    ],
+    "submit": "2023-08-15",
+    "abstract": "2023-08-08",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 9862,
+    "accepted": 2342,
+    "rate": 0.237477185155141,
+    "rate_source": "https://github.com/lixin4ever/Conference-Acceptance-Rate"
+   },
+   {
+    "year": 2025,
+    "start": "2025-02-27",
+    "end": "2025-03-02",
+    "date": "February 27-March 2, 2025",
+    "place": "PHILADELPHIA, PENNSYLVANIA, USA",
+    "link": "https://aaai.org/conference/aaai/aaai-25/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2024-08-15",
+      "abstract": "2024-08-07",
+      "note": ""
+     }
+    ],
+    "submit": "2024-08-15",
+    "abstract": "2024-08-07",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 12957,
+    "accepted": 3032,
+    "rate": 0.23400478505826966,
+    "rate_source": "https://csconfstats.xoveexu.com/"
+   },
+   {
+    "year": 2026,
+    "start": "2026-01-22",
+    "end": "2026-01-25",
+    "date": "January 22-25, 2026",
+    "place": "Singapore EXPO",
+    "link": "https://aaai.org/conference/aaai/aaai-26/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2025-08-01",
+      "abstract": "2025-07-25",
+      "note": ""
+     }
+    ],
+    "submit": "2025-08-01",
+    "abstract": "2025-07-25",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 23680,
+    "accepted": 4167,
+    "rate": 0.1759712837837838,
+    "rate_source": "https://csconfstats.xoveexu.com/"
+   },
+   {
+    "year": 2027,
+    "start": "2027-02-16",
+    "end": "2027-02-23",
+    "date": "February 16-23, 2027",
+    "place": "Montréal, Québec, Canada",
+    "link": "https://aaai.org/conference/aaai/aaai-27/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2026-07-28",
+      "abstract": "2026-07-21",
+      "note": ""
+     }
+    ],
+    "submit": "2026-07-28",
+    "abstract": "2026-07-21",
+    "rebuttal": "2026-10-31",
+    "decision": "2026-11-30",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   }
+  ]
+ },
+ "ICLR": {
+  "field": "ML",
+  "full": "International Conference on Learning Representations",
+  "score": 0.8,
+  "freq": "매년",
+  "editions": [
+   {
+    "year": 2022,
+    "start": "2022-04-25",
+    "end": "2022-04-29",
+    "date": "April 25-29, 2022",
+    "place": "Virtual conference",
+    "link": "https://iclr.cc/Conferences/2022",
+    "tz": "UTC-7",
+    "deadlines": [
+     {
+      "date": "2021-10-05",
+      "abstract": "2021-09-28",
+      "note": ""
+     }
+    ],
+    "submit": "2021-10-05",
+    "abstract": "2021-09-28",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 3391,
+    "accepted": 1095,
+    "rate": 0.322913594809791,
+    "rate_source": "https://iclr.cc/media/Press/ICLR_2022_Fact_Sheet.pdf"
+   },
+   {
+    "year": 2023,
+    "start": "2023-05-01",
+    "end": "2023-05-04",
+    "date": "May 01-04, 2023",
+    "place": "Kigali, Rwanda (Hybrid)",
+    "link": "https://iclr.cc/Conferences/2023",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2022-09-28",
+      "abstract": "2022-09-21",
+      "note": ""
+     }
+    ],
+    "submit": "2022-09-28",
+    "abstract": "2022-09-21",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 4938,
+    "accepted": 1574,
+    "rate": 0.318752531389226,
+    "rate_source": "https://media.iclr.cc/Conferences/ICLR2023/ICLR2023-Fact_Sheet.pdf"
+   },
+   {
+    "year": 2024,
+    "start": "2024-05-07",
+    "end": "2024-05-10",
+    "date": "May 07-10, 2024",
+    "place": "Vienna, Austria",
+    "link": "https://iclr.cc/Conferences/2024",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2023-09-28",
+      "abstract": "2023-09-23",
+      "note": ""
+     }
+    ],
+    "submit": "2023-09-28",
+    "abstract": "2023-09-23",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 7262,
+    "accepted": 2260,
+    "rate": 0.311209033324153,
+    "rate_source": "https://media.iclr.cc/Conferences/ICLR2024/ICLR2024-Fact_Sheet.pdf"
+   },
+   {
+    "year": 2025,
+    "start": "2025-04-24",
+    "end": "2025-04-26",
+    "date": "April 24-26, 2025",
+    "place": "Singapore",
+    "link": "https://iclr.cc/Conferences/2025",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2024-10-01",
+      "abstract": "2024-09-27",
+      "note": ""
+     }
+    ],
+    "submit": "2024-10-01",
+    "abstract": "2024-09-27",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 11603,
+    "accepted": 3704,
+    "rate": 0.319227785917435,
+    "rate_source": "https://media.iclr.cc/Conferences/ICLR2025/ICLR2025_Fact_Sheet.pdf"
+   },
+   {
+    "year": 2026,
+    "start": "2026-04-23",
+    "end": "2026-04-25",
+    "date": "April 23-25, 2026",
+    "place": "Rio de Janeiro, Brazil",
+    "link": "https://iclr.cc/Conferences/2026",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2025-09-24",
+      "abstract": "2025-09-19",
+      "note": ""
+     }
+    ],
+    "submit": "2025-09-24",
+    "abstract": "2025-09-19",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 19525,
+    "accepted": 5355,
+    "rate": 0.274263764404609,
+    "rate_source": "https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/"
+   },
+   {
+    "year": 2027,
+    "start": "2027-04-26",
+    "end": "2027-04-28",
+    "date": "April 26-28, 2027",
+    "place": "San Francisco, CA, USA",
+    "link": "https://iclr.cc/Conferences/2027",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2026-09-25",
+      "abstract": "2026-09-18",
+      "note": ""
+     }
+    ],
+    "submit": "2026-09-25",
+    "abstract": "2026-09-18",
+    "rebuttal": "2026-11-18",
+    "decision": "2026-12-16",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   }
+  ]
+ },
+ "COLT": {
+  "field": "ML",
+  "full": "Annual Conference on Learning Theory",
+  "score": 0.65,
+  "freq": "매년",
+  "editions": [
+   {
+    "year": 2022,
+    "start": "2022-07-02",
+    "end": "2022-07-05",
+    "date": "July 2-5, 2022",
+    "place": "London, UK (Hybrid)",
+    "link": "https://learningtheory.org/colt2022/index.html",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2022-02-09",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2022-02-09",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 470,
+    "accepted": 155,
+    "rate": 0.329787234042553,
+    "rate_source": "https://proceedings.mlr.press/v178/preface-loh22a/preface-loh22a.pdf"
+   },
+   {
+    "year": 2023,
+    "start": "2023-07-12",
+    "end": "2023-07-15",
+    "date": "July 12-15, 2023",
+    "place": "Bangalore, India",
+    "link": "https://learningtheory.org/colt2023/",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2023-02-10",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2023-02-10",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 474,
+    "accepted": 164,
+    "rate": 0.345991561181435,
+    "rate_source": "https://proceedings.mlr.press/v195/neu23a/neu23a.pdf"
+   },
+   {
+    "year": 2024,
+    "start": "2024-06-30",
+    "end": "2024-07-03",
+    "date": "June 30 - July 3, 2024",
+    "place": "Edmonton, Canada",
+    "link": "https://learningtheory.org/colt2024/",
+    "tz": "UTC-5",
+    "deadlines": [
+     {
+      "date": "2024-02-09",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2024-02-09",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 448,
+    "accepted": 160,
+    "rate": 0.357142857142857,
+    "rate_source": "https://proceedings.mlr.press/v247/agrawal24a/agrawal24a.pdf"
+   },
+   {
+    "year": 2025,
+    "start": "2025-07-01",
+    "end": "2025-07-04",
+    "date": "July 1-4, 2025",
+    "place": "Lyon, France",
+    "link": "https://learningtheory.org/colt2025/",
+    "tz": "UTC-5",
+    "deadlines": [
+     {
+      "date": "2025-02-06",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2025-02-06",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   },
+   {
+    "year": 2026,
+    "start": "2026-06-30",
+    "end": "2026-07-03",
+    "date": "June 30 - July 3, 2026",
+    "place": "San Diego, California",
+    "link": "https://learningtheory.org/colt2026/",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2026-02-04",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2026-02-04",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 657,
+    "accepted": 191,
+    "rate": 0.2907153729071537,
+    "rate_source": "https://raw.githubusercontent.com/mlresearch/v336/main/assets/hanneke26a/hanneke26a.pdf"
+   },
+   {
+    "year": 2027,
+    "start": "2027-06-28",
+    "end": "2027-07-02",
+    "date": "June 28 - July 2, 2027",
+    "place": "Tokyo, Japan",
+    "link": "https://learningtheory.org/colt2027/",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2027-01-29",
+      "abstract": "",
+      "note": "Expected rebuttal March 29 - April 2; author notification on or before May 3."
+     }
+    ],
+    "submit": "2027-01-29",
+    "abstract": "",
+    "rebuttal": "2027-04-02",
+    "decision": "2027-05-03",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   }
+  ]
+ },
+ "CVPR": {
+  "field": "CV",
+  "full": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+  "score": 1.0,
+  "freq": "매년",
+  "editions": [
+   {
+    "year": 2022,
+    "start": "2022-06-21",
+    "end": "2022-06-24",
+    "date": "June 21-24 and 28 (virtual posters), 2022",
+    "place": "New Orleans, Louisiana (Hybrid)",
+    "link": "http://cvpr2022.thecvf.com/",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2021-11-18",
+      "abstract": "2021-11-09",
+      "note": ""
+     }
+    ],
+    "submit": "2021-11-18",
+    "abstract": "2021-11-09",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   },
+   {
+    "year": 2023,
+    "start": "2023-06-20",
+    "end": "2023-06-22",
+    "date": "June 20-22, 2023",
+    "place": "Vancouver, Canada (Hybrid)",
+    "link": "https://cvpr.thecvf.com/Conferences/2023",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2022-11-11",
+      "abstract": "2022-11-04",
+      "note": ""
+     }
+    ],
+    "submit": "2022-11-11",
+    "abstract": "2022-11-04",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 9155,
+    "accepted": 2359,
+    "rate": 0.2576734025122884,
+    "rate_source": "https://cvpr.thecvf.com/Conferences/2023/AcceptedPapers"
+   },
+   {
+    "year": 2024,
+    "start": "2024-06-19",
+    "end": "2024-06-21",
+    "date": "June 19-21, 2024",
+    "place": "Seattle, USA (Hybrid)",
+    "link": "https://cvpr.thecvf.com/Conferences/2024",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2023-11-17",
+      "abstract": "2023-11-03",
+      "note": ""
+     }
+    ],
+    "submit": "2023-11-17",
+    "abstract": "2023-11-03",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 11532,
+    "accepted": 2719,
+    "rate": 0.23577870274020118,
+    "rate_source": "https://media.eventhosts.cc/Conferences/CVPR2024/CVPR_main_conf_2024.pdf"
+   },
+   {
+    "year": 2025,
+    "start": "2025-06-13",
+    "end": "2025-06-15",
+    "date": "June 13-15, 2025",
+    "place": "Nashville, Tennessee, USA (Hybrid)",
+    "link": "https://cvpr.thecvf.com/Conferences/2025/CallForPapers",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2024-11-14",
+      "abstract": "2024-11-07",
+      "note": ""
+     }
+    ],
+    "submit": "2024-11-14",
+    "abstract": "2024-11-07",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 13008,
+    "accepted": 2878,
+    "rate": 0.221248462484625,
+    "rate_source": "https://media.eventhosts.cc/Conferences/CVPR2025/CVPR_main_conf_2025.pdf"
+   },
+   {
+    "year": 2026,
+    "start": "2026-06-05",
+    "end": "2026-06-07",
+    "date": "June 5-7, 2026",
+    "place": "Denver, Colorado, United States (Hybrid)",
+    "link": "https://cvpr.thecvf.com/Conferences/2026",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2025-11-13",
+      "abstract": "2025-11-07",
+      "note": ""
+     }
+    ],
+    "submit": "2025-11-13",
+    "abstract": "2025-11-07",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 16092,
+    "accepted": 4089,
+    "rate": 0.25410141685309473,
+    "rate_source": "https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf"
+   },
+   {
+    "year": 2027,
+    "start": "2027-06-22",
+    "end": "2027-06-24",
+    "date": "June 22-24, 2027",
+    "place": "Seattle, WA, United States",
+    "link": "https://cvpr.thecvf.com/Conferences/2027",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2026-11-16",
+      "abstract": "2026-11-10",
+      "note": ""
+     }
+    ],
+    "submit": "2026-11-16",
+    "abstract": "2026-11-10",
+    "rebuttal": "2027-02-01",
+    "decision": "2027-02-25",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   }
+  ]
+ },
+ "ICCV": {
+  "field": "CV",
+  "full": "IEEE/CVF International Conference on Computer Vision",
+  "score": 1.0,
+  "freq": "홀수 해",
+  "editions": [
+   {
+    "year": 2023,
+    "start": "2023-10-04",
+    "end": "2023-10-06",
+    "date": "October 4-6, 2023",
+    "place": "Paris",
+    "link": "https://iccv2023.thecvf.com/",
+    "tz": "UTC+0",
+    "deadlines": [
+     {
+      "date": "2023-03-08",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2023-03-08",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 8260,
+    "accepted": 2161,
+    "rate": 0.2616222760290557,
+    "rate_source": "https://iccv2023.thecvf.com/telechargements/fichiers/1695875157.iccv.2023.main.conference.program.guide.pdf"
+   },
+   {
+    "year": 2025,
+    "start": "2025-10-21",
+    "end": "2025-10-23",
+    "date": "October 21-23, 2025",
+    "place": "Honolulu, Hawaii (Hybrid)",
+    "link": "https://iccv.thecvf.com/Conferences/2025",
+    "tz": "UTC+0",
+    "deadlines": [
+     {
+      "date": "2025-03-08",
+      "abstract": "2025-03-04",
+      "note": ""
+     }
+    ],
+    "submit": "2025-03-08",
+    "abstract": "2025-03-04",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 11239,
+    "accepted": 2701,
+    "rate": 0.2403238722306255,
+    "rate_source": "https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf"
+   },
+   {
+    "year": 2027,
+    "start": "2027-10-05",
+    "end": "2027-10-07",
+    "date": "October 5-7, 2027",
+    "place": "Hong Kong, China",
+    "link": "https://iccv.thecvf.com/Conferences/2027",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2027-03-11",
+      "abstract": "2027-03-04",
+      "note": ""
+     }
+    ],
+    "submit": "2027-03-11",
+    "abstract": "2027-03-04",
+    "rebuttal": "2027-05-12",
+    "decision": "2027-06-09",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   }
+  ]
+ },
+ "ECCV": {
+  "field": "CV",
+  "full": "European Conference on Computer Vision",
+  "score": 0.9,
+  "freq": "짝수 해",
+  "editions": [
+   {
+    "year": 2022,
+    "start": "2022-10-25",
+    "end": "2022-10-27",
+    "date": "October 25-27, 2022",
+    "place": "Tel-Aviv, Israel (Hybrid)",
+    "link": "https://eccv2022.ecva.net/",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2022-03-07",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2022-03-07",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 5804,
+    "accepted": 1645,
+    "rate": 0.28342522398346,
+    "rate_source": "https://eccv2022.ecva.net/files/2021/12/ECCV_2022_MainConference_ProgramGuide_Final_full.pdf"
+   },
+   {
+    "year": 2024,
+    "start": "2024-10-01",
+    "end": "2024-10-04",
+    "date": "October 1-4, 2024",
+    "place": "MiCo Milano, Italy",
+    "link": "https://eccv.ecva.net/Conferences/2024",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2024-03-07",
+      "abstract": "2024-02-29",
+      "note": ""
+     }
+    ],
+    "submit": "2024-03-07",
+    "abstract": "2024-02-29",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 8585,
+    "accepted": 2387,
+    "rate": 0.2780430984274898,
+    "rate_source": "https://eccv2024.ecva.net/media/eccv-2024/Slides/2822.pdf"
+   },
+   {
+    "year": 2026,
+    "start": "2026-09-10",
+    "end": "2026-09-12",
+    "date": "September 10-12, 2026",
+    "place": "Malmö, Sweden",
+    "link": "https://eccv.ecva.net/",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2026-03-05",
+      "abstract": "2026-02-26",
+      "note": ""
+     }
+    ],
+    "submit": "2026-03-05",
+    "abstract": "2026-02-26",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 10473,
+    "accepted": 2834,
+    "rate": 0.27060059199847225,
+    "rate_source": "https://link.springer.com/content/pdf/bfm:978-3-032-36984-0/1"
+   }
+  ]
+ },
+ "MICCAI": {
+  "field": "CV",
+  "full": "Medical Image Computing and Computer-Assisted Intervention",
+  "score": 0.65,
+  "freq": "매년",
+  "editions": [
+   {
+    "year": 2022,
+    "start": "2022-09-19",
+    "end": "2022-09-21",
+    "date": "September 19-21, 2022",
+    "place": "Singapore (Hybrid)",
+    "link": "https://conferences.miccai.org/2022/en/",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2022-03-01",
+      "abstract": "2022-02-15",
+      "note": ""
+     }
+    ],
+    "submit": "2022-03-01",
+    "abstract": "2022-02-15",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 1831,
+    "accepted": 574,
+    "rate": 0.313489896231567,
+    "rate_source": "https://link.springer.com/book/10.1007/978-3-031-16431-6"
+   },
+   {
+    "year": 2023,
+    "start": "2023-10-09",
+    "end": "2023-10-11",
+    "date": "Oct 9-11, 2023",
+    "place": "Vancouver, Canada (Hybrid)",
+    "link": "https://conferences.miccai.org/2023/en/",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2023-03-09",
+      "abstract": "2023-02-23",
+      "note": ""
+     }
+    ],
+    "submit": "2023-03-09",
+    "abstract": "2023-02-23",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 2250,
+    "accepted": 730,
+    "rate": 0.324444444444444,
+    "rate_source": "https://link.springer.com/book/10.1007/978-3-031-43907-0"
+   },
+   {
+    "year": 2024,
+    "start": "2024-10-07",
+    "end": "2024-10-09",
+    "date": "Oct 7-9, 2024",
+    "place": "Marrakesh, Morocco",
+    "link": "https://conferences.miccai.org/2024/en/",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2024-03-07",
+      "abstract": "2024-02-22",
+      "note": ""
+     }
+    ],
+    "submit": "2024-03-07",
+    "abstract": "2024-02-22",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 2781,
+    "accepted": 857,
+    "rate": 0.308162531463502,
+    "rate_source": "https://link.springer.com/book/10.1007/978-3-031-72378-0"
+   },
+   {
+    "year": 2025,
+    "start": "2025-09-24",
+    "end": "2025-09-26",
+    "date": "Sep 24-26, 2025",
+    "place": "Daejeon, Republic of Korea",
+    "link": "https://conferences.miccai.org/2025/en/default.asp",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2025-02-27",
+      "abstract": "2025-02-13",
+      "note": ""
+     }
+    ],
+    "submit": "2025-02-27",
+    "abstract": "2025-02-13",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 3447,
+    "accepted": 1027,
+    "rate": 0.297940237888019,
+    "rate_source": "https://link.springer.com/book/10.1007/978-3-032-04927-8"
+   },
+   {
+    "year": 2026,
+    "start": "2026-09-28",
+    "end": "2026-09-30",
+    "date": "September 28-30, 2026",
+    "place": "Strasbourg, France",
+    "link": "https://conferences.miccai.org/2026/en/IMPORTANT-DATES.html",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2026-02-26",
+      "abstract": "2026-02-12",
+      "note": ""
+     }
+    ],
+    "submit": "2026-02-26",
+    "abstract": "2026-02-12",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 4402,
+    "accepted": 1167,
+    "rate": 0.265106769650159,
+    "rate_source": "https://link.springer.com/content/pdf/bfm:978-3-032-38059-3%2F1"
+   },
+   {
+    "year": 2027,
+    "start": "2027-09-28",
+    "end": "2027-09-30",
+    "date": "September 28-30, 2027",
+    "place": "Auckland, New Zealand",
+    "link": "https://conferences.miccai.org/2027/en/",
+    "tz": "PT",
+    "deadlines": [
+     {
+      "date": "2027-02-25",
+      "abstract": "2027-02-11",
+      "note": ""
+     }
+    ],
+    "submit": "2027-02-25",
+    "abstract": "2027-02-11",
+    "rebuttal": "2027-05-13",
+    "decision": "2027-06-11",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   }
+  ]
+ },
+ "WACV": {
+  "field": "CV",
+  "full": "IEEE/CVF Winter Conference on Applications of Computer Vision",
+  "score": 0.2,
+  "freq": "매년",
+  "editions": [
+   {
+    "year": 2022,
+    "start": "2022-01-05",
+    "end": "2022-01-07",
+    "date": "January 5-7, 2022",
+    "place": "Waikoloa, Hawaii, USA (Hybrid)",
+    "link": "https://wacv2022.thecvf.com/",
+    "tz": "UTC-7",
+    "deadlines": [
+     {
+      "date": "2021-06-09",
+      "abstract": "",
+      "note": "First round"
+     },
+     {
+      "date": "2021-08-18",
+      "abstract": "",
+      "note": "Second round"
+     }
+    ],
+    "submit": "2021-08-18",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 1172,
+    "accepted": 406,
+    "rate": 0.3464163822525597,
+    "rate_source": "https://drive.google.com/file/d/1m9zdIM2B65w71dAPdp0QlrqZ-dNThBwj/view?usp=sharing"
+   },
+   {
+    "year": 2023,
+    "start": "2023-01-04",
+    "end": "2023-01-06",
+    "date": "January 4-6, 2023",
+    "place": "Waikoloa, Hawaii, USA (Hybrid)",
+    "link": "https://wacv2023.thecvf.com/",
+    "tz": "UTC-7",
+    "deadlines": [
+     {
+      "date": "2022-07-13",
+      "abstract": "2022-07-06",
+      "note": "First round"
+     },
+     {
+      "date": "2022-08-29",
+      "abstract": "2022-08-22",
+      "note": "Second round"
+     }
+    ],
+    "submit": "2022-08-29",
+    "abstract": "2022-08-22",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 1577,
+    "accepted": 641,
+    "rate": 0.4064679771718453,
+    "rate_source": "https://drive.google.com/file/d/12KiaWtyATjm0BlQlJTB0krQr62vAiZsb/view"
+   },
+   {
+    "year": 2024,
+    "start": "2024-01-04",
+    "end": "2024-01-06",
+    "date": "January 4-6, 2024",
+    "place": "Waikoloa, Hawaii, USA (Hybrid)",
+    "link": "https://wacv2024.thecvf.com/",
+    "tz": "UTC-7",
+    "deadlines": [
+     {
+      "date": "2023-06-28",
+      "abstract": "2023-06-21",
+      "note": "First round"
+     },
+     {
+      "date": "2023-08-30",
+      "abstract": "2023-08-23",
+      "note": "Second round"
+     }
+    ],
+    "submit": "2023-08-30",
+    "abstract": "2023-08-23",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   },
+   {
+    "year": 2025,
+    "start": "2025-03-01",
+    "end": "2025-03-03",
+    "date": "March 1-3, 2025",
+    "place": "Tucson, Arizona, USA (Hybrid)",
+    "link": "https://wacv2025.thecvf.com/",
+    "tz": "UTC-7",
+    "deadlines": [
+     {
+      "date": "2024-07-15",
+      "abstract": "",
+      "note": "first round"
+     },
+     {
+      "date": "2024-09-09",
+      "abstract": "",
+      "note": "second round"
+     }
+    ],
+    "submit": "2024-09-09",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 2458,
+    "accepted": 930,
+    "rate": 0.37835638730675347,
+    "rate_source": "https://doi.org/10.1109/WACV61041.2025.00005"
+   },
+   {
+    "year": 2026,
+    "start": "2026-03-08",
+    "end": "2026-03-10",
+    "date": "March 8-10, 2026",
+    "place": "Tucson, Arizona, USA (Hybrid)",
+    "link": "https://wacv.thecvf.com/Conferences/2026",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2025-07-18",
+      "abstract": "2025-07-11",
+      "note": "First round"
+     },
+     {
+      "date": "2025-09-19",
+      "abstract": "2025-09-12",
+      "note": "Second round"
+     }
+    ],
+    "submit": "2025-09-19",
+    "abstract": "2025-09-12",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 2550,
+    "accepted": 832,
+    "rate": 0.3262745098039216,
+    "rate_source": "https://media.eventhosts.cc/Conferences/WACV2026/wacv_2026_program_v18_Digital.pdf"
+   },
+   {
+    "year": 2027,
+    "start": "2027-01-06",
+    "end": "2027-01-08",
+    "date": "Jan 6 - 8, 2027",
+    "place": "Disney Springs, Buena Vista, FL, USA",
+    "link": "https://wacv.thecvf.com/",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2026-06-26",
+      "abstract": "2026-06-19",
+      "note": "First round"
+     },
+     {
+      "date": "2026-08-28",
+      "abstract": "2026-08-21",
+      "note": "Second round"
+     }
+    ],
+    "submit": "2026-08-28",
+    "abstract": "2026-08-21",
+    "rebuttal": "2026-08-28",
+    "decision": "2026-10-14",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   }
+  ]
+ },
+ "ACL": {
+  "field": "NLP",
+  "full": "Annual Meeting of the Association for Computational Linguistics",
+  "score": 1.0,
+  "freq": "매년",
+  "editions": [
+   {
+    "year": 2022,
+    "start": "2022-05-23",
+    "end": "2022-05-25",
+    "date": "May 23-25, 2022",
+    "place": "Dublin, Ireland (Hybrid)",
+    "link": "https://2022.aclweb.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2021-05-15",
+      "abstract": "",
+      "note": "ARR May cycle"
+     },
+     {
+      "date": "2021-06-15",
+      "abstract": "",
+      "note": "ARR June cycle"
+     },
+     {
+      "date": "2021-07-15",
+      "abstract": "",
+      "note": "ARR July cycle"
+     },
+     {
+      "date": "2021-08-15",
+      "abstract": "",
+      "note": "ARR August cycle"
+     },
+     {
+      "date": "2021-09-15",
+      "abstract": "",
+      "note": ""
+     },
+     {
+      "date": "2021-10-15",
+      "abstract": "",
+      "note": ""
+     },
+     {
+      "date": "2021-11-15",
+      "abstract": "",
+      "note": "Final ARR submission"
+     },
+     {
+      "date": "2022-01-15",
+      "abstract": "",
+      "note": "ARR commitment; reviewed papers only"
+     }
+    ],
+    "submit": "2021-11-15",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 3378,
+    "accepted": 701,
+    "rate": 0.207519242155121,
+    "rate_source": "https://aclanthology.org/2022.acl-long.0.pdf"
+   },
+   {
+    "year": 2023,
+    "start": "2023-07-10",
+    "end": "2023-07-12",
+    "date": "July 10-12, 2023",
+    "place": "Toronto, Canada (Hybrid)",
+    "link": "https://2023.aclweb.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2022-12-15",
+      "abstract": "",
+      "note": "ARR submission"
+     },
+     {
+      "date": "2023-01-20",
+      "abstract": "2023-01-13",
+      "note": "Direct submission"
+     },
+     {
+      "date": "2023-03-17",
+      "abstract": "",
+      "note": "ARR commitment; reviewed papers only"
+     }
+    ],
+    "submit": "2023-01-20",
+    "abstract": "2023-01-13",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 4864,
+    "accepted": 1074,
+    "rate": 0.220805921052632,
+    "rate_source": "https://aclanthology.org/2023.acl-long.0.pdf"
+   },
+   {
+    "year": 2024,
+    "start": "2024-08-12",
+    "end": "2024-08-14",
+    "date": "August 12-14, 2024",
+    "place": "Bangkok, Thailand",
+    "link": "https://2024.aclweb.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2024-02-15",
+      "abstract": "",
+      "note": "ARR submission"
+     },
+     {
+      "date": "2024-04-20",
+      "abstract": "",
+      "note": "ARR commitment; reviewed papers only"
+     }
+    ],
+    "submit": "2024-02-15",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 4407,
+    "accepted": 940,
+    "rate": 0.213297027456319,
+    "rate_source": "https://aclanthology.org/2024.acl-long.0.pdf"
+   },
+   {
+    "year": 2025,
+    "start": "2025-07-28",
+    "end": "2025-07-30",
+    "date": "July 28-30, 2025",
+    "place": "Vienna, Austria (Hybrid)",
+    "link": "https://2025.aclweb.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2025-02-15",
+      "abstract": "",
+      "note": "ARR submission"
+     },
+     {
+      "date": "2025-04-20",
+      "abstract": "",
+      "note": "ARR commitment; reviewed papers only"
+     }
+    ],
+    "submit": "2025-02-15",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 8360,
+    "accepted": 1699,
+    "rate": 0.20322966507177,
+    "rate_source": "https://aclanthology.org/2025.acl-long.0.pdf"
+   },
+   {
+    "year": 2026,
+    "start": "2026-07-05",
+    "end": "2026-07-07",
+    "date": "July 5-7, 2026",
+    "place": "San Diego, California, United States (Hybrid)",
+    "link": "https://2026.aclweb.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2025-10-06",
+      "abstract": "",
+      "note": "ARR October cycle"
+     },
+     {
+      "date": "2026-01-05",
+      "abstract": "",
+      "note": "ARR January cycle"
+     },
+     {
+      "date": "2026-03-14",
+      "abstract": "",
+      "note": "ARR commitment; reviewed papers only"
+     }
+    ],
+    "submit": "2026-01-05",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 12148,
+    "accepted": 2296,
+    "rate": 0.189002304906157,
+    "rate_source": "https://aclanthology.org/2026.acl-long.0.pdf"
+   },
+   {
+    "year": 2027,
+    "start": "2027-08-20",
+    "end": "2027-08-22",
+    "date": "August 20-22, 2027",
+    "place": "Kyoto, Japan",
+    "link": "https://2027.aclweb.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2027-01-04",
+      "abstract": "",
+      "note": "ARR Submission"
+     }
+    ],
+    "submit": "2027-01-04",
+    "abstract": "",
+    "rebuttal": "2027-02-18",
+    "decision": "2027-05-07",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   }
+  ]
+ },
+ "EMNLP": {
+  "field": "NLP",
+  "full": "Conference on Empirical Methods in Natural Language Processing",
+  "score": 0.95,
+  "freq": "매년",
+  "editions": [
+   {
+    "year": 2022,
+    "start": "2022-12-09",
+    "end": "2022-12-11",
+    "date": "December 9-11, 2022",
+    "place": "Abu Dhabi (Hybrid)",
+    "link": "https://2022.emnlp.org",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2022-06-24",
+      "abstract": "2022-06-17",
+      "note": "Direct submission"
+     },
+     {
+      "date": "2022-07-24",
+      "abstract": "",
+      "note": "Commitment deadline for papers reviewed by ARR"
+     }
+    ],
+    "submit": "2022-06-24",
+    "abstract": "2022-06-17",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 4190,
+    "accepted": 829,
+    "rate": 0.197852028639618,
+    "rate_source": "https://aclanthology.org/2022.findings-emnlp.0.pdf"
+   },
+   {
+    "year": 2023,
+    "start": "2023-12-08",
+    "end": "2023-12-10",
+    "date": "December 8-10, 2023",
+    "place": "Singapore (Hybrid)",
+    "link": "https://2023.emnlp.org",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2023-06-23",
+      "abstract": "2023-06-16",
+      "note": "Direct submission"
+     },
+     {
+      "date": "2023-06-15",
+      "abstract": "",
+      "note": "ARR submission"
+     },
+     {
+      "date": "2023-08-22",
+      "abstract": "",
+      "note": "Commitment deadline for papers reviewed by ARR"
+     }
+    ],
+    "submit": "2023-06-15",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 4909,
+    "accepted": 1047,
+    "rate": 0.213281727439397,
+    "rate_source": "https://aclanthology.org/2023.emnlp-main.0.pdf"
+   },
+   {
+    "year": 2024,
+    "start": "2024-11-12",
+    "end": "2024-11-14",
+    "date": "November 12-14, 2024",
+    "place": "Miami, Florida, USA (Hybrid)",
+    "link": "https://2024.emnlp.org",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2024-06-15",
+      "abstract": "",
+      "note": "ARR Submission"
+     },
+     {
+      "date": "2024-08-20",
+      "abstract": "",
+      "note": "Commitment deadline for papers reviewed by ARR"
+     }
+    ],
+    "submit": "2024-06-15",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 6105,
+    "accepted": 1271,
+    "rate": 0.208190008190008,
+    "rate_source": "https://aclanthology.org/2024.emnlp-main.0.pdf"
+   },
+   {
+    "year": 2025,
+    "start": "2025-11-05",
+    "end": "2025-11-07",
+    "date": "November 5-7, 2025",
+    "place": "Suzhou, China (Hybrid)",
+    "link": "https://2025.emnlp.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2025-05-19",
+      "abstract": "",
+      "note": "ARR Submission"
+     },
+     {
+      "date": "2025-08-01",
+      "abstract": "",
+      "note": "Commitment deadline for papers reviewed by ARR"
+     }
+    ],
+    "submit": "2025-05-19",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 8174,
+    "accepted": 1811,
+    "rate": 0.22155615365794,
+    "rate_source": "https://aclanthology.org/2025.emnlp-main.0.pdf"
+   },
+   {
+    "year": 2026,
+    "start": "2026-10-25",
+    "end": "2026-10-27",
+    "date": "October 25-27, 2026",
+    "place": "Budapest, Hungary (Hybrid)",
+    "link": "https://2026.emnlp.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2026-05-25",
+      "abstract": "",
+      "note": "ARR Submission"
+     },
+     {
+      "date": "2026-08-02",
+      "abstract": "",
+      "note": "Commitment deadline for papers with ARR reviews and meta-reviews"
+     }
+    ],
+    "submit": "2026-05-25",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   }
+  ]
+ },
+ "NAACL": {
+  "field": "NLP",
+  "full": "North American Chapter of the ACL",
+  "score": 0.7,
+  "freq": "불규칙(22·24·25년)",
+  "editions": [
+   {
+    "year": 2022,
+    "start": "2022-07-11",
+    "end": "2022-07-13",
+    "date": "July 11-13, 2022",
+    "place": "Seattle, Washington, USA (Hybrid)",
+    "link": "https://2022.naacl.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2022-01-15",
+      "abstract": "",
+      "note": "ARR January cycle"
+     },
+     {
+      "date": "2022-03-06",
+      "abstract": "",
+      "note": "Commitment deadline for papers reviewed by ARR"
+     }
+    ],
+    "submit": "2022-01-15",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   },
+   {
+    "year": 2024,
+    "start": "2024-06-17",
+    "end": "2024-06-19",
+    "date": "June 17-19, 2024",
+    "place": "Mexico City, Mexico (Hybrid)",
+    "link": "https://2024.naacl.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2023-12-15",
+      "abstract": "",
+      "note": "ARR Submission"
+     },
+     {
+      "date": "2024-02-20",
+      "abstract": "",
+      "note": "Commitment deadline for papers reviewed by ARR"
+     }
+    ],
+    "submit": "2023-12-15",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 2434,
+    "accepted": 565,
+    "rate": 0.2321281840591619,
+    "rate_source": "https://aclanthology.org/2024.naacl-long.0.pdf"
+   },
+   {
+    "year": 2025,
+    "start": "2025-04-30",
+    "end": "2025-05-02",
+    "date": "April 30-May 2, 2025",
+    "place": "Albuquerque, New Mexico, USA (Hybrid)",
+    "link": "https://2025.naacl.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2024-10-15",
+      "abstract": "",
+      "note": "ARR Submission"
+     },
+     {
+      "date": "2024-12-16",
+      "abstract": "",
+      "note": "Commitment deadline for papers reviewed by ARR"
+     }
+    ],
+    "submit": "2024-10-15",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   },
+   {
+    "year": 2027,
+    "start": "2027-06-01",
+    "end": "2027-06-05",
+    "date": "June 1-5, 2027",
+    "place": "San Francisco, California, USA",
+    "link": "https://2027.naacl.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2026-10-12",
+      "abstract": "",
+      "note": "ARR Submission"
+     },
+     {
+      "date": "2026-12-23",
+      "abstract": "",
+      "note": "NAACL commitment after ARR meta-reviews; reviewed papers only"
+     }
+    ],
+    "submit": "2026-10-12",
+    "abstract": "",
+    "rebuttal": "2026-11-30",
+    "decision": "2027-02-10",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   }
+  ]
+ },
+ "EACL": {
+  "field": "NLP",
+  "full": "European Chapter of the ACL",
+  "score": 0.3,
+  "freq": "불규칙(23·24·26년)",
+  "editions": [
+   {
+    "year": 2023,
+    "start": "2023-05-02",
+    "end": "2023-05-04",
+    "date": "May 2-4, 2023",
+    "place": "Dubrovnik, Croatia (Hybrid)",
+    "link": "https://2023.eacl.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2022-10-20",
+      "abstract": "2022-10-13",
+      "note": "Direct submission"
+     },
+     {
+      "date": "2022-10-15",
+      "abstract": "",
+      "note": "ARR submission"
+     }
+    ],
+    "submit": "2022-10-15",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 1166,
+    "accepted": 281,
+    "rate": 0.2409948542024014,
+    "rate_source": "https://aclanthology.org/2023.findings-eacl.0.pdf"
+   },
+   {
+    "year": 2024,
+    "start": "2024-03-18",
+    "end": "2024-03-20",
+    "date": "March 18-20, 2024",
+    "place": "St. Julians, Malta (Hybrid)",
+    "link": "https://2024.eacl.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2023-10-15",
+      "abstract": "",
+      "note": "ARR Submission"
+     },
+     {
+      "date": "2023-12-20",
+      "abstract": "",
+      "note": "Commitment deadline for papers reviewed by ARR"
+     }
+    ],
+    "submit": "2023-10-15",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 1114,
+    "accepted": 226,
+    "rate": 0.2028725314183124,
+    "rate_source": "https://aclanthology.org/2024.eacl-long.0.pdf"
+   },
+   {
+    "year": 2026,
+    "start": "2026-03-25",
+    "end": "2026-03-27",
+    "date": "March 25-27, 2026",
+    "place": "Rabat, Morocco (Hybrid)",
+    "link": "https://2026.eacl.org/",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2025-10-06",
+      "abstract": "",
+      "note": "ARR Submission"
+     },
+     {
+      "date": "2025-12-14",
+      "abstract": "",
+      "note": "Commitment deadline for papers reviewed by ARR"
+     }
+    ],
+    "submit": "2025-10-06",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 2200,
+    "accepted": 445,
+    "rate": 0.2022727272727273,
+    "rate_source": "https://aclanthology.org/2026.eacl-long.0.pdf"
+   },
+   {
+    "year": 2027,
+    "start": "2027-03-10",
+    "end": "2027-03-12",
+    "date": "March 10-12, 2027",
+    "place": "Athens, Greece",
+    "link": "https://2027.eacl.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2026-08-03",
+      "abstract": "",
+      "note": "ARR Submission"
+     },
+     {
+      "date": "2026-10-11",
+      "abstract": "",
+      "note": "EACL commitment after ARR meta-reviews; reviewed papers only"
+     }
+    ],
+    "submit": "2026-08-03",
+    "abstract": "",
+    "rebuttal": "2026-09-19",
+    "decision": "2026-11-12",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   }
+  ]
+ },
+ "COLING": {
+  "field": "NLP",
+  "full": "International Conference on Computational Linguistics",
+  "score": 0.3,
+  "freq": "불규칙(22·24·25년)",
+  "editions": [
+   {
+    "year": 2022,
+    "start": "2022-10-12",
+    "end": "2022-10-15",
+    "date": "October 12-15, 2022",
+    "place": "Gyeongju, Republic of Korea (Hybrid)",
+    "link": "https://coling2022.org/",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2022-05-17",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2022-05-17",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 2253,
+    "accepted": 632,
+    "rate": 0.280514869063471,
+    "rate_source": "https://aclanthology.org/2022.coling-1.0.pdf"
+   },
+   {
+    "year": 2024,
+    "start": "2024-05-22",
+    "end": "2024-05-24",
+    "date": "May 22-24, 2024",
+    "place": "Torino, Italy (Hybrid)",
+    "link": "https://lrec-coling-2024.lrec-conf.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2023-10-20",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2023-10-20",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 3471,
+    "accepted": 1556,
+    "rate": 0.4482857966004034,
+    "rate_source": "https://iris.unife.it/retrieve/4b9c00a1-45e3-448b-87b5-17a85e8470e1/2561851.pdf"
+   },
+   {
+    "year": 2025,
+    "start": "2025-01-21",
+    "end": "2025-01-24",
+    "date": "January 21-24 (in-person) and 27-28 (virtual), 2025",
+    "place": "Abu Dhabi, UAE / Online",
+    "link": "https://coling2025.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2024-06-15",
+      "abstract": "",
+      "note": "ARR June cycle"
+     },
+     {
+      "date": "2024-08-15",
+      "abstract": "",
+      "note": "ARR August cycle"
+     },
+     {
+      "date": "2024-09-16",
+      "abstract": "",
+      "note": "Direct submission"
+     },
+     {
+      "date": "2024-10-20",
+      "abstract": "",
+      "note": "Commitment deadline for papers reviewed by ARR"
+     }
+    ],
+    "submit": "2024-09-16",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 2723,
+    "accepted": 760,
+    "rate": 0.2791039294895336,
+    "rate_source": "https://aclanthology.org/2025.coling-main.0.pdf"
+   },
+   {
+    "year": 2027,
+    "start": "2027-05-09",
+    "end": "2027-05-14",
+    "date": "May 9-14 (in-person) and 6-7 (virtual), 2027",
+    "place": "Macau SAR, China / Online",
+    "link": "https://2027.coling-iccl.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2026-10-12",
+      "abstract": "",
+      "note": ""
+     },
+     {
+      "date": "2026-12-23",
+      "abstract": "",
+      "note": "Commitment deadline for long research papers reviewed by ARR"
+     }
+    ],
+    "submit": "2026-10-12",
+    "abstract": "",
+    "rebuttal": "2026-11-30",
+    "decision": "2027-02-10",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   }
+  ]
+ },
+ "ICASSP": {
+  "field": "SP",
+  "full": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+  "score": 0.2,
+  "freq": "매년",
+  "editions": [
+   {
+    "year": 2022,
+    "start": "2022-05-07",
+    "end": "2022-05-13",
+    "date": "May 7-13 (Virtual) and May 24-27 (In-person), 2022",
+    "place": "Singapore and Online",
+    "link": "https://2022.ieeeicassp.org",
+    "tz": "UTC+0",
+    "deadlines": [
+     {
+      "date": "2021-10-06",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2021-10-06",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   },
+   {
+    "year": 2023,
+    "start": "2023-06-06",
+    "end": "2023-06-09",
+    "date": "June 6-9, 2023",
+    "place": "Rhodes Island, Greece",
+    "link": "https://2023.ieeeicassp.org",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2022-10-26",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2022-10-26",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   },
+   {
+    "year": 2024,
+    "start": "2024-04-15",
+    "end": "2024-04-19",
+    "date": "April 15-19, 2024",
+    "place": "COEX, Seoul, Korea",
+    "link": "https://2024.ieeeicassp.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2023-09-06",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2023-09-06",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 5796,
+    "accepted": 2812,
+    "rate": 0.485162180814355,
+    "rate_source": "https://github.com/lixin4ever/Conference-Acceptance-Rate"
+   },
+   {
+    "year": 2025,
+    "start": "2025-04-08",
+    "end": "2025-04-11",
+    "date": "April 8-11, 2025",
+    "place": "Hyderabad, India",
+    "link": "https://2025.ieeeicassp.org/",
+    "tz": "UTC-8",
+    "deadlines": [
+     {
+      "date": "2024-09-09",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2024-09-09",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   },
+   {
+    "year": 2026,
+    "start": "2026-05-05",
+    "end": "2026-05-08",
+    "date": "May 5-8, 2026",
+    "place": "Barcelona, Spain",
+    "link": "https://2026.ieeeicassp.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2025-09-17",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2025-09-17",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   },
+   {
+    "year": 2027,
+    "start": "2027-05-16",
+    "end": "2027-05-21",
+    "date": "May 16-21, 2027",
+    "place": "Toronto, Canada",
+    "link": "https://2027.ieeeicassp.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2026-09-23",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2026-09-23",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "2027-01-13",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   }
+  ]
+ },
+ "INTERSPEECH": {
+  "field": "SP",
+  "full": "Annual Conference of the International Speech Communication Association",
+  "score": 0.2,
+  "freq": "매년",
+  "editions": [
+   {
+    "year": 2022,
+    "start": "2022-09-19",
+    "end": "2022-09-22",
+    "date": "September 19-22, 2022",
+    "place": "Incheon, South Korea and Online",
+    "link": "https://www.interspeech2022.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2022-03-21",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2022-03-21",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 2140,
+    "accepted": 1102,
+    "rate": 0.514953271028037,
+    "rate_source": "https://www.isca-archive.org/interspeech_2022/interspeech_2022.pdf"
+   },
+   {
+    "year": 2023,
+    "start": "2023-08-21",
+    "end": "2023-08-24",
+    "date": "August 21-24, 2023",
+    "place": "Dublin, Ireland",
+    "link": "https://www.interspeech2023.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2023-03-01",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2023-03-01",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 2207,
+    "accepted": 1097,
+    "rate": 0.497054825555052,
+    "rate_source": "https://www.isca-archive.org/interspeech_2023/intro.pdf"
+   },
+   {
+    "year": 2024,
+    "start": "2024-09-02",
+    "end": "2024-09-05",
+    "date": "September 2-5, 2024",
+    "place": "Greece",
+    "link": "https://www.interspeech2024.org/",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2024-03-02",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2024-03-02",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 2138,
+    "accepted": 1029,
+    "rate": 0.481290926099158,
+    "rate_source": "https://www.isca-archive.org/interspeech_2024/booklet.pdf"
+   },
+   {
+    "year": 2025,
+    "start": "2025-08-18",
+    "end": "2025-08-21",
+    "date": "August 18-21, 2025",
+    "place": "Rotterdam, Netherlands",
+    "link": "https://www.interspeech2025.org/home",
+    "tz": "UTC-12",
+    "deadlines": [
+     {
+      "date": "2025-02-12",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2025-02-12",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 2333,
+    "accepted": 1164,
+    "rate": 0.498928418345478,
+    "rate_source": "https://www.isca-archive.org/interspeech_2025/booklet.pdf"
+   },
+   {
+    "year": 2026,
+    "start": "2026-09-28",
+    "end": "2026-10-01",
+    "date": "September 28 - October 1, 2026",
+    "place": "Sydney, Australia",
+    "link": "https://interspeech2026.org/",
+    "tz": "AoE",
+    "deadlines": [
+     {
+      "date": "2026-02-25",
+      "abstract": "",
+      "note": ""
+     }
+    ],
+    "submit": "2026-02-25",
+    "abstract": "",
+    "rebuttal": "",
+    "decision": "",
+    "submitted": 3028,
+    "accepted": 1360,
+    "rate": 0.449141347424042,
+    "rate_source": "https://www.isca-archive.org/interspeech_2026/booklet.pdf"
+   },
+   {
+    "year": 2027,
+    "start": "2027-08-29",
+    "end": "2027-09-02",
+    "date": "August 29 - September 2, 2027",
+    "place": "São Paulo, Brazil",
+    "link": "https://interspeech2027.org/",
+    "tz": "UTC+0",
+    "deadlines": [
+     {
+      "date": "2027-02-10",
+      "abstract": "",
+      "note": "Regular papers; rebuttal April 13-20. Date-only milestones use AoE end-of-day convention, converted to UTC."
+     }
+    ],
+    "submit": "2027-02-10",
+    "abstract": "",
+    "rebuttal": "2027-04-21",
+    "decision": "2027-06-03",
+    "submitted": null,
+    "accepted": null,
+    "rate": null,
+    "rate_source": null
+   }
+  ]
+ }
+}

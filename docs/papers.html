@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>논문 지도 | AI 학회 2026</title><meta name="description" content="2026년 17개 AI 학회 논문을 내용이 비슷한 순으로 배치한 지도"><meta property="og:title" content="논문 지도 | AI 학회 2026"><meta property="og:description" content="2026년 17개 AI 학회 논문을 내용이 비슷한 순으로 배치한 지도">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0e15'/%3E%3Ccircle cx='11' cy='19' r='5' fill='%23f0a35a'/%3E%3Ccircle cx='21' cy='12' r='4' fill='%23338ced'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css"></head><body>
+<main class="wrap"><h1>2026년 논문 지도</h1><p class="lede">내용이 비슷한 논문끼리 가까이 있습니다. 끌어서 움직이고, 휠이나 두 손가락으로 확대하고, 점을 눌러 논문을 여세요.</p>
+<div class="bar"><input type="search" id="q" placeholder="제목 검색 (영어)" aria-label="제목 검색" style="flex:1 1 220px"><select id="v" aria-label="학회"></select><select id="t" aria-label="주제"></select><button class="btn" id="reset" style="padding:7px 16px">초기화</button><span class="muted" id="n" role="status"></span></div>
+<div class="explore"><div class="mapw"><canvas id="map" aria-label="논문 지도. 같은 논문을 옆 목록에서도 고를 수 있다."></canvas><div class="z"><button id="zi" aria-label="확대">+</button><button id="zo" aria-label="축소">−</button></div><div id="lg"></div></div>
+<div><div id="detail"></div><ul class="plist" id="list"></ul><button class="btn" id="more" style="margin-top:14px">더 보기</button></div></div></main>
+<script type="module">
+import {$,el,site,chrome,PaperMap,loadMap,loadPapers,topicLabels,mapLegend,tip,ML,fmt} from './app.js';
+chrome();
+const [S,d]=await Promise.all([site(),loadMap()]); let P=null;
+$('#lg').append(mapLegend(S));
+const cnt=(a,k)=>{const c=Array(k).fill(0);a.forEach(x=>c[x]++);return c}, cv=cnt(d.v,S.order.length), ct=cnt(d.t,S.topics.length);
+$('#v').append(el('option',{value:''},'모든 학회'),...S.fields.map(([k,n])=>el('optgroup',{label:n},el('option',{value:'f:'+k},n+' 전체'),S.order.map((v,i)=>S.cycles[v].field===k&&cv[i]?el('option',{value:v},`${v} (${cv[i].toLocaleString()})`):null))));
+$('#t').append(el('option',{value:''},'모든 주제'),...S.topics.map((t,i)=>ct[i]?el('option',{value:t.id},`${t.ko} (${ct[i].toLocaleString()})`):null));
+const map=new PaperMap($('#map'),d,S,{interactive:true,onPick:i=>pick(i),onHover:(e,i)=>i<0||!P?tip():tip(e,P[i][0],[`${S.order[d.v[i]]} · ${S.topics[d.t[i]].ko}`])}); map.labels=topicLabels(d,S);
+const h=new URLSearchParams(location.hash.slice(1)); for(const k of ['v','t','q'])if(h.get(k))$('#'+k).value=h.get(k);
+let hit=[],shown=0;
+function row(i){return el('li',{},el('button',{onclick:()=>pick(i,true)},el('span',{class:'t'},P[i][0]),el('span',{class:'m'},`${S.order[d.v[i]]} · ${S.topics[d.t[i]].ko}`)))}
+function more(){$('#list').append(...hit.slice(shown,shown+40).map(row));shown+=40;$('#more').hidden=shown>=hit.length}
+function apply(){const v=$('#v').value,t=$('#t').value,q=$('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+ const on=new Uint8Array(d.n);hit=[];for(let i=0;i<d.n;i++){const n=S.order[d.v[i]];if(v&&(v[1]===':'?S.cycles[n].field!==v.slice(2):n!==v))continue;if(t&&S.topics[d.t[i]].id!==t)continue;if(q.length){if(!P)continue;const s=P[i][0].toLowerCase();if(!q.every(w=>s.includes(w)))continue}on[i]=1;hit.push(i)}
+ map.on=(v||t||q.length)?on:null;map.draw();$('#n').textContent=`${hit.length.toLocaleString()}편`;
+ const u=new URLSearchParams();if(v)u.set('v',v);if(t)u.set('t',t);if(q.length)u.set('q',$('#q').value.trim());history.replaceState(null,'','#'+u);
+ if(P){$('#list').replaceChildren();shown=0;more();if(!hit.length)$('#list').append(el('li',{class:'muted',style:'padding:14px 4px'},'조건에 맞는 논문이 없습니다. 검색어를 줄이거나 초기화해 보세요.'))}}
+function pick(i,center){if(!P)return;map.sel=i;if(center){map.k=Math.max(map.k,5);map.cx=d.x[i]/4095;map.cy=d.y[i]/4095}map.draw();const p=P[i],v=S.order[d.v[i]];
+ $('#detail').replaceChildren(el('div',{class:'card'},el('div',{class:'muted'},`${v} 2026 · ${S.topics[d.t[i]].ko}`),el('h3',{},p[0]),el('dl',{},S.metrics.map((m,j)=>[m,p[j+2]]).filter(x=>x[1]!=null&&x[0]!=='abstract_words').map(([m,x])=>el('div',{},el('dt',{},ML[m]),el('dd',{},fmt(x))))),el('div',{class:'pills'},el('a',{class:'btn',href:'https://'+p[1],target:'_blank',rel:'noopener'},'원문 페이지'),el('a',{class:'btn',href:'venues.html#'+v},v+' 통계'))));
+ if(!center||innerWidth<=860)$('#detail').scrollIntoView({block:'nearest'})}
+for(const k of ['v','t'])$('#'+k).onchange=apply; let tm;$('#q').oninput=()=>{clearTimeout(tm);tm=setTimeout(apply,160)};
+$('#reset').onclick=()=>{for(const k of ['v','t','q'])$('#'+k).value='';map.k=1;map.cx=map.cy=.5;map.sel=-1;$('#detail').replaceChildren();apply()};
+$('#zi').onclick=()=>map.zoom(1.6);$('#zo').onclick=()=>map.zoom(1/1.6);$('#more').onclick=more;
+apply();$('#list').append(el('li',{class:'muted',style:'padding:14px 4px'},'논문 목록을 불러오는 중…'));P=await loadPapers();apply();
+</script></body></html>

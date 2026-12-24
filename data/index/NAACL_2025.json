@@ -1,0 +1,5028 @@
+[
+{
+"title": "Understanding Figurative Meaning through Explainable Visual Entailment",
+"url": "https://aclanthology.org/2025.naacl-long.1/",
+"pdf": "https://aclanthology.org/2025.naacl-long.1.pdf",
+"sub": "long",
+"id": "NAACL2025-00001"
+},
+{
+"title": "Benchmarking Distributional Alignment of Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.2/",
+"pdf": "https://aclanthology.org/2025.naacl-long.2.pdf",
+"sub": "long",
+"id": "NAACL2025-00002"
+},
+{
+"title": "World Models with Hints of Large Language Models for Goal Achieving",
+"url": "https://aclanthology.org/2025.naacl-long.3/",
+"pdf": "https://aclanthology.org/2025.naacl-long.3.pdf",
+"sub": "long",
+"id": "NAACL2025-00003"
+},
+{
+"title": "CogLM: Tracking Cognitive Development of Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.4/",
+"pdf": "https://aclanthology.org/2025.naacl-long.4.pdf",
+"sub": "long",
+"id": "NAACL2025-00004"
+},
+{
+"title": "Improving and Assessing the Fidelity of Large Language Models Alignment to Online Communities",
+"url": "https://aclanthology.org/2025.naacl-long.5/",
+"pdf": "https://aclanthology.org/2025.naacl-long.5.pdf",
+"sub": "long",
+"id": "NAACL2025-00005"
+},
+{
+"title": "Improving Retrospective Language Agents via Joint Policy Gradient Optimization",
+"url": "https://aclanthology.org/2025.naacl-long.6/",
+"pdf": "https://aclanthology.org/2025.naacl-long.6.pdf",
+"sub": "long",
+"id": "NAACL2025-00006"
+},
+{
+"title": "CodexGraph: Bridging Large Language Models and Code Repositories via Code Graph Databases",
+"url": "https://aclanthology.org/2025.naacl-long.7/",
+"pdf": "https://aclanthology.org/2025.naacl-long.7.pdf",
+"sub": "long",
+"id": "NAACL2025-00007"
+},
+{
+"title": "Instantly Learning Preference Alignment via In-context DPO",
+"url": "https://aclanthology.org/2025.naacl-long.8/",
+"pdf": "https://aclanthology.org/2025.naacl-long.8.pdf",
+"sub": "long",
+"id": "NAACL2025-00008"
+},
+{
+"title": "ALTER: Augmentation for Large-Table-Based Reasoning",
+"url": "https://aclanthology.org/2025.naacl-long.9/",
+"pdf": "https://aclanthology.org/2025.naacl-long.9.pdf",
+"sub": "long",
+"id": "NAACL2025-00009"
+},
+{
+"title": "What the #?*!: Disentangling Hate Across Target Identities",
+"url": "https://aclanthology.org/2025.naacl-long.10/",
+"pdf": "https://aclanthology.org/2025.naacl-long.10.pdf",
+"sub": "long",
+"id": "NAACL2025-00010"
+},
+{
+"title": "MAD Speech: Measures of Acoustic Diversity of Speech",
+"url": "https://aclanthology.org/2025.naacl-long.11/",
+"pdf": "https://aclanthology.org/2025.naacl-long.11.pdf",
+"sub": "long",
+"id": "NAACL2025-00011"
+},
+{
+"title": "The Russian-focused embedders’ exploration: ruMTEB benchmark and Russian embedding model design",
+"url": "https://aclanthology.org/2025.naacl-long.12/",
+"pdf": "https://aclanthology.org/2025.naacl-long.12.pdf",
+"sub": "long",
+"id": "NAACL2025-00012"
+},
+{
+"title": "PRACTIQ: A Practical Conversational Text-to-SQL dataset with Ambiguous and Unanswerable Queries",
+"url": "https://aclanthology.org/2025.naacl-long.13/",
+"pdf": "https://aclanthology.org/2025.naacl-long.13.pdf",
+"sub": "long",
+"id": "NAACL2025-00013"
+},
+{
+"title": "MIRAGE-Bench: Automatic Multilingual Benchmark Arena for Retrieval-Augmented Generation Systems",
+"url": "https://aclanthology.org/2025.naacl-long.14/",
+"pdf": "https://aclanthology.org/2025.naacl-long.14.pdf",
+"sub": "long",
+"id": "NAACL2025-00014"
+},
+{
+"title": "LLMs Are Biased Towards Output Formats! Systematically Evaluating and Mitigating Output Format Bias of LLMs",
+"url": "https://aclanthology.org/2025.naacl-long.15/",
+"pdf": "https://aclanthology.org/2025.naacl-long.15.pdf",
+"sub": "long",
+"id": "NAACL2025-00015"
+},
+{
+"title": "The Impact of Visual Information in Chinese Characters: Evaluating Large Models’ Ability to Recognize and Utilize Radicals",
+"url": "https://aclanthology.org/2025.naacl-long.16/",
+"pdf": "https://aclanthology.org/2025.naacl-long.16.pdf",
+"sub": "long",
+"id": "NAACL2025-00016"
+},
+{
+"title": "PromptRefine: Enhancing Few-Shot Performance on Low-Resource Indic Languages with Example Selection from related Example Banks",
+"url": "https://aclanthology.org/2025.naacl-long.17/",
+"pdf": "https://aclanthology.org/2025.naacl-long.17.pdf",
+"sub": "long",
+"id": "NAACL2025-00017"
+},
+{
+"title": "Unlocking Decoding-time Controllability: Gradient-Free Multi-Objective Alignment with Contrastive Prompts",
+"url": "https://aclanthology.org/2025.naacl-long.18/",
+"pdf": "https://aclanthology.org/2025.naacl-long.18.pdf",
+"sub": "long",
+"id": "NAACL2025-00018"
+},
+{
+"title": "Fingerspelling within Sign Language Translation",
+"url": "https://aclanthology.org/2025.naacl-long.19/",
+"pdf": "https://aclanthology.org/2025.naacl-long.19.pdf",
+"sub": "long",
+"id": "NAACL2025-00019"
+},
+{
+"title": "MoDS: Moderating a Mixture of Document Speakers to Summarize Debatable Queries in Document Collections",
+"url": "https://aclanthology.org/2025.naacl-long.20/",
+"pdf": "https://aclanthology.org/2025.naacl-long.20.pdf",
+"sub": "long",
+"id": "NAACL2025-00020"
+},
+{
+"title": "Aligning Sentence Simplification with ESL Learner’s Proficiency for Language Acquisition",
+"url": "https://aclanthology.org/2025.naacl-long.21/",
+"pdf": "https://aclanthology.org/2025.naacl-long.21.pdf",
+"sub": "long",
+"id": "NAACL2025-00021"
+},
+{
+"title": "PeerQA: A Scientific Question Answering Dataset from Peer Reviews",
+"url": "https://aclanthology.org/2025.naacl-long.22/",
+"pdf": "https://aclanthology.org/2025.naacl-long.22.pdf",
+"sub": "long",
+"id": "NAACL2025-00022"
+},
+{
+"title": "ALiiCE: Evaluating Positional Fine-grained Citation Generation",
+"url": "https://aclanthology.org/2025.naacl-long.23/",
+"pdf": "https://aclanthology.org/2025.naacl-long.23.pdf",
+"sub": "long",
+"id": "NAACL2025-00023"
+},
+{
+"title": "An LLM-Based Approach for Insight Generation in Data Analysis",
+"url": "https://aclanthology.org/2025.naacl-long.24/",
+"pdf": "https://aclanthology.org/2025.naacl-long.24.pdf",
+"sub": "long",
+"id": "NAACL2025-00024"
+},
+{
+"title": "WebQuality: A Large-scale Multi-modal Web Page Quality Assessment Dataset with Multiple Scoring Dimensions",
+"url": "https://aclanthology.org/2025.naacl-long.25/",
+"pdf": "https://aclanthology.org/2025.naacl-long.25.pdf",
+"sub": "long",
+"id": "NAACL2025-00025"
+},
+{
+"title": "UFO: A UI-Focused Agent for Windows OS Interaction",
+"url": "https://aclanthology.org/2025.naacl-long.26/",
+"pdf": "https://aclanthology.org/2025.naacl-long.26.pdf",
+"sub": "long",
+"id": "NAACL2025-00026"
+},
+{
+"title": "Is your benchmark truly adversarial? AdvScore: Evaluating Human-Grounded Adversarialness",
+"url": "https://aclanthology.org/2025.naacl-long.27/",
+"pdf": "https://aclanthology.org/2025.naacl-long.27.pdf",
+"sub": "long",
+"id": "NAACL2025-00027"
+},
+{
+"title": "Fact-Aware Multimodal Retrieval Augmentation for Accurate Medical Radiology Report Generation",
+"url": "https://aclanthology.org/2025.naacl-long.28/",
+"pdf": "https://aclanthology.org/2025.naacl-long.28.pdf",
+"sub": "long",
+"id": "NAACL2025-00028"
+},
+{
+"title": "On Behalf of the Stakeholders: Trends in NLP Model Interpretability in the Era of LLMs",
+"url": "https://aclanthology.org/2025.naacl-long.29/",
+"pdf": "https://aclanthology.org/2025.naacl-long.29.pdf",
+"sub": "long",
+"id": "NAACL2025-00029"
+},
+{
+"title": "Direct Preference Optimization of Video Large Multimodal Models from Language Model Reward",
+"url": "https://aclanthology.org/2025.naacl-long.30/",
+"pdf": "https://aclanthology.org/2025.naacl-long.30.pdf",
+"sub": "long",
+"id": "NAACL2025-00030"
+},
+{
+"title": "FlexiGPT: Pruning and Extending Large Language Models with Low-Rank Weight Sharing",
+"url": "https://aclanthology.org/2025.naacl-long.31/",
+"pdf": "https://aclanthology.org/2025.naacl-long.31.pdf",
+"sub": "long",
+"id": "NAACL2025-00031"
+},
+{
+"title": "Conformalized Answer Set Prediction for Knowledge Graph Embedding",
+"url": "https://aclanthology.org/2025.naacl-long.32/",
+"pdf": "https://aclanthology.org/2025.naacl-long.32.pdf",
+"sub": "long",
+"id": "NAACL2025-00032"
+},
+{
+"title": "Parameter-free and Accessible Prompt Learning to Enhance Adversarial Robustness for Pre-trained Vision-Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.33/",
+"pdf": "https://aclanthology.org/2025.naacl-long.33.pdf",
+"sub": "long",
+"id": "NAACL2025-00033"
+},
+{
+"title": "Fine-grained Fallacy Detection with Human Label Variation",
+"url": "https://aclanthology.org/2025.naacl-long.34/",
+"pdf": "https://aclanthology.org/2025.naacl-long.34.pdf",
+"sub": "long",
+"id": "NAACL2025-00034"
+},
+{
+"title": "Does Liking Yellow Imply Driving a School Bus? Semantic Leakage in Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.35/",
+"pdf": "https://aclanthology.org/2025.naacl-long.35.pdf",
+"sub": "long",
+"id": "NAACL2025-00035"
+},
+{
+"title": "SELFGOAL: Your Language Agents Already Know How to Achieve High-level Goals",
+"url": "https://aclanthology.org/2025.naacl-long.36/",
+"pdf": "https://aclanthology.org/2025.naacl-long.36.pdf",
+"sub": "long",
+"id": "NAACL2025-00036"
+},
+{
+"title": "Familiarity: Better Evaluation of Zero-Shot Named Entity Recognition by Quantifying Label Shifts in Synthetic Training Data",
+"url": "https://aclanthology.org/2025.naacl-long.37/",
+"pdf": "https://aclanthology.org/2025.naacl-long.37.pdf",
+"sub": "long",
+"id": "NAACL2025-00037"
+},
+{
+"title": "Learning to Summarize from LLM-generated Feedback",
+"url": "https://aclanthology.org/2025.naacl-long.38/",
+"pdf": "https://aclanthology.org/2025.naacl-long.38.pdf",
+"sub": "long",
+"id": "NAACL2025-00038"
+},
+{
+"title": "Hybrid Graphs for Table-and-Text based Question Answering using LLMs",
+"url": "https://aclanthology.org/2025.naacl-long.39/",
+"pdf": "https://aclanthology.org/2025.naacl-long.39.pdf",
+"sub": "long",
+"id": "NAACL2025-00039"
+},
+{
+"title": "CFinBench: A Comprehensive Chinese Financial Benchmark for Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.40/",
+"pdf": "https://aclanthology.org/2025.naacl-long.40.pdf",
+"sub": "long",
+"id": "NAACL2025-00040"
+},
+{
+"title": "LLM-Based Explicit Models of Opponents for Multi-Agent Games",
+"url": "https://aclanthology.org/2025.naacl-long.41/",
+"pdf": "https://aclanthology.org/2025.naacl-long.41.pdf",
+"sub": "long",
+"id": "NAACL2025-00041"
+},
+{
+"title": "SeqAR: Jailbreak LLMs with Sequential Auto-Generated Characters",
+"url": "https://aclanthology.org/2025.naacl-long.42/",
+"pdf": "https://aclanthology.org/2025.naacl-long.42.pdf",
+"sub": "long",
+"id": "NAACL2025-00042"
+},
+{
+"title": "JMMMU: A Japanese Massive Multi-discipline Multimodal Understanding Benchmark for Culture-aware Evaluation",
+"url": "https://aclanthology.org/2025.naacl-long.43/",
+"pdf": "https://aclanthology.org/2025.naacl-long.43.pdf",
+"sub": "long",
+"id": "NAACL2025-00043"
+},
+{
+"title": "EASYTOOL: Enhancing LLM-based Agents with Concise Tool Instruction",
+"url": "https://aclanthology.org/2025.naacl-long.44/",
+"pdf": "https://aclanthology.org/2025.naacl-long.44.pdf",
+"sub": "long",
+"id": "NAACL2025-00044"
+},
+{
+"title": "Decoding Hate: Exploring Language Models’ Reactions to Hate Speech",
+"url": "https://aclanthology.org/2025.naacl-long.45/",
+"pdf": "https://aclanthology.org/2025.naacl-long.45.pdf",
+"sub": "long",
+"id": "NAACL2025-00045"
+},
+{
+"title": "Babysit A Language Model From Scratch: Interactive Language Learning by Trials and Demonstrations",
+"url": "https://aclanthology.org/2025.naacl-long.46/",
+"pdf": "https://aclanthology.org/2025.naacl-long.46.pdf",
+"sub": "long",
+"id": "NAACL2025-00046"
+},
+{
+"title": "MoCE: Adaptive Mixture of Contextualization Experts for Byte-based Neural Machine Translation",
+"url": "https://aclanthology.org/2025.naacl-long.47/",
+"pdf": "https://aclanthology.org/2025.naacl-long.47.pdf",
+"sub": "long",
+"id": "NAACL2025-00047"
+},
+{
+"title": "LLM-Human Pipeline for Cultural Grounding of Conversations",
+"url": "https://aclanthology.org/2025.naacl-long.48/",
+"pdf": "https://aclanthology.org/2025.naacl-long.48.pdf",
+"sub": "long",
+"id": "NAACL2025-00048"
+},
+{
+"title": "ACCESS : A Benchmark for Abstract Causal Event Discovery and Reasoning",
+"url": "https://aclanthology.org/2025.naacl-long.49/",
+"pdf": "https://aclanthology.org/2025.naacl-long.49.pdf",
+"sub": "long",
+"id": "NAACL2025-00049"
+},
+{
+"title": "Unmasking Implicit Bias: Evaluating Persona-Prompted LLM Responses in Power-Disparate Social Scenarios",
+"url": "https://aclanthology.org/2025.naacl-long.50/",
+"pdf": "https://aclanthology.org/2025.naacl-long.50.pdf",
+"sub": "long",
+"id": "NAACL2025-00050"
+},
+{
+"title": "GloCOM: A Short Text Neural Topic Model via Global Clustering Context",
+"url": "https://aclanthology.org/2025.naacl-long.51/",
+"pdf": "https://aclanthology.org/2025.naacl-long.51.pdf",
+"sub": "long",
+"id": "NAACL2025-00051"
+},
+{
+"title": "Reversed Attention: On The Gradient Descent Of Attention Layers In GPT",
+"url": "https://aclanthology.org/2025.naacl-long.52/",
+"pdf": "https://aclanthology.org/2025.naacl-long.52.pdf",
+"sub": "long",
+"id": "NAACL2025-00052"
+},
+{
+"title": "Self-Harmonized Chain of Thought",
+"url": "https://aclanthology.org/2025.naacl-long.53/",
+"pdf": "https://aclanthology.org/2025.naacl-long.53.pdf",
+"sub": "long",
+"id": "NAACL2025-00053"
+},
+{
+"title": "AnaScore: Understanding Semantic Parallelism in Proportional Analogies",
+"url": "https://aclanthology.org/2025.naacl-long.54/",
+"pdf": "https://aclanthology.org/2025.naacl-long.54.pdf",
+"sub": "long",
+"id": "NAACL2025-00054"
+},
+{
+"title": "Generating Complex Question Decompositions in the Face of Distribution Shifts",
+"url": "https://aclanthology.org/2025.naacl-long.55/",
+"pdf": "https://aclanthology.org/2025.naacl-long.55.pdf",
+"sub": "long",
+"id": "NAACL2025-00055"
+},
+{
+"title": "Diversify-verify-adapt: Efficient and Robust Retrieval-Augmented Ambiguous Question Answering",
+"url": "https://aclanthology.org/2025.naacl-long.56/",
+"pdf": "https://aclanthology.org/2025.naacl-long.56.pdf",
+"sub": "long",
+"id": "NAACL2025-00056"
+},
+{
+"title": "Unifying AI Tutor Evaluation: An Evaluation Taxonomy for Pedagogical Ability Assessment of LLM-Powered AI Tutors",
+"url": "https://aclanthology.org/2025.naacl-long.57/",
+"pdf": "https://aclanthology.org/2025.naacl-long.57.pdf",
+"sub": "long",
+"id": "NAACL2025-00057"
+},
+{
+"title": "Where is the answer? An empirical study of positional bias for parametric knowledge extraction in language model",
+"url": "https://aclanthology.org/2025.naacl-long.58/",
+"pdf": "https://aclanthology.org/2025.naacl-long.58.pdf",
+"sub": "long",
+"id": "NAACL2025-00058"
+},
+{
+"title": "Evaluating Morphological Compositional Generalization in Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.59/",
+"pdf": "https://aclanthology.org/2025.naacl-long.59.pdf",
+"sub": "long",
+"id": "NAACL2025-00059"
+},
+{
+"title": "Balancing Forget Quality and Model Utility: A Reverse KL-Divergence Knowledge Distillation Approach for Better Unlearning in LLMs",
+"url": "https://aclanthology.org/2025.naacl-long.60/",
+"pdf": "https://aclanthology.org/2025.naacl-long.60.pdf",
+"sub": "long",
+"id": "NAACL2025-00060"
+},
+{
+"title": "AgentMove: A Large Language Model based Agentic Framework for Zero-shot Next Location Prediction",
+"url": "https://aclanthology.org/2025.naacl-long.61/",
+"pdf": "https://aclanthology.org/2025.naacl-long.61.pdf",
+"sub": "long",
+"id": "NAACL2025-00061"
+},
+{
+"title": "Embedding derived animacy rankings offer insights into the sources of grammatical animacy",
+"url": "https://aclanthology.org/2025.naacl-long.62/",
+"pdf": "https://aclanthology.org/2025.naacl-long.62.pdf",
+"sub": "long",
+"id": "NAACL2025-00062"
+},
+{
+"title": "Generating Long-form Story Using Dynamic Hierarchical Outlining with Memory-Enhancement",
+"url": "https://aclanthology.org/2025.naacl-long.63/",
+"pdf": "https://aclanthology.org/2025.naacl-long.63.pdf",
+"sub": "long",
+"id": "NAACL2025-00063"
+},
+{
+"title": "Little Giants: Synthesizing High-Quality Embedding Data at Scale",
+"url": "https://aclanthology.org/2025.naacl-long.64/",
+"pdf": "https://aclanthology.org/2025.naacl-long.64.pdf",
+"sub": "long",
+"id": "NAACL2025-00064"
+},
+{
+"title": "Can LLMs Convert Graphs to Text-Attributed Graphs?",
+"url": "https://aclanthology.org/2025.naacl-long.65/",
+"pdf": "https://aclanthology.org/2025.naacl-long.65.pdf",
+"sub": "long",
+"id": "NAACL2025-00065"
+},
+{
+"title": "Forest for the Trees: Overarching Prompting Evokes High-Level Reasoning in Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.66/",
+"pdf": "https://aclanthology.org/2025.naacl-long.66.pdf",
+"sub": "long",
+"id": "NAACL2025-00066"
+},
+{
+"title": "On the Role of Speech Data in Reducing Toxicity Detection Bias",
+"url": "https://aclanthology.org/2025.naacl-long.67/",
+"pdf": "https://aclanthology.org/2025.naacl-long.67.pdf",
+"sub": "long",
+"id": "NAACL2025-00067"
+},
+{
+"title": "ITALIC: An Italian Culture-Aware Natural Language Benchmark",
+"url": "https://aclanthology.org/2025.naacl-long.68/",
+"pdf": "https://aclanthology.org/2025.naacl-long.68.pdf",
+"sub": "long",
+"id": "NAACL2025-00068"
+},
+{
+"title": "RAP: A Metric for Balancing Repetition and Performance in Open-Source Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.69/",
+"pdf": "https://aclanthology.org/2025.naacl-long.69.pdf",
+"sub": "long",
+"id": "NAACL2025-00069"
+},
+{
+"title": "Improving Data Annotation for Low-Resource Relation Extraction with Logical Rule-Augmented Collaborative Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.70/",
+"pdf": "https://aclanthology.org/2025.naacl-long.70.pdf",
+"sub": "long",
+"id": "NAACL2025-00070"
+},
+{
+"title": "CompAct: Compressed Activations for Memory-Efficient LLM Training",
+"url": "https://aclanthology.org/2025.naacl-long.71/",
+"pdf": "https://aclanthology.org/2025.naacl-long.71.pdf",
+"sub": "long",
+"id": "NAACL2025-00071"
+},
+{
+"title": "Large Language Models Are Cross-Lingual Knowledge-Free Reasoners",
+"url": "https://aclanthology.org/2025.naacl-long.72/",
+"pdf": "https://aclanthology.org/2025.naacl-long.72.pdf",
+"sub": "long",
+"id": "NAACL2025-00072"
+},
+{
+"title": "What Did I Do Wrong? Quantifying LLMs’ Sensitivity and Consistency to Prompt Engineering",
+"url": "https://aclanthology.org/2025.naacl-long.73/",
+"pdf": "https://aclanthology.org/2025.naacl-long.73.pdf",
+"sub": "long",
+"id": "NAACL2025-00073"
+},
+{
+"title": "Detect, Disambiguate, and Translate: On-Demand Visual Reasoning for Multimodal Machine Translation with Large Vision-Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.74/",
+"pdf": "https://aclanthology.org/2025.naacl-long.74.pdf",
+"sub": "long",
+"id": "NAACL2025-00074"
+},
+{
+"title": "Mitigating Hallucinations in Multi-modal Large Language Models via Image Token Attention-Guided Decoding",
+"url": "https://aclanthology.org/2025.naacl-long.75/",
+"pdf": "https://aclanthology.org/2025.naacl-long.75.pdf",
+"sub": "long",
+"id": "NAACL2025-00075"
+},
+{
+"title": "A Multi-modal Large Language Model with Graph-of-Thought for Effective Recommendation",
+"url": "https://aclanthology.org/2025.naacl-long.76/",
+"pdf": "https://aclanthology.org/2025.naacl-long.76.pdf",
+"sub": "long",
+"id": "NAACL2025-00076"
+},
+{
+"title": "Investigating Human Values in Online Communities",
+"url": "https://aclanthology.org/2025.naacl-long.77/",
+"pdf": "https://aclanthology.org/2025.naacl-long.77.pdf",
+"sub": "long",
+"id": "NAACL2025-00077"
+},
+{
+"title": "Pointwise Mutual Information as a Performance Gauge for Retrieval-Augmented Generation",
+"url": "https://aclanthology.org/2025.naacl-long.78/",
+"pdf": "https://aclanthology.org/2025.naacl-long.78.pdf",
+"sub": "long",
+"id": "NAACL2025-00078"
+},
+{
+"title": "MATO: A Model-Agnostic Training Optimization for Aspect Sentiment Triplet Extraction",
+"url": "https://aclanthology.org/2025.naacl-long.79/",
+"pdf": "https://aclanthology.org/2025.naacl-long.79.pdf",
+"sub": "long",
+"id": "NAACL2025-00079"
+},
+{
+"title": "Dynamic Data Mixing Maximizes Instruction Tuning for Mixture-of-Experts",
+"url": "https://aclanthology.org/2025.naacl-long.80/",
+"pdf": "https://aclanthology.org/2025.naacl-long.80.pdf",
+"sub": "long",
+"id": "NAACL2025-00080"
+},
+{
+"title": "EmoDynamiX: Emotional Support Dialogue Strategy Prediction by Modelling MiXed Emotions and Discourse Dynamics",
+"url": "https://aclanthology.org/2025.naacl-long.81/",
+"pdf": "https://aclanthology.org/2025.naacl-long.81.pdf",
+"sub": "long",
+"id": "NAACL2025-00081"
+},
+{
+"title": "ReasVQA: Advancing VideoQA with Imperfect Reasoning Process",
+"url": "https://aclanthology.org/2025.naacl-long.82/",
+"pdf": "https://aclanthology.org/2025.naacl-long.82.pdf",
+"sub": "long",
+"id": "NAACL2025-00082"
+},
+{
+"title": "Divergent Thoughts toward One Goal: LLM-based Multi-Agent Collaboration System for Electronic Design Automation",
+"url": "https://aclanthology.org/2025.naacl-long.83/",
+"pdf": "https://aclanthology.org/2025.naacl-long.83.pdf",
+"sub": "long",
+"id": "NAACL2025-00083"
+},
+{
+"title": "A Survey of QUD Models for Discourse Processing",
+"url": "https://aclanthology.org/2025.naacl-long.84/",
+"pdf": "https://aclanthology.org/2025.naacl-long.84.pdf",
+"sub": "long",
+"id": "NAACL2025-00084"
+},
+{
+"title": "SafetyQuizzer: Timely and Dynamic Evaluation on the Safety of LLMs",
+"url": "https://aclanthology.org/2025.naacl-long.85/",
+"pdf": "https://aclanthology.org/2025.naacl-long.85.pdf",
+"sub": "long",
+"id": "NAACL2025-00085"
+},
+{
+"title": "Privacy Checklist: Privacy Violation Detection Grounding on Contextual Integrity Theory",
+"url": "https://aclanthology.org/2025.naacl-long.86/",
+"pdf": "https://aclanthology.org/2025.naacl-long.86.pdf",
+"sub": "long",
+"id": "NAACL2025-00086"
+},
+{
+"title": "Investigating the (De)Composition Capabilities of Large Language Models in Natural-to-Formal Language Conversion",
+"url": "https://aclanthology.org/2025.naacl-long.87/",
+"pdf": "https://aclanthology.org/2025.naacl-long.87.pdf",
+"sub": "long",
+"id": "NAACL2025-00087"
+},
+{
+"title": "Stealthy Jailbreak Attacks on Large Language Models via Benign Data Mirroring",
+"url": "https://aclanthology.org/2025.naacl-long.88/",
+"pdf": "https://aclanthology.org/2025.naacl-long.88.pdf",
+"sub": "long",
+"id": "NAACL2025-00088"
+},
+{
+"title": "VividMed: Vision Language Model with Versatile Visual Grounding for Medicine",
+"url": "https://aclanthology.org/2025.naacl-long.89/",
+"pdf": "https://aclanthology.org/2025.naacl-long.89.pdf",
+"sub": "long",
+"id": "NAACL2025-00089"
+},
+{
+"title": "Mixture of Multimodal Adapters for Sentiment Analysis",
+"url": "https://aclanthology.org/2025.naacl-long.90/",
+"pdf": "https://aclanthology.org/2025.naacl-long.90.pdf",
+"sub": "long",
+"id": "NAACL2025-00090"
+},
+{
+"title": "The Impact of Inference Acceleration on Bias of LLMs",
+"url": "https://aclanthology.org/2025.naacl-long.91/",
+"pdf": "https://aclanthology.org/2025.naacl-long.91.pdf",
+"sub": "long",
+"id": "NAACL2025-00091"
+},
+{
+"title": "AfriHate: A Multilingual Collection of Hate Speech and Abusive Language Datasets for African Languages",
+"url": "https://aclanthology.org/2025.naacl-long.92/",
+"pdf": "https://aclanthology.org/2025.naacl-long.92.pdf",
+"sub": "long",
+"id": "NAACL2025-00092"
+},
+{
+"title": "Revealing the Barriers of Language Agents in Planning",
+"url": "https://aclanthology.org/2025.naacl-long.93/",
+"pdf": "https://aclanthology.org/2025.naacl-long.93.pdf",
+"sub": "long",
+"id": "NAACL2025-00093"
+},
+{
+"title": "You Only Read Once (YORO): Learning to Internalize Database Knowledge for Text-to-SQL",
+"url": "https://aclanthology.org/2025.naacl-long.94/",
+"pdf": "https://aclanthology.org/2025.naacl-long.94.pdf",
+"sub": "long",
+"id": "NAACL2025-00094"
+},
+{
+"title": "Option Symbol Matters: Investigating and Mitigating Multiple-Choice Option Symbol Bias of Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.95/",
+"pdf": "https://aclanthology.org/2025.naacl-long.95.pdf",
+"sub": "long",
+"id": "NAACL2025-00095"
+},
+{
+"title": "DAWN-ICL: Strategic Planning of Problem-solving Trajectories for Zero-Shot In-Context Learning",
+"url": "https://aclanthology.org/2025.naacl-long.96/",
+"pdf": "https://aclanthology.org/2025.naacl-long.96.pdf",
+"sub": "long",
+"id": "NAACL2025-00096"
+},
+{
+"title": "LLaSA: Large Language and Structured Data Assistant",
+"url": "https://aclanthology.org/2025.naacl-long.97/",
+"pdf": "https://aclanthology.org/2025.naacl-long.97.pdf",
+"sub": "long",
+"id": "NAACL2025-00097"
+},
+{
+"title": "Towards Efficient and Multifaceted Computer-assisted Pronunciation Training Leveraging Hierarchical Selective State Space Model and Decoupled Cross-entropy Loss",
+"url": "https://aclanthology.org/2025.naacl-long.98/",
+"pdf": "https://aclanthology.org/2025.naacl-long.98.pdf",
+"sub": "long",
+"id": "NAACL2025-00098"
+},
+{
+"title": "Information-Guided Identification of Training Data Imprint in (Proprietary) Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.99/",
+"pdf": "https://aclanthology.org/2025.naacl-long.99.pdf",
+"sub": "long",
+"id": "NAACL2025-00099"
+},
+{
+"title": "An Interpretable and Crosslingual Method for Evaluating Second-Language Dialogues",
+"url": "https://aclanthology.org/2025.naacl-long.100/",
+"pdf": "https://aclanthology.org/2025.naacl-long.100.pdf",
+"sub": "long",
+"id": "NAACL2025-00100"
+},
+{
+"title": "From Allies to Adversaries: Manipulating LLM Tool-Calling through Adversarial Injection",
+"url": "https://aclanthology.org/2025.naacl-long.101/",
+"pdf": "https://aclanthology.org/2025.naacl-long.101.pdf",
+"sub": "long",
+"id": "NAACL2025-00101"
+},
+{
+"title": "COVE: COntext and VEracity prediction for out-of-context images",
+"url": "https://aclanthology.org/2025.naacl-long.102/",
+"pdf": "https://aclanthology.org/2025.naacl-long.102.pdf",
+"sub": "long",
+"id": "NAACL2025-00102"
+},
+{
+"title": "Discourse-Driven Evaluation: Unveiling Factual Inconsistency in Long Document Summarization",
+"url": "https://aclanthology.org/2025.naacl-long.103/",
+"pdf": "https://aclanthology.org/2025.naacl-long.103.pdf",
+"sub": "long",
+"id": "NAACL2025-00103"
+},
+{
+"title": "Language Models are Crossword Solvers",
+"url": "https://aclanthology.org/2025.naacl-long.104/",
+"pdf": "https://aclanthology.org/2025.naacl-long.104.pdf",
+"sub": "long",
+"id": "NAACL2025-00104"
+},
+{
+"title": "WHoW: A Cross-domain Approach for Analysing Conversation Moderation",
+"url": "https://aclanthology.org/2025.naacl-long.105/",
+"pdf": "https://aclanthology.org/2025.naacl-long.105.pdf",
+"sub": "long",
+"id": "NAACL2025-00105"
+},
+{
+"title": "Uplifting Lower-Income Data: Strategies for Socioeconomic Perspective Shifts in Large Multi-modal Models",
+"url": "https://aclanthology.org/2025.naacl-long.106/",
+"pdf": "https://aclanthology.org/2025.naacl-long.106.pdf",
+"sub": "long",
+"id": "NAACL2025-00106"
+},
+{
+"title": "MSc-SQL: Multi-Sample Critiquing Small Language Models For Text-To-SQL Translation",
+"url": "https://aclanthology.org/2025.naacl-long.107/",
+"pdf": "https://aclanthology.org/2025.naacl-long.107.pdf",
+"sub": "long",
+"id": "NAACL2025-00107"
+},
+{
+"title": "Mitigating Heterogeneity among Factor Tensors via Lie Group Manifolds for Tensor Decomposition Based Temporal Knowledge Graph Embedding",
+"url": "https://aclanthology.org/2025.naacl-long.108/",
+"pdf": "https://aclanthology.org/2025.naacl-long.108.pdf",
+"sub": "long",
+"id": "NAACL2025-00108"
+},
+{
+"title": "What Goes Into a LM Acceptability Judgment? Rethinking the Impact of Frequency and Length",
+"url": "https://aclanthology.org/2025.naacl-long.109/",
+"pdf": "https://aclanthology.org/2025.naacl-long.109.pdf",
+"sub": "long",
+"id": "NAACL2025-00109"
+},
+{
+"title": "WaveFM: A High-Fidelity and Efficient Vocoder Based on Flow Matching",
+"url": "https://aclanthology.org/2025.naacl-long.110/",
+"pdf": "https://aclanthology.org/2025.naacl-long.110.pdf",
+"sub": "long",
+"id": "NAACL2025-00110"
+},
+{
+"title": "Analyzing and Evaluating Correlation Measures in NLG Meta-Evaluation",
+"url": "https://aclanthology.org/2025.naacl-long.111/",
+"pdf": "https://aclanthology.org/2025.naacl-long.111.pdf",
+"sub": "long",
+"id": "NAACL2025-00111"
+},
+{
+"title": "Cascading Large Language Models for Salient Event Graph Generation",
+"url": "https://aclanthology.org/2025.naacl-long.112/",
+"pdf": "https://aclanthology.org/2025.naacl-long.112.pdf",
+"sub": "long",
+"id": "NAACL2025-00112"
+},
+{
+"title": "Token-Level Density-Based Uncertainty Quantification Methods for Eliciting Truthfulness of Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.113/",
+"pdf": "https://aclanthology.org/2025.naacl-long.113.pdf",
+"sub": "long",
+"id": "NAACL2025-00113"
+},
+{
+"title": "How Can We Diagnose and Treat Bias in Large Language Models for Clinical Decision-Making?",
+"url": "https://aclanthology.org/2025.naacl-long.114/",
+"pdf": "https://aclanthology.org/2025.naacl-long.114.pdf",
+"sub": "long",
+"id": "NAACL2025-00114"
+},
+{
+"title": "From Redundancy to Relevance: Information Flow in LVLMs Across Reasoning Tasks",
+"url": "https://aclanthology.org/2025.naacl-long.115/",
+"pdf": "https://aclanthology.org/2025.naacl-long.115.pdf",
+"sub": "long",
+"id": "NAACL2025-00115"
+},
+{
+"title": "Patent-CR: A Dataset for Patent Claim Revision",
+"url": "https://aclanthology.org/2025.naacl-long.116/",
+"pdf": "https://aclanthology.org/2025.naacl-long.116.pdf",
+"sub": "long",
+"id": "NAACL2025-00116"
+},
+{
+"title": "MergeME: Model Merging Techniques for Homogeneous and Heterogeneous MoEs",
+"url": "https://aclanthology.org/2025.naacl-long.117/",
+"pdf": "https://aclanthology.org/2025.naacl-long.117.pdf",
+"sub": "long",
+"id": "NAACL2025-00117"
+},
+{
+"title": "Fine-Tuned LLMs are “Time Capsules” for Tracking Societal Bias Through Books",
+"url": "https://aclanthology.org/2025.naacl-long.118/",
+"pdf": "https://aclanthology.org/2025.naacl-long.118.pdf",
+"sub": "long",
+"id": "NAACL2025-00118"
+},
+{
+"title": "Exploring the Cost-Effectiveness of Perspective Taking in Crowdsourcing Subjective Assessment: A Case Study of Toxicity Detection",
+"url": "https://aclanthology.org/2025.naacl-long.119/",
+"pdf": "https://aclanthology.org/2025.naacl-long.119.pdf",
+"sub": "long",
+"id": "NAACL2025-00119"
+},
+{
+"title": "NormAd: A Framework for Measuring the Cultural Adaptability of Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.120/",
+"pdf": "https://aclanthology.org/2025.naacl-long.120.pdf",
+"sub": "long",
+"id": "NAACL2025-00120"
+},
+{
+"title": "LiPO: Listwise Preference Optimization through Learning-to-Rank",
+"url": "https://aclanthology.org/2025.naacl-long.121/",
+"pdf": "https://aclanthology.org/2025.naacl-long.121.pdf",
+"sub": "long",
+"id": "NAACL2025-00121"
+},
+{
+"title": "Adaptive Prompting: Ad-hoc Prompt Composition for Social Bias Detection",
+"url": "https://aclanthology.org/2025.naacl-long.122/",
+"pdf": "https://aclanthology.org/2025.naacl-long.122.pdf",
+"sub": "long",
+"id": "NAACL2025-00122"
+},
+{
+"title": "Enhancing Discriminative Representation in Similar Relation Clusters for Few-Shot Continual Relation Extraction",
+"url": "https://aclanthology.org/2025.naacl-long.123/",
+"pdf": "https://aclanthology.org/2025.naacl-long.123.pdf",
+"sub": "long",
+"id": "NAACL2025-00123"
+},
+{
+"title": "SymBa: Symbolic Backward Chaining for Structured Natural Language Reasoning",
+"url": "https://aclanthology.org/2025.naacl-long.124/",
+"pdf": "https://aclanthology.org/2025.naacl-long.124.pdf",
+"sub": "long",
+"id": "NAACL2025-00124"
+},
+{
+"title": "MEDA: Dynamic KV Cache Allocation for Efficient Multimodal Long-Context Inference",
+"url": "https://aclanthology.org/2025.naacl-long.125/",
+"pdf": "https://aclanthology.org/2025.naacl-long.125.pdf",
+"sub": "long",
+"id": "NAACL2025-00125"
+},
+{
+"title": "Language Models Largely Exhibit Human-like Constituent Ordering Preferences",
+"url": "https://aclanthology.org/2025.naacl-long.126/",
+"pdf": "https://aclanthology.org/2025.naacl-long.126.pdf",
+"sub": "long",
+"id": "NAACL2025-00126"
+},
+{
+"title": "SafeQuant: LLM Safety Analysis via Quantized Gradient Inspection",
+"url": "https://aclanthology.org/2025.naacl-long.127/",
+"pdf": "https://aclanthology.org/2025.naacl-long.127.pdf",
+"sub": "long",
+"id": "NAACL2025-00127"
+},
+{
+"title": "Exploring Large Language Models for Effective Rumor Detection on Social Media",
+"url": "https://aclanthology.org/2025.naacl-long.128/",
+"pdf": "https://aclanthology.org/2025.naacl-long.128.pdf",
+"sub": "long",
+"id": "NAACL2025-00128"
+},
+{
+"title": "No Simple Answer to Data Complexity: An Examination of Instance-Level Complexity Metrics for Classification Tasks",
+"url": "https://aclanthology.org/2025.naacl-long.129/",
+"pdf": "https://aclanthology.org/2025.naacl-long.129.pdf",
+"sub": "long",
+"id": "NAACL2025-00129"
+},
+{
+"title": "NLI under the Microscope: What Atomic Hypothesis Decomposition Reveals",
+"url": "https://aclanthology.org/2025.naacl-long.130/",
+"pdf": "https://aclanthology.org/2025.naacl-long.130.pdf",
+"sub": "long",
+"id": "NAACL2025-00130"
+},
+{
+"title": "HISTOIRESMORALES: A French Dataset for Assessing Moral Alignment",
+"url": "https://aclanthology.org/2025.naacl-long.131/",
+"pdf": "https://aclanthology.org/2025.naacl-long.131.pdf",
+"sub": "long",
+"id": "NAACL2025-00131"
+},
+{
+"title": "Leveraging Allophony in Self-Supervised Speech Models for Atypical Pronunciation Assessment",
+"url": "https://aclanthology.org/2025.naacl-long.132/",
+"pdf": "https://aclanthology.org/2025.naacl-long.132.pdf",
+"sub": "long",
+"id": "NAACL2025-00132"
+},
+{
+"title": "SAPIENT: Mastering Multi-turn Conversational Recommendation with Strategic Planning and Monte Carlo Tree Search",
+"url": "https://aclanthology.org/2025.naacl-long.133/",
+"pdf": "https://aclanthology.org/2025.naacl-long.133.pdf",
+"sub": "long",
+"id": "NAACL2025-00133"
+},
+{
+"title": "Reliability of Topic Modeling",
+"url": "https://aclanthology.org/2025.naacl-long.134/",
+"pdf": "https://aclanthology.org/2025.naacl-long.134.pdf",
+"sub": "long",
+"id": "NAACL2025-00134"
+},
+{
+"title": "Style Transfer with Multi-iteration Preference Optimization",
+"url": "https://aclanthology.org/2025.naacl-long.135/",
+"pdf": "https://aclanthology.org/2025.naacl-long.135.pdf",
+"sub": "long",
+"id": "NAACL2025-00135"
+},
+{
+"title": "DTELS: Towards Dynamic Granularity of Timeline Summarization",
+"url": "https://aclanthology.org/2025.naacl-long.136/",
+"pdf": "https://aclanthology.org/2025.naacl-long.136.pdf",
+"sub": "long",
+"id": "NAACL2025-00136"
+},
+{
+"title": "ALERT: An LLM-powered Benchmark for Automatic Evaluation of Recommendation Explanations",
+"url": "https://aclanthology.org/2025.naacl-long.137/",
+"pdf": "https://aclanthology.org/2025.naacl-long.137.pdf",
+"sub": "long",
+"id": "NAACL2025-00137"
+},
+{
+"title": "DETQUS: Decomposition-Enhanced Transformers for QUery-focused Summarization",
+"url": "https://aclanthology.org/2025.naacl-long.138/",
+"pdf": "https://aclanthology.org/2025.naacl-long.138.pdf",
+"sub": "long",
+"id": "NAACL2025-00138"
+},
+{
+"title": "IrokoBench: A New Benchmark for African Languages in the Age of Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.139/",
+"pdf": "https://aclanthology.org/2025.naacl-long.139.pdf",
+"sub": "long",
+"id": "NAACL2025-00139"
+},
+{
+"title": "The Impact of Domain-Specific Terminology on Machine Translation for Finance in European Languages",
+"url": "https://aclanthology.org/2025.naacl-long.140/",
+"pdf": "https://aclanthology.org/2025.naacl-long.140.pdf",
+"sub": "long",
+"id": "NAACL2025-00140"
+},
+{
+"title": "Benchmarking Language Model Creativity: A Case Study on Code Generation",
+"url": "https://aclanthology.org/2025.naacl-long.141/",
+"pdf": "https://aclanthology.org/2025.naacl-long.141.pdf",
+"sub": "long",
+"id": "NAACL2025-00141"
+},
+{
+"title": "Have LLMs Reopened the Pandora’s Box of AI-Generated Fake News?",
+"url": "https://aclanthology.org/2025.naacl-long.142/",
+"pdf": "https://aclanthology.org/2025.naacl-long.142.pdf",
+"sub": "long",
+"id": "NAACL2025-00142"
+},
+{
+"title": "Probe-Free Low-Rank Activation Intervention",
+"url": "https://aclanthology.org/2025.naacl-long.143/",
+"pdf": "https://aclanthology.org/2025.naacl-long.143.pdf",
+"sub": "long",
+"id": "NAACL2025-00143"
+},
+{
+"title": "FactTrack: Time-Aware World State Tracking in Story Outlines",
+"url": "https://aclanthology.org/2025.naacl-long.144/",
+"pdf": "https://aclanthology.org/2025.naacl-long.144.pdf",
+"sub": "long",
+"id": "NAACL2025-00144"
+},
+{
+"title": "A Bayesian Optimization Approach to Machine Translation Reranking",
+"url": "https://aclanthology.org/2025.naacl-long.145/",
+"pdf": "https://aclanthology.org/2025.naacl-long.145.pdf",
+"sub": "long",
+"id": "NAACL2025-00145"
+},
+{
+"title": "Multi-Conditional Ranking with Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.146/",
+"pdf": "https://aclanthology.org/2025.naacl-long.146.pdf",
+"sub": "long",
+"id": "NAACL2025-00146"
+},
+{
+"title": "ReGLA: Refining Gated Linear Attention",
+"url": "https://aclanthology.org/2025.naacl-long.147/",
+"pdf": "https://aclanthology.org/2025.naacl-long.147.pdf",
+"sub": "long",
+"id": "NAACL2025-00147"
+},
+{
+"title": "Intrinsic Bias is Predicted by Pretraining Data and Correlates with Downstream Performance in Vision-Language Encoders",
+"url": "https://aclanthology.org/2025.naacl-long.148/",
+"pdf": "https://aclanthology.org/2025.naacl-long.148.pdf",
+"sub": "long",
+"id": "NAACL2025-00148"
+},
+{
+"title": "Benchmarking Failures in Tool-Augmented Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.149/",
+"pdf": "https://aclanthology.org/2025.naacl-long.149.pdf",
+"sub": "long",
+"id": "NAACL2025-00149"
+},
+{
+"title": "Entity Decomposition with Filtering: A Zero-Shot Clinical Named Entity Recognition Framework",
+"url": "https://aclanthology.org/2025.naacl-long.150/",
+"pdf": "https://aclanthology.org/2025.naacl-long.150.pdf",
+"sub": "long",
+"id": "NAACL2025-00150"
+},
+{
+"title": "Towards Knowledge Checking in Retrieval-augmented Generation: A Representation Perspective",
+"url": "https://aclanthology.org/2025.naacl-long.151/",
+"pdf": "https://aclanthology.org/2025.naacl-long.151.pdf",
+"sub": "long",
+"id": "NAACL2025-00151"
+},
+{
+"title": "The Power of Many: Multi-Agent Multimodal Models for Cultural Image Captioning",
+"url": "https://aclanthology.org/2025.naacl-long.152/",
+"pdf": "https://aclanthology.org/2025.naacl-long.152.pdf",
+"sub": "long",
+"id": "NAACL2025-00152"
+},
+{
+"title": "Prepending or Cross-Attention for Speech-to-Text? An Empirical Comparison",
+"url": "https://aclanthology.org/2025.naacl-long.153/",
+"pdf": "https://aclanthology.org/2025.naacl-long.153.pdf",
+"sub": "long",
+"id": "NAACL2025-00153"
+},
+{
+"title": "CORRECT: Context- and Reference-Augmented Reasoning and Prompting for Fact-Checking",
+"url": "https://aclanthology.org/2025.naacl-long.154/",
+"pdf": "https://aclanthology.org/2025.naacl-long.154.pdf",
+"sub": "long",
+"id": "NAACL2025-00154"
+},
+{
+"title": "Racing Thoughts: Explaining Contextualization Errors in Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.155/",
+"pdf": "https://aclanthology.org/2025.naacl-long.155.pdf",
+"sub": "long",
+"id": "NAACL2025-00155"
+},
+{
+"title": "DREAM: Improving Video-Text Retrieval Through Relevance-Based Augmentation Using Large Foundation Models",
+"url": "https://aclanthology.org/2025.naacl-long.156/",
+"pdf": "https://aclanthology.org/2025.naacl-long.156.pdf",
+"sub": "long",
+"id": "NAACL2025-00156"
+},
+{
+"title": "ToW: Thoughts of Words Improve Reasoning in Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.157/",
+"pdf": "https://aclanthology.org/2025.naacl-long.157.pdf",
+"sub": "long",
+"id": "NAACL2025-00157"
+},
+{
+"title": "A Probabilistic Framework for LLM Hallucination Detection via Belief Tree Propagation",
+"url": "https://aclanthology.org/2025.naacl-long.158/",
+"pdf": "https://aclanthology.org/2025.naacl-long.158.pdf",
+"sub": "long",
+"id": "NAACL2025-00158"
+},
+{
+"title": "ERAS: Evaluating the Robustness of Chinese NLP Models to Morphological Garden Path Errors",
+"url": "https://aclanthology.org/2025.naacl-long.159/",
+"pdf": "https://aclanthology.org/2025.naacl-long.159.pdf",
+"sub": "long",
+"id": "NAACL2025-00159"
+},
+{
+"title": "Superlatives in Context: Modeling the Implicit Semantics of Superlatives",
+"url": "https://aclanthology.org/2025.naacl-long.160/",
+"pdf": "https://aclanthology.org/2025.naacl-long.160.pdf",
+"sub": "long",
+"id": "NAACL2025-00160"
+},
+{
+"title": "LLMs Are Not Intelligent Thinkers: Introducing Mathematical Topic Tree Benchmark for Comprehensive Evaluation of LLMs",
+"url": "https://aclanthology.org/2025.naacl-long.161/",
+"pdf": "https://aclanthology.org/2025.naacl-long.161.pdf",
+"sub": "long",
+"id": "NAACL2025-00161"
+},
+{
+"title": "Specializing Large Language Models to Simulate Survey Response Distributions for Global Populations",
+"url": "https://aclanthology.org/2025.naacl-long.162/",
+"pdf": "https://aclanthology.org/2025.naacl-long.162.pdf",
+"sub": "long",
+"id": "NAACL2025-00162"
+},
+{
+"title": "Representing Rule-based Chatbots with Transformers",
+"url": "https://aclanthology.org/2025.naacl-long.163/",
+"pdf": "https://aclanthology.org/2025.naacl-long.163.pdf",
+"sub": "long",
+"id": "NAACL2025-00163"
+},
+{
+"title": "Incremental Sentence Processing Mechanisms in Autoregressive Transformer Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.164/",
+"pdf": "https://aclanthology.org/2025.naacl-long.164.pdf",
+"sub": "long",
+"id": "NAACL2025-00164"
+},
+{
+"title": "Entangled Relations: Leveraging NLI and Meta-analysis to Enhance Biomedical Relation Extraction",
+"url": "https://aclanthology.org/2025.naacl-long.165/",
+"pdf": "https://aclanthology.org/2025.naacl-long.165.pdf",
+"sub": "long",
+"id": "NAACL2025-00165"
+},
+{
+"title": "Multimodal Needle in a Haystack: Benchmarking Long-Context Capability of Multimodal Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.166/",
+"pdf": "https://aclanthology.org/2025.naacl-long.166.pdf",
+"sub": "long",
+"id": "NAACL2025-00166"
+},
+{
+"title": "WorldCuisines: A Massive-Scale Benchmark for Multilingual and Multicultural Visual Question Answering on Global Cuisines",
+"url": "https://aclanthology.org/2025.naacl-long.167/",
+"pdf": "https://aclanthology.org/2025.naacl-long.167.pdf",
+"sub": "long",
+"id": "NAACL2025-00167"
+},
+{
+"title": "Extracting and Understanding the Superficial Knowledge in Alignment",
+"url": "https://aclanthology.org/2025.naacl-long.168/",
+"pdf": "https://aclanthology.org/2025.naacl-long.168.pdf",
+"sub": "long",
+"id": "NAACL2025-00168"
+},
+{
+"title": "Smurfs: Multi-Agent System using Context-Efficient DFSDT for Tool Planning",
+"url": "https://aclanthology.org/2025.naacl-long.169/",
+"pdf": "https://aclanthology.org/2025.naacl-long.169.pdf",
+"sub": "long",
+"id": "NAACL2025-00169"
+},
+{
+"title": "From Introspection to Best Practices: Principled Analysis of Demonstrations in Multimodal In-Context Learning",
+"url": "https://aclanthology.org/2025.naacl-long.170/",
+"pdf": "https://aclanthology.org/2025.naacl-long.170.pdf",
+"sub": "long",
+"id": "NAACL2025-00170"
+},
+{
+"title": "Upsample or Upweight? Balanced Training on Heavily Imbalanced Datasets",
+"url": "https://aclanthology.org/2025.naacl-long.171/",
+"pdf": "https://aclanthology.org/2025.naacl-long.171.pdf",
+"sub": "long",
+"id": "NAACL2025-00171"
+},
+{
+"title": "LLM The Genius Paradox: A Linguistic and Math Expert’s Struggle with Simple Word-based Counting Problems",
+"url": "https://aclanthology.org/2025.naacl-long.172/",
+"pdf": "https://aclanthology.org/2025.naacl-long.172.pdf",
+"sub": "long",
+"id": "NAACL2025-00172"
+},
+{
+"title": "PAPILLON: Privacy Preservation from Internet-based and Local Language Model Ensembles",
+"url": "https://aclanthology.org/2025.naacl-long.173/",
+"pdf": "https://aclanthology.org/2025.naacl-long.173.pdf",
+"sub": "long",
+"id": "NAACL2025-00173"
+},
+{
+"title": "When2Call: When (not) to Call Tools",
+"url": "https://aclanthology.org/2025.naacl-long.174/",
+"pdf": "https://aclanthology.org/2025.naacl-long.174.pdf",
+"sub": "long",
+"id": "NAACL2025-00174"
+},
+{
+"title": "Mitigating Hallucinated Translations in Large Language Models with Hallucination-focused Preference Optimization",
+"url": "https://aclanthology.org/2025.naacl-long.175/",
+"pdf": "https://aclanthology.org/2025.naacl-long.175.pdf",
+"sub": "long",
+"id": "NAACL2025-00175"
+},
+{
+"title": "Large Language Models Can Solve Real-World Planning Rigorously with Formal Verification Tools",
+"url": "https://aclanthology.org/2025.naacl-long.176/",
+"pdf": "https://aclanthology.org/2025.naacl-long.176.pdf",
+"sub": "long",
+"id": "NAACL2025-00176"
+},
+{
+"title": "Who Relies More on World Knowledge and Bias for Syntactic Ambiguity Resolution: Humans or LLMs?",
+"url": "https://aclanthology.org/2025.naacl-long.177/",
+"pdf": "https://aclanthology.org/2025.naacl-long.177.pdf",
+"sub": "long",
+"id": "NAACL2025-00177"
+},
+{
+"title": "Beyond Benchmarks: Building a Richer Cross-Document Event Coreference Dataset with Decontextualization",
+"url": "https://aclanthology.org/2025.naacl-long.178/",
+"pdf": "https://aclanthology.org/2025.naacl-long.178.pdf",
+"sub": "long",
+"id": "NAACL2025-00178"
+},
+{
+"title": "Can Unconfident LLM Annotations Be Used for Confident Conclusions?",
+"url": "https://aclanthology.org/2025.naacl-long.179/",
+"pdf": "https://aclanthology.org/2025.naacl-long.179.pdf",
+"sub": "long",
+"id": "NAACL2025-00179"
+},
+{
+"title": "Beyond End-to-End VLMs: Leveraging Intermediate Text Representations for Superior Flowchart Understanding",
+"url": "https://aclanthology.org/2025.naacl-long.180/",
+"pdf": "https://aclanthology.org/2025.naacl-long.180.pdf",
+"sub": "long",
+"id": "NAACL2025-00180"
+},
+{
+"title": "Ihquin tlahtouah in Tetelahtzincocah: An annotated, multi-purpose audio and text corpus of Western Sierra Puebla Nahuatl",
+"url": "https://aclanthology.org/2025.naacl-long.181/",
+"pdf": "https://aclanthology.org/2025.naacl-long.181.pdf",
+"sub": "long",
+"id": "NAACL2025-00181"
+},
+{
+"title": "Benchmarking Large Language Models on Answering and Explaining Challenging Medical Questions",
+"url": "https://aclanthology.org/2025.naacl-long.182/",
+"pdf": "https://aclanthology.org/2025.naacl-long.182.pdf",
+"sub": "long",
+"id": "NAACL2025-00182"
+},
+{
+"title": "Unfamiliar Finetuning Examples Control How Language Models Hallucinate",
+"url": "https://aclanthology.org/2025.naacl-long.183/",
+"pdf": "https://aclanthology.org/2025.naacl-long.183.pdf",
+"sub": "long",
+"id": "NAACL2025-00183"
+},
+{
+"title": "Reasoning Aware Self-Consistency: Leveraging Reasoning Paths for Efficient LLM Sampling",
+"url": "https://aclanthology.org/2025.naacl-long.184/",
+"pdf": "https://aclanthology.org/2025.naacl-long.184.pdf",
+"sub": "long",
+"id": "NAACL2025-00184"
+},
+{
+"title": "MatViX: Multimodal Information Extraction from Visually Rich Articles",
+"url": "https://aclanthology.org/2025.naacl-long.185/",
+"pdf": "https://aclanthology.org/2025.naacl-long.185.pdf",
+"sub": "long",
+"id": "NAACL2025-00185"
+},
+{
+"title": "Towards Rationality in Language and Multimodal Agents: A Survey",
+"url": "https://aclanthology.org/2025.naacl-long.186/",
+"pdf": "https://aclanthology.org/2025.naacl-long.186.pdf",
+"sub": "long",
+"id": "NAACL2025-00186"
+},
+{
+"title": "CluSanT: Differentially Private and Semantically Coherent Text Sanitization",
+"url": "https://aclanthology.org/2025.naacl-long.187/",
+"pdf": "https://aclanthology.org/2025.naacl-long.187.pdf",
+"sub": "long",
+"id": "NAACL2025-00187"
+},
+{
+"title": "TurkingBench: A Challenge Benchmark for Web Agents",
+"url": "https://aclanthology.org/2025.naacl-long.188/",
+"pdf": "https://aclanthology.org/2025.naacl-long.188.pdf",
+"sub": "long",
+"id": "NAACL2025-00188"
+},
+{
+"title": "CodeTree: Agent-guided Tree Search for Code Generation with Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.189/",
+"pdf": "https://aclanthology.org/2025.naacl-long.189.pdf",
+"sub": "long",
+"id": "NAACL2025-00189"
+},
+{
+"title": "DPL: Diverse Preference Learning Without A Reference Model",
+"url": "https://aclanthology.org/2025.naacl-long.190/",
+"pdf": "https://aclanthology.org/2025.naacl-long.190.pdf",
+"sub": "long",
+"id": "NAACL2025-00190"
+},
+{
+"title": "Verifiable by Design: Aligning Language Models to Quote from Pre-Training Data",
+"url": "https://aclanthology.org/2025.naacl-long.191/",
+"pdf": "https://aclanthology.org/2025.naacl-long.191.pdf",
+"sub": "long",
+"id": "NAACL2025-00191"
+},
+{
+"title": "VoCoT: Unleashing Visually Grounded Multi-Step Reasoning in Large Multi-Modal Models",
+"url": "https://aclanthology.org/2025.naacl-long.192/",
+"pdf": "https://aclanthology.org/2025.naacl-long.192.pdf",
+"sub": "long",
+"id": "NAACL2025-00192"
+},
+{
+"title": "ACCORD: Closing the Commonsense Measurability Gap",
+"url": "https://aclanthology.org/2025.naacl-long.193/",
+"pdf": "https://aclanthology.org/2025.naacl-long.193.pdf",
+"sub": "long",
+"id": "NAACL2025-00193"
+},
+{
+"title": "CRMArena: Understanding the Capacity of LLM Agents to Perform Professional CRM Tasks in Realistic Environments",
+"url": "https://aclanthology.org/2025.naacl-long.194/",
+"pdf": "https://aclanthology.org/2025.naacl-long.194.pdf",
+"sub": "long",
+"id": "NAACL2025-00194"
+},
+{
+"title": "Mamba-Shedder: Post-Transformer Compression for Efficient Selective Structured State Space Models",
+"url": "https://aclanthology.org/2025.naacl-long.195/",
+"pdf": "https://aclanthology.org/2025.naacl-long.195.pdf",
+"sub": "long",
+"id": "NAACL2025-00195"
+},
+{
+"title": "CBT-Bench: Evaluating Large Language Models on Assisting Cognitive Behavior Therapy",
+"url": "https://aclanthology.org/2025.naacl-long.196/",
+"pdf": "https://aclanthology.org/2025.naacl-long.196.pdf",
+"sub": "long",
+"id": "NAACL2025-00196"
+},
+{
+"title": "An Efficient Gloss-Free Sign Language Translation Using Spatial Configurations and Motion Dynamics with LLMs",
+"url": "https://aclanthology.org/2025.naacl-long.197/",
+"pdf": "https://aclanthology.org/2025.naacl-long.197.pdf",
+"sub": "long",
+"id": "NAACL2025-00197"
+},
+{
+"title": "Sketch2Code: Evaluating Vision-Language Models for Interactive Web Design Prototyping",
+"url": "https://aclanthology.org/2025.naacl-long.198/",
+"pdf": "https://aclanthology.org/2025.naacl-long.198.pdf",
+"sub": "long",
+"id": "NAACL2025-00198"
+},
+{
+"title": "Design2Code: Benchmarking Multimodal Code Generation for Automated Front-End Engineering",
+"url": "https://aclanthology.org/2025.naacl-long.199/",
+"pdf": "https://aclanthology.org/2025.naacl-long.199.pdf",
+"sub": "long",
+"id": "NAACL2025-00199"
+},
+{
+"title": "Temporal-Aware Soft Prompt Tuning for Automatic Text Dating",
+"url": "https://aclanthology.org/2025.naacl-long.200/",
+"pdf": "https://aclanthology.org/2025.naacl-long.200.pdf",
+"sub": "long",
+"id": "NAACL2025-00200"
+},
+{
+"title": "Sparser Mixture-of-Adapters with Cross-Layer Generalization",
+"url": "https://aclanthology.org/2025.naacl-long.201/",
+"pdf": "https://aclanthology.org/2025.naacl-long.201.pdf",
+"sub": "long",
+"id": "NAACL2025-00201"
+},
+{
+"title": "How to Align Multiple Signed Language Corpora for Better Sign-to-Sign Translations?",
+"url": "https://aclanthology.org/2025.naacl-long.202/",
+"pdf": "https://aclanthology.org/2025.naacl-long.202.pdf",
+"sub": "long",
+"id": "NAACL2025-00202"
+},
+{
+"title": "Communication Makes Perfect: Persuasion Dataset Construction via Multi-LLM Communication",
+"url": "https://aclanthology.org/2025.naacl-long.203/",
+"pdf": "https://aclanthology.org/2025.naacl-long.203.pdf",
+"sub": "long",
+"id": "NAACL2025-00203"
+},
+{
+"title": "Soft Prompting for Unlearning in Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.204/",
+"pdf": "https://aclanthology.org/2025.naacl-long.204.pdf",
+"sub": "long",
+"id": "NAACL2025-00204"
+},
+{
+"title": "Mutual-pairing Data Augmentation for Fewshot Continual Relation Extraction",
+"url": "https://aclanthology.org/2025.naacl-long.205/",
+"pdf": "https://aclanthology.org/2025.naacl-long.205.pdf",
+"sub": "long",
+"id": "NAACL2025-00205"
+},
+{
+"title": "KMMLU: Measuring Massive Multitask Language Understanding in Korean",
+"url": "https://aclanthology.org/2025.naacl-long.206/",
+"pdf": "https://aclanthology.org/2025.naacl-long.206.pdf",
+"sub": "long",
+"id": "NAACL2025-00206"
+},
+{
+"title": "Protecting Privacy in Multimodal Large Language Models with MLLMU-Bench",
+"url": "https://aclanthology.org/2025.naacl-long.207/",
+"pdf": "https://aclanthology.org/2025.naacl-long.207.pdf",
+"sub": "long",
+"id": "NAACL2025-00207"
+},
+{
+"title": "LLM4DistReconfig: A Fine-tuned Large Language Model for Power Distribution Network Reconfiguration",
+"url": "https://aclanthology.org/2025.naacl-long.208/",
+"pdf": "https://aclanthology.org/2025.naacl-long.208.pdf",
+"sub": "long",
+"id": "NAACL2025-00208"
+},
+{
+"title": "WaterPool: A Language Model Watermark Mitigating Trade-Offs among Imperceptibility, Efficacy and Robustness",
+"url": "https://aclanthology.org/2025.naacl-long.209/",
+"pdf": "https://aclanthology.org/2025.naacl-long.209.pdf",
+"sub": "long",
+"id": "NAACL2025-00209"
+},
+{
+"title": "Tricking Retrievers with Influential Tokens: An Efficient Black-Box Corpus Poisoning Attack",
+"url": "https://aclanthology.org/2025.naacl-long.210/",
+"pdf": "https://aclanthology.org/2025.naacl-long.210.pdf",
+"sub": "long",
+"id": "NAACL2025-00210"
+},
+{
+"title": "The Good, The Bad, and The Greedy: Evaluation of LLMs Should Not Ignore Non-Determinism",
+"url": "https://aclanthology.org/2025.naacl-long.211/",
+"pdf": "https://aclanthology.org/2025.naacl-long.211.pdf",
+"sub": "long",
+"id": "NAACL2025-00211"
+},
+{
+"title": "CVE-Bench: Benchmarking LLM-based Software Engineering Agent’s Ability to Repair Real-World CVE Vulnerabilities",
+"url": "https://aclanthology.org/2025.naacl-long.212/",
+"pdf": "https://aclanthology.org/2025.naacl-long.212.pdf",
+"sub": "long",
+"id": "NAACL2025-00212"
+},
+{
+"title": "PROMPTEVALS: A Dataset of Assertions and Guardrails for Custom Production Large Language Model Pipelines",
+"url": "https://aclanthology.org/2025.naacl-long.213/",
+"pdf": "https://aclanthology.org/2025.naacl-long.213.pdf",
+"sub": "long",
+"id": "NAACL2025-00213"
+},
+{
+"title": "ToolFlow: Boosting LLM Tool-Calling Through Natural and Coherent Dialogue Synthesis",
+"url": "https://aclanthology.org/2025.naacl-long.214/",
+"pdf": "https://aclanthology.org/2025.naacl-long.214.pdf",
+"sub": "long",
+"id": "NAACL2025-00214"
+},
+{
+"title": "Fighting Spurious Correlations in Text Classification via a Causal Learning Perspective",
+"url": "https://aclanthology.org/2025.naacl-long.215/",
+"pdf": "https://aclanthology.org/2025.naacl-long.215.pdf",
+"sub": "long",
+"id": "NAACL2025-00215"
+},
+{
+"title": "Knowledge-Aware Query Expansion with Large Language Models for Textual and Relational Retrieval",
+"url": "https://aclanthology.org/2025.naacl-long.216/",
+"pdf": "https://aclanthology.org/2025.naacl-long.216.pdf",
+"sub": "long",
+"id": "NAACL2025-00216"
+},
+{
+"title": "SVD-LLM V2: Optimizing Singular Value Truncation for Large Language Model Compression",
+"url": "https://aclanthology.org/2025.naacl-long.217/",
+"pdf": "https://aclanthology.org/2025.naacl-long.217.pdf",
+"sub": "long",
+"id": "NAACL2025-00217"
+},
+{
+"title": "AudioBench: A Universal Benchmark for Audio Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.218/",
+"pdf": "https://aclanthology.org/2025.naacl-long.218.pdf",
+"sub": "long",
+"id": "NAACL2025-00218"
+},
+{
+"title": "Efficient Prompting for Continual Adaptation to Missing Modalities",
+"url": "https://aclanthology.org/2025.naacl-long.219/",
+"pdf": "https://aclanthology.org/2025.naacl-long.219.pdf",
+"sub": "long",
+"id": "NAACL2025-00219"
+},
+{
+"title": "Benchmarking and Building Zero-Shot Hindi Retrieval Model with Hindi-BEIR and NLLB-E5",
+"url": "https://aclanthology.org/2025.naacl-long.220/",
+"pdf": "https://aclanthology.org/2025.naacl-long.220.pdf",
+"sub": "long",
+"id": "NAACL2025-00220"
+},
+{
+"title": "Retrieval, Reasoning, Re-ranking: A Context-Enriched Framework for Knowledge Graph Completion",
+"url": "https://aclanthology.org/2025.naacl-long.221/",
+"pdf": "https://aclanthology.org/2025.naacl-long.221.pdf",
+"sub": "long",
+"id": "NAACL2025-00221"
+},
+{
+"title": "See-Saw Modality Balance: See Gradient, and Sew Impaired Vision-Language Balance to Mitigate Dominant Modality Bias",
+"url": "https://aclanthology.org/2025.naacl-long.222/",
+"pdf": "https://aclanthology.org/2025.naacl-long.222.pdf",
+"sub": "long",
+"id": "NAACL2025-00222"
+},
+{
+"title": "Harnessing and Evaluating the Intrinsic Extrapolation Ability of Large Language Models for Vehicle Trajectory Prediction",
+"url": "https://aclanthology.org/2025.naacl-long.223/",
+"pdf": "https://aclanthology.org/2025.naacl-long.223.pdf",
+"sub": "long",
+"id": "NAACL2025-00223"
+},
+{
+"title": "Stronger Models are Not Always Stronger Teachers for Instruction Tuning",
+"url": "https://aclanthology.org/2025.naacl-long.224/",
+"pdf": "https://aclanthology.org/2025.naacl-long.224.pdf",
+"sub": "long",
+"id": "NAACL2025-00224"
+},
+{
+"title": "Efficient and Effective Prompt Tuning via Prompt Decomposition and Compressed Outer Product",
+"url": "https://aclanthology.org/2025.naacl-long.225/",
+"pdf": "https://aclanthology.org/2025.naacl-long.225.pdf",
+"sub": "long",
+"id": "NAACL2025-00225"
+},
+{
+"title": "Threshold Filtering Packing for Supervised Fine-Tuning: Training Related Samples within Packs",
+"url": "https://aclanthology.org/2025.naacl-long.226/",
+"pdf": "https://aclanthology.org/2025.naacl-long.226.pdf",
+"sub": "long",
+"id": "NAACL2025-00226"
+},
+{
+"title": "Transferable Post-training via Inverse Value Learning",
+"url": "https://aclanthology.org/2025.naacl-long.227/",
+"pdf": "https://aclanthology.org/2025.naacl-long.227.pdf",
+"sub": "long",
+"id": "NAACL2025-00227"
+},
+{
+"title": "FLEX: Expert-level False-Less EXecution Metric for Text-to-SQL Benchmark",
+"url": "https://aclanthology.org/2025.naacl-long.228/",
+"pdf": "https://aclanthology.org/2025.naacl-long.228.pdf",
+"sub": "long",
+"id": "NAACL2025-00228"
+},
+{
+"title": "AID: Adaptive Integration of Detectors for Safe AI with Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.229/",
+"pdf": "https://aclanthology.org/2025.naacl-long.229.pdf",
+"sub": "long",
+"id": "NAACL2025-00229"
+},
+{
+"title": "SSMLoRA: Enhancing Low-Rank Adaptation with State Space Model",
+"url": "https://aclanthology.org/2025.naacl-long.230/",
+"pdf": "https://aclanthology.org/2025.naacl-long.230.pdf",
+"sub": "long",
+"id": "NAACL2025-00230"
+},
+{
+"title": "Sharpness-Aware Minimization for Topic Models with High-Quality Document Representations",
+"url": "https://aclanthology.org/2025.naacl-long.231/",
+"pdf": "https://aclanthology.org/2025.naacl-long.231.pdf",
+"sub": "long",
+"id": "NAACL2025-00231"
+},
+{
+"title": "C2: Scalable Auto-Feedback for LLM-based Chart Generation",
+"url": "https://aclanthology.org/2025.naacl-long.232/",
+"pdf": "https://aclanthology.org/2025.naacl-long.232.pdf",
+"sub": "long",
+"id": "NAACL2025-00232"
+},
+{
+"title": "A Top-down Graph-based Tool for Modeling Classical Semantic Maps: A Case Study of Supplementary Adverbs",
+"url": "https://aclanthology.org/2025.naacl-long.233/",
+"pdf": "https://aclanthology.org/2025.naacl-long.233.pdf",
+"sub": "long",
+"id": "NAACL2025-00233"
+},
+{
+"title": "UniHGKR: Unified Instruction-aware Heterogeneous Knowledge Retrievers",
+"url": "https://aclanthology.org/2025.naacl-long.234/",
+"pdf": "https://aclanthology.org/2025.naacl-long.234.pdf",
+"sub": "long",
+"id": "NAACL2025-00234"
+},
+{
+"title": "Improving Model Evaluation using SMART Filtering of Benchmark Datasets",
+"url": "https://aclanthology.org/2025.naacl-long.235/",
+"pdf": "https://aclanthology.org/2025.naacl-long.235.pdf",
+"sub": "long",
+"id": "NAACL2025-00235"
+},
+{
+"title": "Entropy-Based Decoding for Retrieval-Augmented Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.236/",
+"pdf": "https://aclanthology.org/2025.naacl-long.236.pdf",
+"sub": "long",
+"id": "NAACL2025-00236"
+},
+{
+"title": "What We Talk About When We Talk About LMs: Implicit Paradigm Shifts and the Ship of Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.237/",
+"pdf": "https://aclanthology.org/2025.naacl-long.237.pdf",
+"sub": "long",
+"id": "NAACL2025-00237"
+},
+{
+"title": "Diversity Helps Jailbreak Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.238/",
+"pdf": "https://aclanthology.org/2025.naacl-long.238.pdf",
+"sub": "long",
+"id": "NAACL2025-00238"
+},
+{
+"title": "Constrained Decoding with Speculative Lookaheads",
+"url": "https://aclanthology.org/2025.naacl-long.239/",
+"pdf": "https://aclanthology.org/2025.naacl-long.239.pdf",
+"sub": "long",
+"id": "NAACL2025-00239"
+},
+{
+"title": "DyPCL: Dynamic Phoneme-level Contrastive Learning for Dysarthric Speech Recognition",
+"url": "https://aclanthology.org/2025.naacl-long.240/",
+"pdf": "https://aclanthology.org/2025.naacl-long.240.pdf",
+"sub": "long",
+"id": "NAACL2025-00240"
+},
+{
+"title": "Revisiting Early Detection of Sexual Predators via Turn-level Optimization",
+"url": "https://aclanthology.org/2025.naacl-long.241/",
+"pdf": "https://aclanthology.org/2025.naacl-long.241.pdf",
+"sub": "long",
+"id": "NAACL2025-00241"
+},
+{
+"title": "StyleTTS-ZS: Efficient High-Quality Zero-Shot Text-to-Speech Synthesis with Distilled Time-Varying Style Diffusion",
+"url": "https://aclanthology.org/2025.naacl-long.242/",
+"pdf": "https://aclanthology.org/2025.naacl-long.242.pdf",
+"sub": "long",
+"id": "NAACL2025-00242"
+},
+{
+"title": "Fact, Fetch, and Reason: A Unified Evaluation of Retrieval-Augmented Generation",
+"url": "https://aclanthology.org/2025.naacl-long.243/",
+"pdf": "https://aclanthology.org/2025.naacl-long.243.pdf",
+"sub": "long",
+"id": "NAACL2025-00243"
+},
+{
+"title": "ReachAgent: Enhancing Mobile Agent via Page Reaching and Operation",
+"url": "https://aclanthology.org/2025.naacl-long.244/",
+"pdf": "https://aclanthology.org/2025.naacl-long.244.pdf",
+"sub": "long",
+"id": "NAACL2025-00244"
+},
+{
+"title": "Learning to Solve Domain-Specific Calculation Problems with Knowledge-Intensive Programs Generator",
+"url": "https://aclanthology.org/2025.naacl-long.245/",
+"pdf": "https://aclanthology.org/2025.naacl-long.245.pdf",
+"sub": "long",
+"id": "NAACL2025-00245"
+},
+{
+"title": "SLIM: Let LLM Learn More and Forget Less with Soft LoRA and Identity Mixture",
+"url": "https://aclanthology.org/2025.naacl-long.246/",
+"pdf": "https://aclanthology.org/2025.naacl-long.246.pdf",
+"sub": "long",
+"id": "NAACL2025-00246"
+},
+{
+"title": "MMEvalPro: Calibrating Multimodal Benchmarks Towards Trustworthy and Efficient Evaluation",
+"url": "https://aclanthology.org/2025.naacl-long.247/",
+"pdf": "https://aclanthology.org/2025.naacl-long.247.pdf",
+"sub": "long",
+"id": "NAACL2025-00247"
+},
+{
+"title": "MiLoRA: Harnessing Minor Singular Components for Parameter-Efficient LLM Finetuning",
+"url": "https://aclanthology.org/2025.naacl-long.248/",
+"pdf": "https://aclanthology.org/2025.naacl-long.248.pdf",
+"sub": "long",
+"id": "NAACL2025-00248"
+},
+{
+"title": "Analyzing (In)Abilities of SAEs via Formal Languages",
+"url": "https://aclanthology.org/2025.naacl-long.249/",
+"pdf": "https://aclanthology.org/2025.naacl-long.249.pdf",
+"sub": "long",
+"id": "NAACL2025-00249"
+},
+{
+"title": "Multimodal Cognitive Reframing Therapy via Multi-hop Psychotherapeutic Reasoning",
+"url": "https://aclanthology.org/2025.naacl-long.250/",
+"pdf": "https://aclanthology.org/2025.naacl-long.250.pdf",
+"sub": "long",
+"id": "NAACL2025-00250"
+},
+{
+"title": "Explanation based In-Context Demonstrations Retrieval for Multilingual Grammatical Error Correction",
+"url": "https://aclanthology.org/2025.naacl-long.251/",
+"pdf": "https://aclanthology.org/2025.naacl-long.251.pdf",
+"sub": "long",
+"id": "NAACL2025-00251"
+},
+{
+"title": "A Unified Supervised and Unsupervised Dialogue Topic Segmentation Framework Based on Utterance Pair Modeling",
+"url": "https://aclanthology.org/2025.naacl-long.252/",
+"pdf": "https://aclanthology.org/2025.naacl-long.252.pdf",
+"sub": "long",
+"id": "NAACL2025-00252"
+},
+{
+"title": "Evaluating Small Language Models for News Summarization: Implications and Factors Influencing Performance",
+"url": "https://aclanthology.org/2025.naacl-long.253/",
+"pdf": "https://aclanthology.org/2025.naacl-long.253.pdf",
+"sub": "long",
+"id": "NAACL2025-00253"
+},
+{
+"title": "Dynamic Fisher-weighted Model Merging via Bayesian Optimization",
+"url": "https://aclanthology.org/2025.naacl-long.254/",
+"pdf": "https://aclanthology.org/2025.naacl-long.254.pdf",
+"sub": "long",
+"id": "NAACL2025-00254"
+},
+{
+"title": "AI-Assisted Human Evaluation of Machine Translation",
+"url": "https://aclanthology.org/2025.naacl-long.255/",
+"pdf": "https://aclanthology.org/2025.naacl-long.255.pdf",
+"sub": "long",
+"id": "NAACL2025-00255"
+},
+{
+"title": "MLLM-Bench: Evaluating Multimodal LLMs with Per-sample Criteria",
+"url": "https://aclanthology.org/2025.naacl-long.256/",
+"pdf": "https://aclanthology.org/2025.naacl-long.256.pdf",
+"sub": "long",
+"id": "NAACL2025-00256"
+},
+{
+"title": "AgentSense: Benchmarking Social Intelligence of Language Agents through Interactive Scenarios",
+"url": "https://aclanthology.org/2025.naacl-long.257/",
+"pdf": "https://aclanthology.org/2025.naacl-long.257.pdf",
+"sub": "long",
+"id": "NAACL2025-00257"
+},
+{
+"title": "FactCG: Enhancing Fact Checkers with Graph-Based Multi-Hop Data",
+"url": "https://aclanthology.org/2025.naacl-long.258/",
+"pdf": "https://aclanthology.org/2025.naacl-long.258.pdf",
+"sub": "long",
+"id": "NAACL2025-00258"
+},
+{
+"title": "Label Drop for Multi-Aspect Relation Modeling in Universal Information Extraction",
+"url": "https://aclanthology.org/2025.naacl-long.259/",
+"pdf": "https://aclanthology.org/2025.naacl-long.259.pdf",
+"sub": "long",
+"id": "NAACL2025-00259"
+},
+{
+"title": "Test-Time Code-Switching for Cross-lingual Aspect Sentiment Triplet Extraction",
+"url": "https://aclanthology.org/2025.naacl-long.260/",
+"pdf": "https://aclanthology.org/2025.naacl-long.260.pdf",
+"sub": "long",
+"id": "NAACL2025-00260"
+},
+{
+"title": "VisCGEC: Benchmarking the Visual Chinese Grammatical Error Correction",
+"url": "https://aclanthology.org/2025.naacl-long.261/",
+"pdf": "https://aclanthology.org/2025.naacl-long.261.pdf",
+"sub": "long",
+"id": "NAACL2025-00261"
+},
+{
+"title": "Are We Done with MMLU?",
+"url": "https://aclanthology.org/2025.naacl-long.262/",
+"pdf": "https://aclanthology.org/2025.naacl-long.262.pdf",
+"sub": "long",
+"id": "NAACL2025-00262"
+},
+{
+"title": "MeNTi: Bridging Medical Calculator and LLM Agent with Nested Tool Calling",
+"url": "https://aclanthology.org/2025.naacl-long.263/",
+"pdf": "https://aclanthology.org/2025.naacl-long.263.pdf",
+"sub": "long",
+"id": "NAACL2025-00263"
+},
+{
+"title": "Steering Knowledge Selection Behaviours in LLMs via SAE-Based Representation Engineering",
+"url": "https://aclanthology.org/2025.naacl-long.264/",
+"pdf": "https://aclanthology.org/2025.naacl-long.264.pdf",
+"sub": "long",
+"id": "NAACL2025-00264"
+},
+{
+"title": "MoDification: Mixture of Depths Made Easy",
+"url": "https://aclanthology.org/2025.naacl-long.265/",
+"pdf": "https://aclanthology.org/2025.naacl-long.265.pdf",
+"sub": "long",
+"id": "NAACL2025-00265"
+},
+{
+"title": "On the Vulnerability of Text Sanitization",
+"url": "https://aclanthology.org/2025.naacl-long.266/",
+"pdf": "https://aclanthology.org/2025.naacl-long.266.pdf",
+"sub": "long",
+"id": "NAACL2025-00266"
+},
+{
+"title": "Multilingual Needle in a Haystack: Investigating Long-Context Behavior of Multilingual Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.267/",
+"pdf": "https://aclanthology.org/2025.naacl-long.267.pdf",
+"sub": "long",
+"id": "NAACL2025-00267"
+},
+{
+"title": "Verify-in-the-Graph: Entity Disambiguation Enhancement for Complex Claim Verification with Interactive Graph Representation",
+"url": "https://aclanthology.org/2025.naacl-long.268/",
+"pdf": "https://aclanthology.org/2025.naacl-long.268.pdf",
+"sub": "long",
+"id": "NAACL2025-00268"
+},
+{
+"title": "Exploring the Potential of Large Language Models for Heterophilic Graphs",
+"url": "https://aclanthology.org/2025.naacl-long.269/",
+"pdf": "https://aclanthology.org/2025.naacl-long.269.pdf",
+"sub": "long",
+"id": "NAACL2025-00269"
+},
+{
+"title": "Exploiting Edited Large Language Models as General Scientific Optimizers",
+"url": "https://aclanthology.org/2025.naacl-long.270/",
+"pdf": "https://aclanthology.org/2025.naacl-long.270.pdf",
+"sub": "long",
+"id": "NAACL2025-00270"
+},
+{
+"title": "DIRAS: Efficient LLM Annotation of Document Relevance for Retrieval Augmented Generation",
+"url": "https://aclanthology.org/2025.naacl-long.271/",
+"pdf": "https://aclanthology.org/2025.naacl-long.271.pdf",
+"sub": "long",
+"id": "NAACL2025-00271"
+},
+{
+"title": "Hello Again! LLM-powered Personalized Agent for Long-term Dialogue",
+"url": "https://aclanthology.org/2025.naacl-long.272/",
+"pdf": "https://aclanthology.org/2025.naacl-long.272.pdf",
+"sub": "long",
+"id": "NAACL2025-00272"
+},
+{
+"title": "My LLM might Mimic AAE - But When Should It?",
+"url": "https://aclanthology.org/2025.naacl-long.273/",
+"pdf": "https://aclanthology.org/2025.naacl-long.273.pdf",
+"sub": "long",
+"id": "NAACL2025-00273"
+},
+{
+"title": "High-Dimension Human Value Representation in Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.274/",
+"pdf": "https://aclanthology.org/2025.naacl-long.274.pdf",
+"sub": "long",
+"id": "NAACL2025-00274"
+},
+{
+"title": "Not all Hallucinations are Good to Throw Away When it Comes to Legal Abstractive Summarization",
+"url": "https://aclanthology.org/2025.naacl-long.275/",
+"pdf": "https://aclanthology.org/2025.naacl-long.275.pdf",
+"sub": "long",
+"id": "NAACL2025-00275"
+},
+{
+"title": "Query-focused Referentiability Learning for Zero-shot Retrieval",
+"url": "https://aclanthology.org/2025.naacl-long.276/",
+"pdf": "https://aclanthology.org/2025.naacl-long.276.pdf",
+"sub": "long",
+"id": "NAACL2025-00276"
+},
+{
+"title": "A Novel Computational Modeling Foundation for Automatic Coherence Assessment",
+"url": "https://aclanthology.org/2025.naacl-long.277/",
+"pdf": "https://aclanthology.org/2025.naacl-long.277.pdf",
+"sub": "long",
+"id": "NAACL2025-00277"
+},
+{
+"title": "Token-based Decision Criteria Are Suboptimal in In-context Learning",
+"url": "https://aclanthology.org/2025.naacl-long.278/",
+"pdf": "https://aclanthology.org/2025.naacl-long.278.pdf",
+"sub": "long",
+"id": "NAACL2025-00278"
+},
+{
+"title": "CSEval: Towards Automated, Multi-Dimensional, and Reference-Free Counterspeech Evaluation using Auto-Calibrated LLMs",
+"url": "https://aclanthology.org/2025.naacl-long.279/",
+"pdf": "https://aclanthology.org/2025.naacl-long.279.pdf",
+"sub": "long",
+"id": "NAACL2025-00279"
+},
+{
+"title": "Multilingual Machine Translation with Open Large Language Models at Practical Scale: An Empirical Study",
+"url": "https://aclanthology.org/2025.naacl-long.280/",
+"pdf": "https://aclanthology.org/2025.naacl-long.280.pdf",
+"sub": "long",
+"id": "NAACL2025-00280"
+},
+{
+"title": "RAG LLMs are Not Safer: A Safety Analysis of Retrieval-Augmented Generation for Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.281/",
+"pdf": "https://aclanthology.org/2025.naacl-long.281.pdf",
+"sub": "long",
+"id": "NAACL2025-00281"
+},
+{
+"title": "Evaluating Evidence Attribution in Generated Fact Checking Explanations",
+"url": "https://aclanthology.org/2025.naacl-long.282/",
+"pdf": "https://aclanthology.org/2025.naacl-long.282.pdf",
+"sub": "long",
+"id": "NAACL2025-00282"
+},
+{
+"title": "ETHIC: Evaluating Large Language Models on Long-Context Tasks with High Information Coverage",
+"url": "https://aclanthology.org/2025.naacl-long.283/",
+"pdf": "https://aclanthology.org/2025.naacl-long.283.pdf",
+"sub": "long",
+"id": "NAACL2025-00283"
+},
+{
+"title": "Aggregation Artifacts in Subjective Tasks Collapse Large Language Models’ Posteriors",
+"url": "https://aclanthology.org/2025.naacl-long.284/",
+"pdf": "https://aclanthology.org/2025.naacl-long.284.pdf",
+"sub": "long",
+"id": "NAACL2025-00284"
+},
+{
+"title": "Arabic Dataset for LLM Safeguard Evaluation",
+"url": "https://aclanthology.org/2025.naacl-long.285/",
+"pdf": "https://aclanthology.org/2025.naacl-long.285.pdf",
+"sub": "long",
+"id": "NAACL2025-00285"
+},
+{
+"title": "Anticipating Future with Large Language Model for Simultaneous Machine Translation",
+"url": "https://aclanthology.org/2025.naacl-long.286/",
+"pdf": "https://aclanthology.org/2025.naacl-long.286.pdf",
+"sub": "long",
+"id": "NAACL2025-00286"
+},
+{
+"title": "GuideLLM: Exploring LLM-Guided Conversation with Applications in Autobiography Interviewing",
+"url": "https://aclanthology.org/2025.naacl-long.287/",
+"pdf": "https://aclanthology.org/2025.naacl-long.287.pdf",
+"sub": "long",
+"id": "NAACL2025-00287"
+},
+{
+"title": "Fine-Tuning Large Language Models with Sequential Instructions",
+"url": "https://aclanthology.org/2025.naacl-long.288/",
+"pdf": "https://aclanthology.org/2025.naacl-long.288.pdf",
+"sub": "long",
+"id": "NAACL2025-00288"
+},
+{
+"title": "Diverse In-Context Example Selection After Decomposing Programs and Aligned Utterances Improves Semantic Parsing",
+"url": "https://aclanthology.org/2025.naacl-long.289/",
+"pdf": "https://aclanthology.org/2025.naacl-long.289.pdf",
+"sub": "long",
+"id": "NAACL2025-00289"
+},
+{
+"title": "Elevating Legal LLM Responses: Harnessing Trainable Logical Structures and Semantic Knowledge with Legal Reasoning",
+"url": "https://aclanthology.org/2025.naacl-long.290/",
+"pdf": "https://aclanthology.org/2025.naacl-long.290.pdf",
+"sub": "long",
+"id": "NAACL2025-00290"
+},
+{
+"title": "Efficient One-shot Compression via Low-Rank Local Feature Distillation",
+"url": "https://aclanthology.org/2025.naacl-long.291/",
+"pdf": "https://aclanthology.org/2025.naacl-long.291.pdf",
+"sub": "long",
+"id": "NAACL2025-00291"
+},
+{
+"title": "Waste Not, Want Not; Recycled Gumbel Noise Improves Consistency in Natural Language Generation",
+"url": "https://aclanthology.org/2025.naacl-long.292/",
+"pdf": "https://aclanthology.org/2025.naacl-long.292.pdf",
+"sub": "long",
+"id": "NAACL2025-00292"
+},
+{
+"title": "ConQRet: A New Benchmark for Fine-Grained Automatic Evaluation of Retrieval Augmented Computational Argumentation",
+"url": "https://aclanthology.org/2025.naacl-long.293/",
+"pdf": "https://aclanthology.org/2025.naacl-long.293.pdf",
+"sub": "long",
+"id": "NAACL2025-00293"
+},
+{
+"title": "SynthDetoxM: Modern LLMs are Few-Shot Parallel Detoxification Data Annotators",
+"url": "https://aclanthology.org/2025.naacl-long.294/",
+"pdf": "https://aclanthology.org/2025.naacl-long.294.pdf",
+"sub": "long",
+"id": "NAACL2025-00294"
+},
+{
+"title": "BEMEAE: Moving Beyond Exact Span Match for Event Argument Extraction",
+"url": "https://aclanthology.org/2025.naacl-long.295/",
+"pdf": "https://aclanthology.org/2025.naacl-long.295.pdf",
+"sub": "long",
+"id": "NAACL2025-00295"
+},
+{
+"title": "uDistil-Whisper: Label-Free Data Filtering for Knowledge Distillation in Low-Data Regimes",
+"url": "https://aclanthology.org/2025.naacl-long.296/",
+"pdf": "https://aclanthology.org/2025.naacl-long.296.pdf",
+"sub": "long",
+"id": "NAACL2025-00296"
+},
+{
+"title": "Iterative Self-Tuning LLMs for Enhanced Jailbreaking Capabilities",
+"url": "https://aclanthology.org/2025.naacl-long.297/",
+"pdf": "https://aclanthology.org/2025.naacl-long.297.pdf",
+"sub": "long",
+"id": "NAACL2025-00297"
+},
+{
+"title": "VoiceTextBlender: Augmenting Large Language Models with Speech Capabilities via Single-Stage Joint Speech-Text Supervised Fine-Tuning",
+"url": "https://aclanthology.org/2025.naacl-long.298/",
+"pdf": "https://aclanthology.org/2025.naacl-long.298.pdf",
+"sub": "long",
+"id": "NAACL2025-00298"
+},
+{
+"title": "Rethinking Word Similarity: Semantic Similarity through Classification Confusion",
+"url": "https://aclanthology.org/2025.naacl-long.299/",
+"pdf": "https://aclanthology.org/2025.naacl-long.299.pdf",
+"sub": "long",
+"id": "NAACL2025-00299"
+},
+{
+"title": "SUNAR: Semantic Uncertainty based Neighborhood Aware Retrieval for Complex QA",
+"url": "https://aclanthology.org/2025.naacl-long.300/",
+"pdf": "https://aclanthology.org/2025.naacl-long.300.pdf",
+"sub": "long",
+"id": "NAACL2025-00300"
+},
+{
+"title": "Do RAG Systems Cover What Matters? Evaluating and Optimizing Responses with Sub-Question Coverage",
+"url": "https://aclanthology.org/2025.naacl-long.301/",
+"pdf": "https://aclanthology.org/2025.naacl-long.301.pdf",
+"sub": "long",
+"id": "NAACL2025-00301"
+},
+{
+"title": "Stronger Universal and Transferable Attacks by Suppressing Refusals",
+"url": "https://aclanthology.org/2025.naacl-long.302/",
+"pdf": "https://aclanthology.org/2025.naacl-long.302.pdf",
+"sub": "long",
+"id": "NAACL2025-00302"
+},
+{
+"title": "The BiGGen Bench: A Principled Benchmark for Fine-grained Evaluation of Language Models with Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.303/",
+"pdf": "https://aclanthology.org/2025.naacl-long.303.pdf",
+"sub": "long",
+"id": "NAACL2025-00303"
+},
+{
+"title": "DreamSync: Aligning Text-to-Image Generation with Image Understanding Feedback",
+"url": "https://aclanthology.org/2025.naacl-long.304/",
+"pdf": "https://aclanthology.org/2025.naacl-long.304.pdf",
+"sub": "long",
+"id": "NAACL2025-00304"
+},
+{
+"title": "Uncovering Bias in Large Vision-Language Models at Scale with Counterfactuals",
+"url": "https://aclanthology.org/2025.naacl-long.305/",
+"pdf": "https://aclanthology.org/2025.naacl-long.305.pdf",
+"sub": "long",
+"id": "NAACL2025-00305"
+},
+{
+"title": "AEGIS2.0: A Diverse AI Safety Dataset and Risks Taxonomy for Alignment of LLM Guardrails",
+"url": "https://aclanthology.org/2025.naacl-long.306/",
+"pdf": "https://aclanthology.org/2025.naacl-long.306.pdf",
+"sub": "long",
+"id": "NAACL2025-00306"
+},
+{
+"title": "UOREX: Towards Uncertainty-Aware Open Relation Extraction",
+"url": "https://aclanthology.org/2025.naacl-long.307/",
+"pdf": "https://aclanthology.org/2025.naacl-long.307.pdf",
+"sub": "long",
+"id": "NAACL2025-00307"
+},
+{
+"title": "Hephaestus: Improving Fundamental Agent Capabilities of Large Language Models through Continual Pre-Training",
+"url": "https://aclanthology.org/2025.naacl-long.308/",
+"pdf": "https://aclanthology.org/2025.naacl-long.308.pdf",
+"sub": "long",
+"id": "NAACL2025-00308"
+},
+{
+"title": "TinyThinker: Distilling Reasoning through Coarse-to-Fine Knowledge Internalization with Self-Reflection",
+"url": "https://aclanthology.org/2025.naacl-long.309/",
+"pdf": "https://aclanthology.org/2025.naacl-long.309.pdf",
+"sub": "long",
+"id": "NAACL2025-00309"
+},
+{
+"title": "VisDoM: Multi-Document QA with Visually Rich Elements Using Multimodal Retrieval-Augmented Generation",
+"url": "https://aclanthology.org/2025.naacl-long.310/",
+"pdf": "https://aclanthology.org/2025.naacl-long.310.pdf",
+"sub": "long",
+"id": "NAACL2025-00310"
+},
+{
+"title": "VTechAGP: An Academic-to-General-Audience Text Paraphrase Dataset and Benchmark Models",
+"url": "https://aclanthology.org/2025.naacl-long.311/",
+"pdf": "https://aclanthology.org/2025.naacl-long.311.pdf",
+"sub": "long",
+"id": "NAACL2025-00311"
+},
+{
+"title": "Large Language Models Share Representations of Latent Grammatical Concepts Across Typologically Diverse Languages",
+"url": "https://aclanthology.org/2025.naacl-long.312/",
+"pdf": "https://aclanthology.org/2025.naacl-long.312.pdf",
+"sub": "long",
+"id": "NAACL2025-00312"
+},
+{
+"title": "Examining and Adapting Time for Multilingual Classification via Mixture of Temporal Experts",
+"url": "https://aclanthology.org/2025.naacl-long.313/",
+"pdf": "https://aclanthology.org/2025.naacl-long.313.pdf",
+"sub": "long",
+"id": "NAACL2025-00313"
+},
+{
+"title": "FLEURS-ASL: Including American Sign Language in Massively Multilingual Multitask Evaluation",
+"url": "https://aclanthology.org/2025.naacl-long.314/",
+"pdf": "https://aclanthology.org/2025.naacl-long.314.pdf",
+"sub": "long",
+"id": "NAACL2025-00314"
+},
+{
+"title": "EvoAgent: Towards Automatic Multi-Agent Generation via Evolutionary Algorithms",
+"url": "https://aclanthology.org/2025.naacl-long.315/",
+"pdf": "https://aclanthology.org/2025.naacl-long.315.pdf",
+"sub": "long",
+"id": "NAACL2025-00315"
+},
+{
+"title": "EmoCharacter: Evaluating the Emotional Fidelity of Role-Playing Agents in Dialogues",
+"url": "https://aclanthology.org/2025.naacl-long.316/",
+"pdf": "https://aclanthology.org/2025.naacl-long.316.pdf",
+"sub": "long",
+"id": "NAACL2025-00316"
+},
+{
+"title": "Language Models can Categorize System Inputs for Performance Analysis",
+"url": "https://aclanthology.org/2025.naacl-long.317/",
+"pdf": "https://aclanthology.org/2025.naacl-long.317.pdf",
+"sub": "long",
+"id": "NAACL2025-00317"
+},
+{
+"title": "FinEval: A Chinese Financial Domain Knowledge Evaluation Benchmark for Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.318/",
+"pdf": "https://aclanthology.org/2025.naacl-long.318.pdf",
+"sub": "long",
+"id": "NAACL2025-00318"
+},
+{
+"title": "Rethinking the Role of LLMs for Document-level Relation Extraction: a Refiner with Task Distribution and Probability Fusion",
+"url": "https://aclanthology.org/2025.naacl-long.319/",
+"pdf": "https://aclanthology.org/2025.naacl-long.319.pdf",
+"sub": "long",
+"id": "NAACL2025-00319"
+},
+{
+"title": "Decomposition Dilemmas: Does Claim Decomposition Boost or Burden Fact-Checking Performance?",
+"url": "https://aclanthology.org/2025.naacl-long.320/",
+"pdf": "https://aclanthology.org/2025.naacl-long.320.pdf",
+"sub": "long",
+"id": "NAACL2025-00320"
+},
+{
+"title": "Model Surgery: Modulating LLM’s Behavior Via Simple Parameter Editing",
+"url": "https://aclanthology.org/2025.naacl-long.321/",
+"pdf": "https://aclanthology.org/2025.naacl-long.321.pdf",
+"sub": "long",
+"id": "NAACL2025-00321"
+},
+{
+"title": "Effective Skill Unlearning through Intervention and Abstention",
+"url": "https://aclanthology.org/2025.naacl-long.322/",
+"pdf": "https://aclanthology.org/2025.naacl-long.322.pdf",
+"sub": "long",
+"id": "NAACL2025-00322"
+},
+{
+"title": "CharacterBox: Evaluating the Role-Playing Capabilities of LLMs in Text-Based Virtual Worlds",
+"url": "https://aclanthology.org/2025.naacl-long.323/",
+"pdf": "https://aclanthology.org/2025.naacl-long.323.pdf",
+"sub": "long",
+"id": "NAACL2025-00323"
+},
+{
+"title": "A Cognitive Evaluation Benchmark of Image Reasoning and Description for Large Vision-Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.324/",
+"pdf": "https://aclanthology.org/2025.naacl-long.324.pdf",
+"sub": "long",
+"id": "NAACL2025-00324"
+},
+{
+"title": "CoME: An Unlearning-based Approach to Conflict-free Model Editing",
+"url": "https://aclanthology.org/2025.naacl-long.325/",
+"pdf": "https://aclanthology.org/2025.naacl-long.325.pdf",
+"sub": "long",
+"id": "NAACL2025-00325"
+},
+{
+"title": "On The Origin of Cultural Biases in Language Models: From Pre-training Data to Linguistic Phenomena",
+"url": "https://aclanthology.org/2025.naacl-long.326/",
+"pdf": "https://aclanthology.org/2025.naacl-long.326.pdf",
+"sub": "long",
+"id": "NAACL2025-00326"
+},
+{
+"title": "Adapting Sentence-level Automatic Metrics for Document-level Simplification Evaluation",
+"url": "https://aclanthology.org/2025.naacl-long.327/",
+"pdf": "https://aclanthology.org/2025.naacl-long.327.pdf",
+"sub": "long",
+"id": "NAACL2025-00327"
+},
+{
+"title": "Decoding Speculative Decoding",
+"url": "https://aclanthology.org/2025.naacl-long.328/",
+"pdf": "https://aclanthology.org/2025.naacl-long.328.pdf",
+"sub": "long",
+"id": "NAACL2025-00328"
+},
+{
+"title": "Leveraging LLM For Synchronizing Information Across Multilingual Tables",
+"url": "https://aclanthology.org/2025.naacl-long.329/",
+"pdf": "https://aclanthology.org/2025.naacl-long.329.pdf",
+"sub": "long",
+"id": "NAACL2025-00329"
+},
+{
+"title": "ConMeC: A Dataset for Metonymy Resolution with Common Nouns",
+"url": "https://aclanthology.org/2025.naacl-long.330/",
+"pdf": "https://aclanthology.org/2025.naacl-long.330.pdf",
+"sub": "long",
+"id": "NAACL2025-00330"
+},
+{
+"title": "Self-DC: When to Reason and When to Act? Self Divide-and-Conquer for Compositional Unknown Questions",
+"url": "https://aclanthology.org/2025.naacl-long.331/",
+"pdf": "https://aclanthology.org/2025.naacl-long.331.pdf",
+"sub": "long",
+"id": "NAACL2025-00331"
+},
+{
+"title": "TRANSIENTTABLES: Evaluating LLMs’ Reasoning on Temporally Evolving Semi-structured Tables",
+"url": "https://aclanthology.org/2025.naacl-long.332/",
+"pdf": "https://aclanthology.org/2025.naacl-long.332.pdf",
+"sub": "long",
+"id": "NAACL2025-00332"
+},
+{
+"title": "AdvisorQA: Towards Helpful and Harmless Advice-seeking Question Answering with Collective Intelligence",
+"url": "https://aclanthology.org/2025.naacl-long.333/",
+"pdf": "https://aclanthology.org/2025.naacl-long.333.pdf",
+"sub": "long",
+"id": "NAACL2025-00333"
+},
+{
+"title": "tRAG: Term-level Retrieval-Augmented Generation for Domain-Adaptive Retrieval",
+"url": "https://aclanthology.org/2025.naacl-long.334/",
+"pdf": "https://aclanthology.org/2025.naacl-long.334.pdf",
+"sub": "long",
+"id": "NAACL2025-00334"
+},
+{
+"title": "JRE-L: Journalist, Reader, and Editor LLMs in the Loop for Science Journalism for the General Audience",
+"url": "https://aclanthology.org/2025.naacl-long.335/",
+"pdf": "https://aclanthology.org/2025.naacl-long.335.pdf",
+"sub": "long",
+"id": "NAACL2025-00335"
+},
+{
+"title": "Take the essence and discard the dross: A Rethinking on Data Selection for Fine-Tuning Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.336/",
+"pdf": "https://aclanthology.org/2025.naacl-long.336.pdf",
+"sub": "long",
+"id": "NAACL2025-00336"
+},
+{
+"title": "Graph Neural Network Enhanced Retrieval for Question Answering of Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.337/",
+"pdf": "https://aclanthology.org/2025.naacl-long.337.pdf",
+"sub": "long",
+"id": "NAACL2025-00337"
+},
+{
+"title": "Pula: Training Large Language Models for Setswana",
+"url": "https://aclanthology.org/2025.naacl-long.338/",
+"pdf": "https://aclanthology.org/2025.naacl-long.338.pdf",
+"sub": "long",
+"id": "NAACL2025-00338"
+},
+{
+"title": "LegalViz: Legal Text Visualization by Text To Diagram Generation",
+"url": "https://aclanthology.org/2025.naacl-long.339/",
+"pdf": "https://aclanthology.org/2025.naacl-long.339.pdf",
+"sub": "long",
+"id": "NAACL2025-00339"
+},
+{
+"title": "Active Few-Shot Learning for Text Classification",
+"url": "https://aclanthology.org/2025.naacl-long.340/",
+"pdf": "https://aclanthology.org/2025.naacl-long.340.pdf",
+"sub": "long",
+"id": "NAACL2025-00340"
+},
+{
+"title": "Enhancing Multimodal Entity Linking with Jaccard Distance-based Conditional Contrastive Learning and Contextual Visual Augmentation",
+"url": "https://aclanthology.org/2025.naacl-long.341/",
+"pdf": "https://aclanthology.org/2025.naacl-long.341.pdf",
+"sub": "long",
+"id": "NAACL2025-00341"
+},
+{
+"title": "ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.342/",
+"pdf": "https://aclanthology.org/2025.naacl-long.342.pdf",
+"sub": "long",
+"id": "NAACL2025-00342"
+},
+{
+"title": "Logit Separability-Driven Samples and Multiple Class-Related Words Selection for Advancing In-Context Learning",
+"url": "https://aclanthology.org/2025.naacl-long.343/",
+"pdf": "https://aclanthology.org/2025.naacl-long.343.pdf",
+"sub": "long",
+"id": "NAACL2025-00343"
+},
+{
+"title": "Identifying Emerging Concepts in Large Corpora",
+"url": "https://aclanthology.org/2025.naacl-long.344/",
+"pdf": "https://aclanthology.org/2025.naacl-long.344.pdf",
+"sub": "long",
+"id": "NAACL2025-00344"
+},
+{
+"title": "CodeSCM: Causal Analysis for Multi-Modal Code Generation",
+"url": "https://aclanthology.org/2025.naacl-long.345/",
+"pdf": "https://aclanthology.org/2025.naacl-long.345.pdf",
+"sub": "long",
+"id": "NAACL2025-00345"
+},
+{
+"title": "From Distributional to Overton Pluralism: Investigating Large Language Model Alignment",
+"url": "https://aclanthology.org/2025.naacl-long.346/",
+"pdf": "https://aclanthology.org/2025.naacl-long.346.pdf",
+"sub": "long",
+"id": "NAACL2025-00346"
+},
+{
+"title": "Advancing MoE Efficiency: A Collaboration-Constrained Routing (C2R) Strategy for Better Expert Parallelism Design",
+"url": "https://aclanthology.org/2025.naacl-long.347/",
+"pdf": "https://aclanthology.org/2025.naacl-long.347.pdf",
+"sub": "long",
+"id": "NAACL2025-00347"
+},
+{
+"title": "LibEvolutionEval: A Benchmark and Study for Version-Specific Code Generation",
+"url": "https://aclanthology.org/2025.naacl-long.348/",
+"pdf": "https://aclanthology.org/2025.naacl-long.348.pdf",
+"sub": "long",
+"id": "NAACL2025-00348"
+},
+{
+"title": "Evaluating and Mitigating Object Hallucination in Large Vision-Language Models: Can They Still See Removed Objects?",
+"url": "https://aclanthology.org/2025.naacl-long.349/",
+"pdf": "https://aclanthology.org/2025.naacl-long.349.pdf",
+"sub": "long",
+"id": "NAACL2025-00349"
+},
+{
+"title": "Self-Pluralising Culture Alignment for Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.350/",
+"pdf": "https://aclanthology.org/2025.naacl-long.350.pdf",
+"sub": "long",
+"id": "NAACL2025-00350"
+},
+{
+"title": "K-COMP: Retrieval-Augmented Medical Domain Question Answering With Knowledge-Injected Compressor",
+"url": "https://aclanthology.org/2025.naacl-long.351/",
+"pdf": "https://aclanthology.org/2025.naacl-long.351.pdf",
+"sub": "long",
+"id": "NAACL2025-00351"
+},
+{
+"title": "DrawEduMath: Evaluating Vision Language Models with Expert-Annotated Students’ Hand-Drawn Math Images",
+"url": "https://aclanthology.org/2025.naacl-long.352/",
+"pdf": "https://aclanthology.org/2025.naacl-long.352.pdf",
+"sub": "long",
+"id": "NAACL2025-00352"
+},
+{
+"title": "Knowledge Graph Guided Evaluation of Abstention Techniques",
+"url": "https://aclanthology.org/2025.naacl-long.353/",
+"pdf": "https://aclanthology.org/2025.naacl-long.353.pdf",
+"sub": "long",
+"id": "NAACL2025-00353"
+},
+{
+"title": "Wav2Prompt: End-to-End Speech Prompt Learning and Task-based Fine-tuning for Text-based LLMs",
+"url": "https://aclanthology.org/2025.naacl-long.354/",
+"pdf": "https://aclanthology.org/2025.naacl-long.354.pdf",
+"sub": "long",
+"id": "NAACL2025-00354"
+},
+{
+"title": "Legal Judgment Prediction based on Knowledge-enhanced Multi-Task and Multi-Label Text Classification",
+"url": "https://aclanthology.org/2025.naacl-long.355/",
+"pdf": "https://aclanthology.org/2025.naacl-long.355.pdf",
+"sub": "long",
+"id": "NAACL2025-00355"
+},
+{
+"title": "SPeCtrum: A Grounded Framework for Multidimensional Identity Representation in LLM-Based Agent",
+"url": "https://aclanthology.org/2025.naacl-long.356/",
+"pdf": "https://aclanthology.org/2025.naacl-long.356.pdf",
+"sub": "long",
+"id": "NAACL2025-00356"
+},
+{
+"title": "Beemo: Benchmark of Expert-edited Machine-generated Outputs",
+"url": "https://aclanthology.org/2025.naacl-long.357/",
+"pdf": "https://aclanthology.org/2025.naacl-long.357.pdf",
+"sub": "long",
+"id": "NAACL2025-00357"
+},
+{
+"title": "SANDWiCH: Semantical Analysis of Neighbours for Disambiguating Words in Context ad Hoc",
+"url": "https://aclanthology.org/2025.naacl-long.358/",
+"pdf": "https://aclanthology.org/2025.naacl-long.358.pdf",
+"sub": "long",
+"id": "NAACL2025-00358"
+},
+{
+"title": "Towards Automatic Evaluation for Image Transcreation",
+"url": "https://aclanthology.org/2025.naacl-long.359/",
+"pdf": "https://aclanthology.org/2025.naacl-long.359.pdf",
+"sub": "long",
+"id": "NAACL2025-00359"
+},
+{
+"title": "ImgTrojan: Jailbreaking Vision-Language Models with ONE Image",
+"url": "https://aclanthology.org/2025.naacl-long.360/",
+"pdf": "https://aclanthology.org/2025.naacl-long.360.pdf",
+"sub": "long",
+"id": "NAACL2025-00360"
+},
+{
+"title": "RAG-Star: Enhancing Deliberative Reasoning with Retrieval Augmented Verification and Refinement",
+"url": "https://aclanthology.org/2025.naacl-long.361/",
+"pdf": "https://aclanthology.org/2025.naacl-long.361.pdf",
+"sub": "long",
+"id": "NAACL2025-00361"
+},
+{
+"title": "Mitigating Biases of Large Language Models in Stance Detection with Counterfactual Augmented Calibration",
+"url": "https://aclanthology.org/2025.naacl-long.362/",
+"pdf": "https://aclanthology.org/2025.naacl-long.362.pdf",
+"sub": "long",
+"id": "NAACL2025-00362"
+},
+{
+"title": "Beyond the Next Token: Towards Prompt-Robust Zero-Shot Classification via Efficient Multi-Token Prediction",
+"url": "https://aclanthology.org/2025.naacl-long.363/",
+"pdf": "https://aclanthology.org/2025.naacl-long.363.pdf",
+"sub": "long",
+"id": "NAACL2025-00363"
+},
+{
+"title": "Investigating Hallucinations in Simultaneous Machine Translation: Knowledge Distillation Solution and Components Analysis",
+"url": "https://aclanthology.org/2025.naacl-long.364/",
+"pdf": "https://aclanthology.org/2025.naacl-long.364.pdf",
+"sub": "long",
+"id": "NAACL2025-00364"
+},
+{
+"title": "Markov Chain of Thought for Efficient Mathematical Reasoning",
+"url": "https://aclanthology.org/2025.naacl-long.365/",
+"pdf": "https://aclanthology.org/2025.naacl-long.365.pdf",
+"sub": "long",
+"id": "NAACL2025-00365"
+},
+{
+"title": "Towards Inducing Long-Context Abilities in Multilingual Neural Machine Translation Models",
+"url": "https://aclanthology.org/2025.naacl-long.366/",
+"pdf": "https://aclanthology.org/2025.naacl-long.366.pdf",
+"sub": "long",
+"id": "NAACL2025-00366"
+},
+{
+"title": "Yeah, Un, Oh: Continuous and Real-time Backchannel Prediction with Fine-tuning of Voice Activity Projection",
+"url": "https://aclanthology.org/2025.naacl-long.367/",
+"pdf": "https://aclanthology.org/2025.naacl-long.367.pdf",
+"sub": "long",
+"id": "NAACL2025-00367"
+},
+{
+"title": "Prompt Compression for Large Language Models: A Survey",
+"url": "https://aclanthology.org/2025.naacl-long.368/",
+"pdf": "https://aclanthology.org/2025.naacl-long.368.pdf",
+"sub": "long",
+"id": "NAACL2025-00368"
+},
+{
+"title": "Goal-Conditioned DPO: Prioritizing Safety in Misaligned Instructions",
+"url": "https://aclanthology.org/2025.naacl-long.369/",
+"pdf": "https://aclanthology.org/2025.naacl-long.369.pdf",
+"sub": "long",
+"id": "NAACL2025-00369"
+},
+{
+"title": "K-Level Reasoning: Establishing Higher Order Beliefs in Large Language Models for Strategic Reasoning",
+"url": "https://aclanthology.org/2025.naacl-long.370/",
+"pdf": "https://aclanthology.org/2025.naacl-long.370.pdf",
+"sub": "long",
+"id": "NAACL2025-00370"
+},
+{
+"title": "SylloBio-NLI: Evaluating Large Language Models on Biomedical Syllogistic Reasoning",
+"url": "https://aclanthology.org/2025.naacl-long.371/",
+"pdf": "https://aclanthology.org/2025.naacl-long.371.pdf",
+"sub": "long",
+"id": "NAACL2025-00371"
+},
+{
+"title": "The State and Fate of Summarization Datasets: A Survey",
+"url": "https://aclanthology.org/2025.naacl-long.372/",
+"pdf": "https://aclanthology.org/2025.naacl-long.372.pdf",
+"sub": "long",
+"id": "NAACL2025-00372"
+},
+{
+"title": "MGM: Global Understanding of Audience Overlap Graphs for Predicting the Factuality and the Bias of News Media",
+"url": "https://aclanthology.org/2025.naacl-long.373/",
+"pdf": "https://aclanthology.org/2025.naacl-long.373.pdf",
+"sub": "long",
+"id": "NAACL2025-00373"
+},
+{
+"title": "A Logical Fallacy-Informed Framework for Argument Generation",
+"url": "https://aclanthology.org/2025.naacl-long.374/",
+"pdf": "https://aclanthology.org/2025.naacl-long.374.pdf",
+"sub": "long",
+"id": "NAACL2025-00374"
+},
+{
+"title": "LLaMA-Berry: Pairwise Optimization for Olympiad-level Mathematical Reasoning via O1-like Monte Carlo Tree Search",
+"url": "https://aclanthology.org/2025.naacl-long.375/",
+"pdf": "https://aclanthology.org/2025.naacl-long.375.pdf",
+"sub": "long",
+"id": "NAACL2025-00375"
+},
+{
+"title": "Generative Prompt Internalization",
+"url": "https://aclanthology.org/2025.naacl-long.376/",
+"pdf": "https://aclanthology.org/2025.naacl-long.376.pdf",
+"sub": "long",
+"id": "NAACL2025-00376"
+},
+{
+"title": "Script-Agnosticism and its Impact on Language Identification for Dravidian Languages",
+"url": "https://aclanthology.org/2025.naacl-long.377/",
+"pdf": "https://aclanthology.org/2025.naacl-long.377.pdf",
+"sub": "long",
+"id": "NAACL2025-00377"
+},
+{
+"title": "NAT: Enhancing Agent Tuning with Negative Samples",
+"url": "https://aclanthology.org/2025.naacl-long.378/",
+"pdf": "https://aclanthology.org/2025.naacl-long.378.pdf",
+"sub": "long",
+"id": "NAACL2025-00378"
+},
+{
+"title": "Hazards in Daily Life? Enabling Robots to Proactively Detect and Resolve Anomalies",
+"url": "https://aclanthology.org/2025.naacl-long.379/",
+"pdf": "https://aclanthology.org/2025.naacl-long.379.pdf",
+"sub": "long",
+"id": "NAACL2025-00379"
+},
+{
+"title": "How to Make the Most of LLMs’ Grammatical Knowledge for Acceptability Judgments",
+"url": "https://aclanthology.org/2025.naacl-long.380/",
+"pdf": "https://aclanthology.org/2025.naacl-long.380.pdf",
+"sub": "long",
+"id": "NAACL2025-00380"
+},
+{
+"title": "Is Your LLM Outdated? A Deep Look at Temporal Generalization",
+"url": "https://aclanthology.org/2025.naacl-long.381/",
+"pdf": "https://aclanthology.org/2025.naacl-long.381.pdf",
+"sub": "long",
+"id": "NAACL2025-00381"
+},
+{
+"title": "Towards a Perspectivist Turn in Argument Quality Assessment",
+"url": "https://aclanthology.org/2025.naacl-long.382/",
+"pdf": "https://aclanthology.org/2025.naacl-long.382.pdf",
+"sub": "long",
+"id": "NAACL2025-00382"
+},
+{
+"title": "A Picture is Worth A Thousand Numbers: Enabling LLMs Reason about Time Series via Visualization",
+"url": "https://aclanthology.org/2025.naacl-long.383/",
+"pdf": "https://aclanthology.org/2025.naacl-long.383.pdf",
+"sub": "long",
+"id": "NAACL2025-00383"
+},
+{
+"title": "PlagBench: Exploring the Duality of Large Language Models in Plagiarism Generation and Detection",
+"url": "https://aclanthology.org/2025.naacl-long.384/",
+"pdf": "https://aclanthology.org/2025.naacl-long.384.pdf",
+"sub": "long",
+"id": "NAACL2025-00384"
+},
+{
+"title": "Commonality and Individuality! Integrating Humor Commonality with Speaker Individuality for Humor Recognition",
+"url": "https://aclanthology.org/2025.naacl-long.385/",
+"pdf": "https://aclanthology.org/2025.naacl-long.385.pdf",
+"sub": "long",
+"id": "NAACL2025-00385"
+},
+{
+"title": "CAST: Corpus-Aware Self-similarity Enhanced Topic modelling",
+"url": "https://aclanthology.org/2025.naacl-long.386/",
+"pdf": "https://aclanthology.org/2025.naacl-long.386.pdf",
+"sub": "long",
+"id": "NAACL2025-00386"
+},
+{
+"title": "A Zero-Shot Open-Vocabulary Pipeline for Dialogue Understanding",
+"url": "https://aclanthology.org/2025.naacl-long.387/",
+"pdf": "https://aclanthology.org/2025.naacl-long.387.pdf",
+"sub": "long",
+"id": "NAACL2025-00387"
+},
+{
+"title": "Navigating the Cultural Kaleidoscope: A Hitchhiker’s Guide to Sensitivity in Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.388/",
+"pdf": "https://aclanthology.org/2025.naacl-long.388.pdf",
+"sub": "long",
+"id": "NAACL2025-00388"
+},
+{
+"title": "Padding Tone: A Mechanistic Analysis of Padding Tokens in T2I Models",
+"url": "https://aclanthology.org/2025.naacl-long.389/",
+"pdf": "https://aclanthology.org/2025.naacl-long.389.pdf",
+"sub": "long",
+"id": "NAACL2025-00389"
+},
+{
+"title": "In-Context Learning (and Unlearning) of Length Biases",
+"url": "https://aclanthology.org/2025.naacl-long.390/",
+"pdf": "https://aclanthology.org/2025.naacl-long.390.pdf",
+"sub": "long",
+"id": "NAACL2025-00390"
+},
+{
+"title": "AdTEC: A Unified Benchmark for Evaluating Text Quality in Search Engine Advertising",
+"url": "https://aclanthology.org/2025.naacl-long.391/",
+"pdf": "https://aclanthology.org/2025.naacl-long.391.pdf",
+"sub": "long",
+"id": "NAACL2025-00391"
+},
+{
+"title": "Empowering Retrieval-based Conversational Recommendation with Contrasting User Preferences",
+"url": "https://aclanthology.org/2025.naacl-long.392/",
+"pdf": "https://aclanthology.org/2025.naacl-long.392.pdf",
+"sub": "long",
+"id": "NAACL2025-00392"
+},
+{
+"title": "LRQ: Optimizing Post-Training Quantization for Large Language Models by Learning Low-Rank Weight-Scaling Matrices",
+"url": "https://aclanthology.org/2025.naacl-long.393/",
+"pdf": "https://aclanthology.org/2025.naacl-long.393.pdf",
+"sub": "long",
+"id": "NAACL2025-00393"
+},
+{
+"title": "Towards Robust Knowledge Representations in Multilingual LLMs for Equivalence and Inheritance based Consistent Reasoning",
+"url": "https://aclanthology.org/2025.naacl-long.394/",
+"pdf": "https://aclanthology.org/2025.naacl-long.394.pdf",
+"sub": "long",
+"id": "NAACL2025-00394"
+},
+{
+"title": "LLMs as Meta-Reviewers’ Assistants: A Case Study",
+"url": "https://aclanthology.org/2025.naacl-long.395/",
+"pdf": "https://aclanthology.org/2025.naacl-long.395.pdf",
+"sub": "long",
+"id": "NAACL2025-00395"
+},
+{
+"title": "A Survey of NLP Progress in Sino-Tibetan Low-Resource Languages",
+"url": "https://aclanthology.org/2025.naacl-long.396/",
+"pdf": "https://aclanthology.org/2025.naacl-long.396.pdf",
+"sub": "long",
+"id": "NAACL2025-00396"
+},
+{
+"title": "Enhancing Language Model Hypernetworks with Restart: A Study on Optimization",
+"url": "https://aclanthology.org/2025.naacl-long.397/",
+"pdf": "https://aclanthology.org/2025.naacl-long.397.pdf",
+"sub": "long",
+"id": "NAACL2025-00397"
+},
+{
+"title": "Functional Lexicon in Subword Tokenization",
+"url": "https://aclanthology.org/2025.naacl-long.398/",
+"pdf": "https://aclanthology.org/2025.naacl-long.398.pdf",
+"sub": "long",
+"id": "NAACL2025-00398"
+},
+{
+"title": "Getting More Juice Out of Your Data: Hard Pair Refinement Enhances Visual-Language Models Without Extra Data",
+"url": "https://aclanthology.org/2025.naacl-long.399/",
+"pdf": "https://aclanthology.org/2025.naacl-long.399.pdf",
+"sub": "long",
+"id": "NAACL2025-00399"
+},
+{
+"title": "Evaluating the Prompt Steerability of Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.400/",
+"pdf": "https://aclanthology.org/2025.naacl-long.400.pdf",
+"sub": "long",
+"id": "NAACL2025-00400"
+},
+{
+"title": "A Data-Driven Method for Analyzing and Quantifying Lyrics-Dance Motion Relationships",
+"url": "https://aclanthology.org/2025.naacl-long.401/",
+"pdf": "https://aclanthology.org/2025.naacl-long.401.pdf",
+"sub": "long",
+"id": "NAACL2025-00401"
+},
+{
+"title": "CROPE: Evaluating In-Context Adaptation of Vision and Language Models to Culture-Specific Concepts",
+"url": "https://aclanthology.org/2025.naacl-long.402/",
+"pdf": "https://aclanthology.org/2025.naacl-long.402.pdf",
+"sub": "long",
+"id": "NAACL2025-00402"
+},
+{
+"title": "PicPersona-TOD : A Dataset for Personalizing Utterance Style in Task-Oriented Dialogue with Image Persona",
+"url": "https://aclanthology.org/2025.naacl-long.403/",
+"pdf": "https://aclanthology.org/2025.naacl-long.403.pdf",
+"sub": "long",
+"id": "NAACL2025-00403"
+},
+{
+"title": "Scaling LLM Inference Efficiently with Optimized Sample Compute Allocation",
+"url": "https://aclanthology.org/2025.naacl-long.404/",
+"pdf": "https://aclanthology.org/2025.naacl-long.404.pdf",
+"sub": "long",
+"id": "NAACL2025-00404"
+},
+{
+"title": "Large Language Models for Persian-English Idiom Translation",
+"url": "https://aclanthology.org/2025.naacl-long.405/",
+"pdf": "https://aclanthology.org/2025.naacl-long.405.pdf",
+"sub": "long",
+"id": "NAACL2025-00405"
+},
+{
+"title": "Follow the Beaten Path: The Role of Route Patterns on Vision-Language Navigation Agents Generalization Abilities",
+"url": "https://aclanthology.org/2025.naacl-long.406/",
+"pdf": "https://aclanthology.org/2025.naacl-long.406.pdf",
+"sub": "long",
+"id": "NAACL2025-00406"
+},
+{
+"title": "Sneaking Syntax into Transformer Language Models with Tree Regularization",
+"url": "https://aclanthology.org/2025.naacl-long.407/",
+"pdf": "https://aclanthology.org/2025.naacl-long.407.pdf",
+"sub": "long",
+"id": "NAACL2025-00407"
+},
+{
+"title": "Meta-Cultural Competence: Climbing the Right Hill of Cultural Awareness",
+"url": "https://aclanthology.org/2025.naacl-long.408/",
+"pdf": "https://aclanthology.org/2025.naacl-long.408.pdf",
+"sub": "long",
+"id": "NAACL2025-00408"
+},
+{
+"title": "Reading between the Lines: Can LLMs Identify Cross-Cultural Communication Gaps?",
+"url": "https://aclanthology.org/2025.naacl-long.409/",
+"pdf": "https://aclanthology.org/2025.naacl-long.409.pdf",
+"sub": "long",
+"id": "NAACL2025-00409"
+},
+{
+"title": "HMT: Hierarchical Memory Transformer for Efficient Long Context Language Processing",
+"url": "https://aclanthology.org/2025.naacl-long.410/",
+"pdf": "https://aclanthology.org/2025.naacl-long.410.pdf",
+"sub": "long",
+"id": "NAACL2025-00410"
+},
+{
+"title": "Faux Polyglot: A Study on Information Disparity in Multilingual Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.411/",
+"pdf": "https://aclanthology.org/2025.naacl-long.411.pdf",
+"sub": "long",
+"id": "NAACL2025-00411"
+},
+{
+"title": "Teaching Models to Balance Resisting and Accepting Persuasion",
+"url": "https://aclanthology.org/2025.naacl-long.412/",
+"pdf": "https://aclanthology.org/2025.naacl-long.412.pdf",
+"sub": "long",
+"id": "NAACL2025-00412"
+},
+{
+"title": "Making Language Models Robust Against Negation",
+"url": "https://aclanthology.org/2025.naacl-long.413/",
+"pdf": "https://aclanthology.org/2025.naacl-long.413.pdf",
+"sub": "long",
+"id": "NAACL2025-00413"
+},
+{
+"title": "Through the Lens of History: Methods for Analyzing Temporal Variation in Content and Framing of State-run Chinese Newspapers",
+"url": "https://aclanthology.org/2025.naacl-long.414/",
+"pdf": "https://aclanthology.org/2025.naacl-long.414.pdf",
+"sub": "long",
+"id": "NAACL2025-00414"
+},
+{
+"title": "PoisonedParrot: Subtle Data Poisoning Attacks to Elicit Copyright-Infringing Content from Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.415/",
+"pdf": "https://aclanthology.org/2025.naacl-long.415.pdf",
+"sub": "long",
+"id": "NAACL2025-00415"
+},
+{
+"title": "Towards Operationalizing Right to Data Protection",
+"url": "https://aclanthology.org/2025.naacl-long.416/",
+"pdf": "https://aclanthology.org/2025.naacl-long.416.pdf",
+"sub": "long",
+"id": "NAACL2025-00416"
+},
+{
+"title": "Learning vs Retrieval: The Role of In-Context Examples in Regression with Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.417/",
+"pdf": "https://aclanthology.org/2025.naacl-long.417.pdf",
+"sub": "long",
+"id": "NAACL2025-00417"
+},
+{
+"title": "GLiREL - Generalist Model for Zero-Shot Relation Extraction",
+"url": "https://aclanthology.org/2025.naacl-long.418/",
+"pdf": "https://aclanthology.org/2025.naacl-long.418.pdf",
+"sub": "long",
+"id": "NAACL2025-00418"
+},
+{
+"title": "ComPO: Community Preferences for Language Model Personalization",
+"url": "https://aclanthology.org/2025.naacl-long.419/",
+"pdf": "https://aclanthology.org/2025.naacl-long.419.pdf",
+"sub": "long",
+"id": "NAACL2025-00419"
+},
+{
+"title": "GroundCocoa: A Benchmark for Evaluating Compositional & Conditional Reasoning in Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.420/",
+"pdf": "https://aclanthology.org/2025.naacl-long.420.pdf",
+"sub": "long",
+"id": "NAACL2025-00420"
+},
+{
+"title": "ALPACA AGAINST VICUNA: Using LLMs to Uncover Memorization of LLMs",
+"url": "https://aclanthology.org/2025.naacl-long.421/",
+"pdf": "https://aclanthology.org/2025.naacl-long.421.pdf",
+"sub": "long",
+"id": "NAACL2025-00421"
+},
+{
+"title": "Evaluating Contextualized Representations of (Spanish) Ambiguous Words: A New Lexical Resource and Empirical Analysis",
+"url": "https://aclanthology.org/2025.naacl-long.422/",
+"pdf": "https://aclanthology.org/2025.naacl-long.422.pdf",
+"sub": "long",
+"id": "NAACL2025-00422"
+},
+{
+"title": "Understanding LLMs’ Fluid Intelligence Deficiency: An Analysis of the ARC Task",
+"url": "https://aclanthology.org/2025.naacl-long.423/",
+"pdf": "https://aclanthology.org/2025.naacl-long.423.pdf",
+"sub": "long",
+"id": "NAACL2025-00423"
+},
+{
+"title": "FedSpaLLM: Federated Pruning of Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.424/",
+"pdf": "https://aclanthology.org/2025.naacl-long.424.pdf",
+"sub": "long",
+"id": "NAACL2025-00424"
+},
+{
+"title": "IHEval: Evaluating Language Models on Following the Instruction Hierarchy",
+"url": "https://aclanthology.org/2025.naacl-long.425/",
+"pdf": "https://aclanthology.org/2025.naacl-long.425.pdf",
+"sub": "long",
+"id": "NAACL2025-00425"
+},
+{
+"title": "Afrispeech-Dialog: A Benchmark Dataset for Spontaneous English Conversations in Healthcare and Beyond",
+"url": "https://aclanthology.org/2025.naacl-long.426/",
+"pdf": "https://aclanthology.org/2025.naacl-long.426.pdf",
+"sub": "long",
+"id": "NAACL2025-00426"
+},
+{
+"title": "THREAD: Thinking Deeper with Recursive Spawning",
+"url": "https://aclanthology.org/2025.naacl-long.427/",
+"pdf": "https://aclanthology.org/2025.naacl-long.427.pdf",
+"sub": "long",
+"id": "NAACL2025-00427"
+},
+{
+"title": "CORG: Generating Answers from Complex, Interrelated Contexts",
+"url": "https://aclanthology.org/2025.naacl-long.428/",
+"pdf": "https://aclanthology.org/2025.naacl-long.428.pdf",
+"sub": "long",
+"id": "NAACL2025-00428"
+},
+{
+"title": "Generating Diverse Hypotheses for Inductive Reasoning",
+"url": "https://aclanthology.org/2025.naacl-long.429/",
+"pdf": "https://aclanthology.org/2025.naacl-long.429.pdf",
+"sub": "long",
+"id": "NAACL2025-00429"
+},
+{
+"title": "On the Analysis and Distillation of Emergent Outlier Properties in Pre-trained Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.430/",
+"pdf": "https://aclanthology.org/2025.naacl-long.430.pdf",
+"sub": "long",
+"id": "NAACL2025-00430"
+},
+{
+"title": "Open-World Evaluation for Retrieving Diverse Perspectives",
+"url": "https://aclanthology.org/2025.naacl-long.431/",
+"pdf": "https://aclanthology.org/2025.naacl-long.431.pdf",
+"sub": "long",
+"id": "NAACL2025-00431"
+},
+{
+"title": "Analyzing the Inner Workings of Transformers in Compositional Generalization",
+"url": "https://aclanthology.org/2025.naacl-long.432/",
+"pdf": "https://aclanthology.org/2025.naacl-long.432.pdf",
+"sub": "long",
+"id": "NAACL2025-00432"
+},
+{
+"title": "Substance Beats Style: Why Beginning Students Fail to Code with LLMs",
+"url": "https://aclanthology.org/2025.naacl-long.433/",
+"pdf": "https://aclanthology.org/2025.naacl-long.433.pdf",
+"sub": "long",
+"id": "NAACL2025-00433"
+},
+{
+"title": "Reverse Thinking Makes LLMs Stronger Reasoners",
+"url": "https://aclanthology.org/2025.naacl-long.434/",
+"pdf": "https://aclanthology.org/2025.naacl-long.434.pdf",
+"sub": "long",
+"id": "NAACL2025-00434"
+},
+{
+"title": "Towards Lifelong Dialogue Agents via Timeline-based Memory Management",
+"url": "https://aclanthology.org/2025.naacl-long.435/",
+"pdf": "https://aclanthology.org/2025.naacl-long.435.pdf",
+"sub": "long",
+"id": "NAACL2025-00435"
+},
+{
+"title": "StyleDistance: Stronger Content-Independent Style Embeddings with Synthetic Parallel Examples",
+"url": "https://aclanthology.org/2025.naacl-long.436/",
+"pdf": "https://aclanthology.org/2025.naacl-long.436.pdf",
+"sub": "long",
+"id": "NAACL2025-00436"
+},
+{
+"title": "FiNE: Filtering and Improving Noisy Data Elaborately with Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.437/",
+"pdf": "https://aclanthology.org/2025.naacl-long.437.pdf",
+"sub": "long",
+"id": "NAACL2025-00437"
+},
+{
+"title": "CAMIEval: Enhancing NLG Evaluation through Multidimensional Comparative Instruction-Following Analysis",
+"url": "https://aclanthology.org/2025.naacl-long.438/",
+"pdf": "https://aclanthology.org/2025.naacl-long.438.pdf",
+"sub": "long",
+"id": "NAACL2025-00438"
+},
+{
+"title": "LongLeader: A Comprehensive Leaderboard for Large Language Models in Long-context Scenarios",
+"url": "https://aclanthology.org/2025.naacl-long.439/",
+"pdf": "https://aclanthology.org/2025.naacl-long.439.pdf",
+"sub": "long",
+"id": "NAACL2025-00439"
+},
+{
+"title": "Language Models Can Infer Action Semantics for Symbolic Planners from Environment Feedback",
+"url": "https://aclanthology.org/2025.naacl-long.440/",
+"pdf": "https://aclanthology.org/2025.naacl-long.440.pdf",
+"sub": "long",
+"id": "NAACL2025-00440"
+},
+{
+"title": "SLM-Mod: Small Language Models Surpass LLMs at Content Moderation",
+"url": "https://aclanthology.org/2025.naacl-long.441/",
+"pdf": "https://aclanthology.org/2025.naacl-long.441.pdf",
+"sub": "long",
+"id": "NAACL2025-00441"
+},
+{
+"title": "On Positional Bias of Faithfulness for Long-form Summarization",
+"url": "https://aclanthology.org/2025.naacl-long.442/",
+"pdf": "https://aclanthology.org/2025.naacl-long.442.pdf",
+"sub": "long",
+"id": "NAACL2025-00442"
+},
+{
+"title": "BPO: Towards Balanced Preference Optimization between Knowledge Breadth and Depth in Alignment",
+"url": "https://aclanthology.org/2025.naacl-long.443/",
+"pdf": "https://aclanthology.org/2025.naacl-long.443.pdf",
+"sub": "long",
+"id": "NAACL2025-00443"
+},
+{
+"title": "UNDIAL: Self-Distillation with Adjusted Logits for Robust Unlearning in Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.444/",
+"pdf": "https://aclanthology.org/2025.naacl-long.444.pdf",
+"sub": "long",
+"id": "NAACL2025-00444"
+},
+{
+"title": "H-STAR: LLM-driven Hybrid SQL-Text Adaptive Reasoning on Tables",
+"url": "https://aclanthology.org/2025.naacl-long.445/",
+"pdf": "https://aclanthology.org/2025.naacl-long.445.pdf",
+"sub": "long",
+"id": "NAACL2025-00445"
+},
+{
+"title": "Kill two birds with one stone: generalized and robust AI-generated text detection via dynamic perturbations",
+"url": "https://aclanthology.org/2025.naacl-long.446/",
+"pdf": "https://aclanthology.org/2025.naacl-long.446.pdf",
+"sub": "long",
+"id": "NAACL2025-00446"
+},
+{
+"title": "Vision-Language Models Can Self-Improve Reasoning via Reflection",
+"url": "https://aclanthology.org/2025.naacl-long.447/",
+"pdf": "https://aclanthology.org/2025.naacl-long.447.pdf",
+"sub": "long",
+"id": "NAACL2025-00447"
+},
+{
+"title": "Emergence of Episodic Memory in Transformers: Characterizing Changes in Temporal Structure of Attention Scores During Training",
+"url": "https://aclanthology.org/2025.naacl-long.448/",
+"pdf": "https://aclanthology.org/2025.naacl-long.448.pdf",
+"sub": "long",
+"id": "NAACL2025-00448"
+},
+{
+"title": "Knowledge Graph-Guided Retrieval Augmented Generation",
+"url": "https://aclanthology.org/2025.naacl-long.449/",
+"pdf": "https://aclanthology.org/2025.naacl-long.449.pdf",
+"sub": "long",
+"id": "NAACL2025-00449"
+},
+{
+"title": "Amphista: Bi-directional Multi-head Decoding for Accelerating LLM Inference",
+"url": "https://aclanthology.org/2025.naacl-long.450/",
+"pdf": "https://aclanthology.org/2025.naacl-long.450.pdf",
+"sub": "long",
+"id": "NAACL2025-00450"
+},
+{
+"title": "CAVE: Controllable Authorship Verification Explanations",
+"url": "https://aclanthology.org/2025.naacl-long.451/",
+"pdf": "https://aclanthology.org/2025.naacl-long.451.pdf",
+"sub": "long",
+"id": "NAACL2025-00451"
+},
+{
+"title": "Are LLM-Judges Robust to Expressions of Uncertainty? Investigating the effect of Epistemic Markers on LLM-based Evaluation",
+"url": "https://aclanthology.org/2025.naacl-long.452/",
+"pdf": "https://aclanthology.org/2025.naacl-long.452.pdf",
+"sub": "long",
+"id": "NAACL2025-00452"
+},
+{
+"title": "Dynamic Uncertainty Ranking: Enhancing Retrieval-Augmented In-Context Learning for Long-Tail Knowledge in LLMs",
+"url": "https://aclanthology.org/2025.naacl-long.453/",
+"pdf": "https://aclanthology.org/2025.naacl-long.453.pdf",
+"sub": "long",
+"id": "NAACL2025-00453"
+},
+{
+"title": "Seq1F1B: Efficient Sequence-Level Pipeline Parallelism for Large Language Model Training",
+"url": "https://aclanthology.org/2025.naacl-long.454/",
+"pdf": "https://aclanthology.org/2025.naacl-long.454.pdf",
+"sub": "long",
+"id": "NAACL2025-00454"
+},
+{
+"title": "Differentially Private Learning Needs Better Model Initialization and Self-Distillation",
+"url": "https://aclanthology.org/2025.naacl-long.455/",
+"pdf": "https://aclanthology.org/2025.naacl-long.455.pdf",
+"sub": "long",
+"id": "NAACL2025-00455"
+},
+{
+"title": "Is a Peeled Apple Still Red? Evaluating LLMs’ Ability for Conceptual Combination with Property Type",
+"url": "https://aclanthology.org/2025.naacl-long.456/",
+"pdf": "https://aclanthology.org/2025.naacl-long.456.pdf",
+"sub": "long",
+"id": "NAACL2025-00456"
+},
+{
+"title": "CRScore: Grounding Automated Evaluation of Code Review Comments in Code Claims and Smells",
+"url": "https://aclanthology.org/2025.naacl-long.457/",
+"pdf": "https://aclanthology.org/2025.naacl-long.457.pdf",
+"sub": "long",
+"id": "NAACL2025-00457"
+},
+{
+"title": "KS-Lottery: Finding Certified Lottery Tickets for Multilingual Transfer in Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.458/",
+"pdf": "https://aclanthology.org/2025.naacl-long.458.pdf",
+"sub": "long",
+"id": "NAACL2025-00458"
+},
+{
+"title": "PA-RAG: RAG Alignment via Multi-Perspective Preference Optimization",
+"url": "https://aclanthology.org/2025.naacl-long.459/",
+"pdf": "https://aclanthology.org/2025.naacl-long.459.pdf",
+"sub": "long",
+"id": "NAACL2025-00459"
+},
+{
+"title": "B4: A Black-Box Scrubbing Attack on LLM Watermarks",
+"url": "https://aclanthology.org/2025.naacl-long.460/",
+"pdf": "https://aclanthology.org/2025.naacl-long.460.pdf",
+"sub": "long",
+"id": "NAACL2025-00460"
+},
+{
+"title": "IMRRF: Integrating Multi-Source Retrieval and Redundancy Filtering for LLM-based Fake News Detection",
+"url": "https://aclanthology.org/2025.naacl-long.461/",
+"pdf": "https://aclanthology.org/2025.naacl-long.461.pdf",
+"sub": "long",
+"id": "NAACL2025-00461"
+},
+{
+"title": "Matina: A Large-Scale 73B Token Persian Text Corpus",
+"url": "https://aclanthology.org/2025.naacl-long.462/",
+"pdf": "https://aclanthology.org/2025.naacl-long.462.pdf",
+"sub": "long",
+"id": "NAACL2025-00462"
+},
+{
+"title": "SMAB: MAB based word Sensitivity Estimation Framework and its Applications in Adversarial Text Generation",
+"url": "https://aclanthology.org/2025.naacl-long.463/",
+"pdf": "https://aclanthology.org/2025.naacl-long.463.pdf",
+"sub": "long",
+"id": "NAACL2025-00463"
+},
+{
+"title": "ManaTTS Persian: a recipe for creating TTS datasets for lower resource languages",
+"url": "https://aclanthology.org/2025.naacl-long.464/",
+"pdf": "https://aclanthology.org/2025.naacl-long.464.pdf",
+"sub": "long",
+"id": "NAACL2025-00464"
+},
+{
+"title": "CultureInstruct: Curating Multi-Cultural Instructions at Scale",
+"url": "https://aclanthology.org/2025.naacl-long.465/",
+"pdf": "https://aclanthology.org/2025.naacl-long.465.pdf",
+"sub": "long",
+"id": "NAACL2025-00465"
+},
+{
+"title": "Lost in Inference: Rediscovering the Role of Natural Language Inference for Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.466/",
+"pdf": "https://aclanthology.org/2025.naacl-long.466.pdf",
+"sub": "long",
+"id": "NAACL2025-00466"
+},
+{
+"title": "DenseSSM: State Space Models with Dense Hidden Connection for Efficient Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.467/",
+"pdf": "https://aclanthology.org/2025.naacl-long.467.pdf",
+"sub": "long",
+"id": "NAACL2025-00467"
+},
+{
+"title": "A Mixed-Language Multi-Document News Summarization Dataset and a Graphs-Based Extract-Generate Model",
+"url": "https://aclanthology.org/2025.naacl-long.468/",
+"pdf": "https://aclanthology.org/2025.naacl-long.468.pdf",
+"sub": "long",
+"id": "NAACL2025-00468"
+},
+{
+"title": "Measuring memorization in language models via probabilistic extraction",
+"url": "https://aclanthology.org/2025.naacl-long.469/",
+"pdf": "https://aclanthology.org/2025.naacl-long.469.pdf",
+"sub": "long",
+"id": "NAACL2025-00469"
+},
+{
+"title": "Audio Is the Achilles’ Heel: Red Teaming Audio Large Multimodal Models",
+"url": "https://aclanthology.org/2025.naacl-long.470/",
+"pdf": "https://aclanthology.org/2025.naacl-long.470.pdf",
+"sub": "long",
+"id": "NAACL2025-00470"
+},
+{
+"title": "EMS-SD: Efficient Multi-sample Speculative Decoding for Accelerating Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.471/",
+"pdf": "https://aclanthology.org/2025.naacl-long.471.pdf",
+"sub": "long",
+"id": "NAACL2025-00471"
+},
+{
+"title": "Regularized Best-of-N Sampling with Minimum Bayes Risk Objective for Language Model Alignment",
+"url": "https://aclanthology.org/2025.naacl-long.472/",
+"pdf": "https://aclanthology.org/2025.naacl-long.472.pdf",
+"sub": "long",
+"id": "NAACL2025-00472"
+},
+{
+"title": "MAPWise: Evaluating Vision-Language Models for Advanced Map Queries",
+"url": "https://aclanthology.org/2025.naacl-long.473/",
+"pdf": "https://aclanthology.org/2025.naacl-long.473.pdf",
+"sub": "long",
+"id": "NAACL2025-00473"
+},
+{
+"title": "Pay More Attention to Images: Numerous Images-Oriented Multimodal Summarization",
+"url": "https://aclanthology.org/2025.naacl-long.474/",
+"pdf": "https://aclanthology.org/2025.naacl-long.474.pdf",
+"sub": "long",
+"id": "NAACL2025-00474"
+},
+{
+"title": "S2-MAD: Breaking the Token Barrier to Enhance Multi-Agent Debate Efficiency",
+"url": "https://aclanthology.org/2025.naacl-long.475/",
+"pdf": "https://aclanthology.org/2025.naacl-long.475.pdf",
+"sub": "long",
+"id": "NAACL2025-00475"
+},
+{
+"title": "MASTER: A Multi-Agent System with LLM Specialized MCTS",
+"url": "https://aclanthology.org/2025.naacl-long.476/",
+"pdf": "https://aclanthology.org/2025.naacl-long.476.pdf",
+"sub": "long",
+"id": "NAACL2025-00476"
+},
+{
+"title": "ScreenQA: Large-Scale Question-Answer Pairs Over Mobile App Screenshots",
+"url": "https://aclanthology.org/2025.naacl-long.477/",
+"pdf": "https://aclanthology.org/2025.naacl-long.477.pdf",
+"sub": "long",
+"id": "NAACL2025-00477"
+},
+{
+"title": "Cross-Lingual and Cross-Cultural Variation in Image Descriptions",
+"url": "https://aclanthology.org/2025.naacl-long.478/",
+"pdf": "https://aclanthology.org/2025.naacl-long.478.pdf",
+"sub": "long",
+"id": "NAACL2025-00478"
+},
+{
+"title": "Soft Syntactic Reinforcement for Neural Event Extraction",
+"url": "https://aclanthology.org/2025.naacl-long.479/",
+"pdf": "https://aclanthology.org/2025.naacl-long.479.pdf",
+"sub": "long",
+"id": "NAACL2025-00479"
+},
+{
+"title": "Not All Adapters Matter: Selective Adapter Freezing for Memory-Efficient Fine-Tuning of Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.480/",
+"pdf": "https://aclanthology.org/2025.naacl-long.480.pdf",
+"sub": "long",
+"id": "NAACL2025-00480"
+},
+{
+"title": "Bridging the Gap between Expert and Language Models: Concept-guided Chess Commentary Generation and Evaluation",
+"url": "https://aclanthology.org/2025.naacl-long.481/",
+"pdf": "https://aclanthology.org/2025.naacl-long.481.pdf",
+"sub": "long",
+"id": "NAACL2025-00481"
+},
+{
+"title": "TCProF:Time-Complexity Prediction SSL Framework",
+"url": "https://aclanthology.org/2025.naacl-long.482/",
+"pdf": "https://aclanthology.org/2025.naacl-long.482.pdf",
+"sub": "long",
+"id": "NAACL2025-00482"
+},
+{
+"title": "Culture-TRIP: Culturally-Aware Text-to-Image Generation with Iterative Prompt Refinement",
+"url": "https://aclanthology.org/2025.naacl-long.483/",
+"pdf": "https://aclanthology.org/2025.naacl-long.483.pdf",
+"sub": "long",
+"id": "NAACL2025-00483"
+},
+{
+"title": "Behavior-SD: Behaviorally Aware Spoken Dialogue Generation with Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.484/",
+"pdf": "https://aclanthology.org/2025.naacl-long.484.pdf",
+"sub": "long",
+"id": "NAACL2025-00484"
+},
+{
+"title": "Is Translation All You Need? A Study on Solving Multilingual Tasks with Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.485/",
+"pdf": "https://aclanthology.org/2025.naacl-long.485.pdf",
+"sub": "long",
+"id": "NAACL2025-00485"
+},
+{
+"title": "AlgoPuzzleVQA: Diagnosing Multimodal Reasoning Challenges of Language Models with Algorithmic Multimodal Puzzles",
+"url": "https://aclanthology.org/2025.naacl-long.486/",
+"pdf": "https://aclanthology.org/2025.naacl-long.486.pdf",
+"sub": "long",
+"id": "NAACL2025-00486"
+},
+{
+"title": "Towards Quantifying Commonsense Reasoning with Mechanistic Insights",
+"url": "https://aclanthology.org/2025.naacl-long.487/",
+"pdf": "https://aclanthology.org/2025.naacl-long.487.pdf",
+"sub": "long",
+"id": "NAACL2025-00487"
+},
+{
+"title": "Beyond Logit Lens: Contextual Embeddings for Robust Hallucination Detection & Grounding in VLMs",
+"url": "https://aclanthology.org/2025.naacl-long.488/",
+"pdf": "https://aclanthology.org/2025.naacl-long.488.pdf",
+"sub": "long",
+"id": "NAACL2025-00488"
+},
+{
+"title": "M2Lingual: Enhancing Multilingual, Multi-Turn Instruction Alignment in Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.489/",
+"pdf": "https://aclanthology.org/2025.naacl-long.489.pdf",
+"sub": "long",
+"id": "NAACL2025-00489"
+},
+{
+"title": "Multi3Hate: Multimodal, Multilingual, and Multicultural Hate Speech Detection with Vision–Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.490/",
+"pdf": "https://aclanthology.org/2025.naacl-long.490.pdf",
+"sub": "long",
+"id": "NAACL2025-00490"
+},
+{
+"title": "Grounding Fallacies Misrepresenting Scientific Publications in Evidence",
+"url": "https://aclanthology.org/2025.naacl-long.491/",
+"pdf": "https://aclanthology.org/2025.naacl-long.491.pdf",
+"sub": "long",
+"id": "NAACL2025-00491"
+},
+{
+"title": "Has this Fact been Edited? Detecting Knowledge Edits in Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.492/",
+"pdf": "https://aclanthology.org/2025.naacl-long.492.pdf",
+"sub": "long",
+"id": "NAACL2025-00492"
+},
+{
+"title": "AdaMergeX: Cross-Lingual Transfer with Large Language Models via Adaptive Adapter Merging",
+"url": "https://aclanthology.org/2025.naacl-long.493/",
+"pdf": "https://aclanthology.org/2025.naacl-long.493.pdf",
+"sub": "long",
+"id": "NAACL2025-00493"
+},
+{
+"title": "Coverage-based Fairness in Multi-document Summarization",
+"url": "https://aclanthology.org/2025.naacl-long.494/",
+"pdf": "https://aclanthology.org/2025.naacl-long.494.pdf",
+"sub": "long",
+"id": "NAACL2025-00494"
+},
+{
+"title": "Grammar Control in Dialogue Response Generation for Language Learning Chatbots",
+"url": "https://aclanthology.org/2025.naacl-long.495/",
+"pdf": "https://aclanthology.org/2025.naacl-long.495.pdf",
+"sub": "long",
+"id": "NAACL2025-00495"
+},
+{
+"title": "Does Mapo Tofu Contain Coffee? Probing LLMs for Food-related Cultural Knowledge",
+"url": "https://aclanthology.org/2025.naacl-long.496/",
+"pdf": "https://aclanthology.org/2025.naacl-long.496.pdf",
+"sub": "long",
+"id": "NAACL2025-00496"
+},
+{
+"title": "Palette of Language Models: A Solver for Controlled Text Generation",
+"url": "https://aclanthology.org/2025.naacl-long.497/",
+"pdf": "https://aclanthology.org/2025.naacl-long.497.pdf",
+"sub": "long",
+"id": "NAACL2025-00497"
+},
+{
+"title": "MAMM-Refine: A Recipe for Improving Faithfulness in Generation with Multi-Agent Collaboration",
+"url": "https://aclanthology.org/2025.naacl-long.498/",
+"pdf": "https://aclanthology.org/2025.naacl-long.498.pdf",
+"sub": "long",
+"id": "NAACL2025-00498"
+},
+{
+"title": "MADial-Bench: Towards Real-world Evaluation of Memory-Augmented Dialogue Generation",
+"url": "https://aclanthology.org/2025.naacl-long.499/",
+"pdf": "https://aclanthology.org/2025.naacl-long.499.pdf",
+"sub": "long",
+"id": "NAACL2025-00499"
+},
+{
+"title": "Assessing the State of the Art in Scene Segmentation",
+"url": "https://aclanthology.org/2025.naacl-long.500/",
+"pdf": "https://aclanthology.org/2025.naacl-long.500.pdf",
+"sub": "long",
+"id": "NAACL2025-00500"
+},
+{
+"title": "DCE-LLM: Dead Code Elimination with Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.501/",
+"pdf": "https://aclanthology.org/2025.naacl-long.501.pdf",
+"sub": "long",
+"id": "NAACL2025-00501"
+},
+{
+"title": "Instruct-of-Reflection: Enhancing Large Language Models Iterative Reflection Capabilities via Dynamic-Meta Instruction",
+"url": "https://aclanthology.org/2025.naacl-long.502/",
+"pdf": "https://aclanthology.org/2025.naacl-long.502.pdf",
+"sub": "long",
+"id": "NAACL2025-00502"
+},
+{
+"title": "Correcting Negative Bias in Large Language Models through Negative Attention Score Alignment",
+"url": "https://aclanthology.org/2025.naacl-long.503/",
+"pdf": "https://aclanthology.org/2025.naacl-long.503.pdf",
+"sub": "long",
+"id": "NAACL2025-00503"
+},
+{
+"title": "MiCEval: Unveiling Multimodal Chain of Thought’s Quality via Image Description and Reasoning Steps",
+"url": "https://aclanthology.org/2025.naacl-long.504/",
+"pdf": "https://aclanthology.org/2025.naacl-long.504.pdf",
+"sub": "long",
+"id": "NAACL2025-00504"
+},
+{
+"title": "CartesianMoE: Boosting Knowledge Sharing among Experts via Cartesian Product Routing in Mixture-of-Experts",
+"url": "https://aclanthology.org/2025.naacl-long.505/",
+"pdf": "https://aclanthology.org/2025.naacl-long.505.pdf",
+"sub": "long",
+"id": "NAACL2025-00505"
+},
+{
+"title": "Measuring and Benchmarking Large Language Models’ Capabilities to Generate Persuasive Language",
+"url": "https://aclanthology.org/2025.naacl-long.506/",
+"pdf": "https://aclanthology.org/2025.naacl-long.506.pdf",
+"sub": "long",
+"id": "NAACL2025-00506"
+},
+{
+"title": "MILU: A Multi-task Indic Language Understanding Benchmark",
+"url": "https://aclanthology.org/2025.naacl-long.507/",
+"pdf": "https://aclanthology.org/2025.naacl-long.507.pdf",
+"sub": "long",
+"id": "NAACL2025-00507"
+},
+{
+"title": "AutoEval-ToD: Automated Evaluation of Task-oriented Dialog Systems",
+"url": "https://aclanthology.org/2025.naacl-long.508/",
+"pdf": "https://aclanthology.org/2025.naacl-long.508.pdf",
+"sub": "long",
+"id": "NAACL2025-00508"
+},
+{
+"title": "Self-calibration for Language Model Quantization and Pruning",
+"url": "https://aclanthology.org/2025.naacl-long.509/",
+"pdf": "https://aclanthology.org/2025.naacl-long.509.pdf",
+"sub": "long",
+"id": "NAACL2025-00509"
+},
+{
+"title": "Logic-of-Thought: Injecting Logic into Contexts for Full Reasoning in Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.510/",
+"pdf": "https://aclanthology.org/2025.naacl-long.510.pdf",
+"sub": "long",
+"id": "NAACL2025-00510"
+},
+{
+"title": "IFIR: A Comprehensive Benchmark for Evaluating Instruction-Following in Expert-Domain Information Retrieval",
+"url": "https://aclanthology.org/2025.naacl-long.511/",
+"pdf": "https://aclanthology.org/2025.naacl-long.511.pdf",
+"sub": "long",
+"id": "NAACL2025-00511"
+},
+{
+"title": "QAVA: Query-Agnostic Visual Attack to Large Vision-Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.512/",
+"pdf": "https://aclanthology.org/2025.naacl-long.512.pdf",
+"sub": "long",
+"id": "NAACL2025-00512"
+},
+{
+"title": "Evaluating and Improving Graph to Text Generation with Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.513/",
+"pdf": "https://aclanthology.org/2025.naacl-long.513.pdf",
+"sub": "long",
+"id": "NAACL2025-00513"
+},
+{
+"title": "The Plagiarism Singularity Conjecture",
+"url": "https://aclanthology.org/2025.naacl-long.514/",
+"pdf": "https://aclanthology.org/2025.naacl-long.514.pdf",
+"sub": "long",
+"id": "NAACL2025-00514"
+},
+{
+"title": "Ensembling Large Language Models with Process Reward-Guided Tree Search for Better Complex Reasoning",
+"url": "https://aclanthology.org/2025.naacl-long.515/",
+"pdf": "https://aclanthology.org/2025.naacl-long.515.pdf",
+"sub": "long",
+"id": "NAACL2025-00515"
+},
+{
+"title": "One Unified Model for Diverse Tasks: Emotion Cause Analysis via Self-Promote Cognitive Structure Modeling",
+"url": "https://aclanthology.org/2025.naacl-long.516/",
+"pdf": "https://aclanthology.org/2025.naacl-long.516.pdf",
+"sub": "long",
+"id": "NAACL2025-00516"
+},
+{
+"title": "Soft Language Prompts for Language Transfer",
+"url": "https://aclanthology.org/2025.naacl-long.517/",
+"pdf": "https://aclanthology.org/2025.naacl-long.517.pdf",
+"sub": "long",
+"id": "NAACL2025-00517"
+},
+{
+"title": "PICLe: Pseudo-annotations for In-Context Learning in Low-Resource Named Entity Detection",
+"url": "https://aclanthology.org/2025.naacl-long.518/",
+"pdf": "https://aclanthology.org/2025.naacl-long.518.pdf",
+"sub": "long",
+"id": "NAACL2025-00518"
+},
+{
+"title": "Can Large Language Models Invent Algorithms to Improve Themselves?: Algorithm Discovery for Recursive Self-Improvement through Reinforcement Learning",
+"url": "https://aclanthology.org/2025.naacl-long.519/",
+"pdf": "https://aclanthology.org/2025.naacl-long.519.pdf",
+"sub": "long",
+"id": "NAACL2025-00519"
+},
+{
+"title": "Simulating Classroom Education with LLM-Empowered Agents",
+"url": "https://aclanthology.org/2025.naacl-long.520/",
+"pdf": "https://aclanthology.org/2025.naacl-long.520.pdf",
+"sub": "long",
+"id": "NAACL2025-00520"
+},
+{
+"title": "A Grounded Typology of Word Classes",
+"url": "https://aclanthology.org/2025.naacl-long.521/",
+"pdf": "https://aclanthology.org/2025.naacl-long.521.pdf",
+"sub": "long",
+"id": "NAACL2025-00521"
+},
+{
+"title": "SSH: Sparse Spectrum Adaptation via Discrete Hartley Transformation",
+"url": "https://aclanthology.org/2025.naacl-long.522/",
+"pdf": "https://aclanthology.org/2025.naacl-long.522.pdf",
+"sub": "long",
+"id": "NAACL2025-00522"
+},
+{
+"title": "LLM-guided Plan and Retrieval: A Strategic Alignment for Interpretable User Satisfaction Estimation in Dialogue",
+"url": "https://aclanthology.org/2025.naacl-long.523/",
+"pdf": "https://aclanthology.org/2025.naacl-long.523.pdf",
+"sub": "long",
+"id": "NAACL2025-00523"
+},
+{
+"title": "LCIRC: A Recurrent Compression Approach for Efficient Long-form Context and Query Dependent Modeling in LLMs",
+"url": "https://aclanthology.org/2025.naacl-long.524/",
+"pdf": "https://aclanthology.org/2025.naacl-long.524.pdf",
+"sub": "long",
+"id": "NAACL2025-00524"
+},
+{
+"title": "A Template Is All You Meme",
+"url": "https://aclanthology.org/2025.naacl-long.525/",
+"pdf": "https://aclanthology.org/2025.naacl-long.525.pdf",
+"sub": "long",
+"id": "NAACL2025-00525"
+},
+{
+"title": "LLMs vs Established Text Augmentation Techniques for Classification: When do the Benefits Outweight the Costs?",
+"url": "https://aclanthology.org/2025.naacl-long.526/",
+"pdf": "https://aclanthology.org/2025.naacl-long.526.pdf",
+"sub": "long",
+"id": "NAACL2025-00526"
+},
+{
+"title": "Bridging the Visual Gap: Fine-Tuning Multimodal Models with Knowledge-Adapted Captions",
+"url": "https://aclanthology.org/2025.naacl-long.527/",
+"pdf": "https://aclanthology.org/2025.naacl-long.527.pdf",
+"sub": "long",
+"id": "NAACL2025-00527"
+},
+{
+"title": "Self-Training Meets Consistency: Improving LLMs’ Reasoning with Consistency-Driven Rationale Evaluation",
+"url": "https://aclanthology.org/2025.naacl-long.528/",
+"pdf": "https://aclanthology.org/2025.naacl-long.528.pdf",
+"sub": "long",
+"id": "NAACL2025-00528"
+},
+{
+"title": "Evaluating Defeasible Reasoning in LLMs with DEFREASING",
+"url": "https://aclanthology.org/2025.naacl-long.529/",
+"pdf": "https://aclanthology.org/2025.naacl-long.529.pdf",
+"sub": "long",
+"id": "NAACL2025-00529"
+},
+{
+"title": "Evaluating Input Feature Explanations through a Unified Diagnostic Evaluation Framework",
+"url": "https://aclanthology.org/2025.naacl-long.530/",
+"pdf": "https://aclanthology.org/2025.naacl-long.530.pdf",
+"sub": "long",
+"id": "NAACL2025-00530"
+},
+{
+"title": "From Evidence to Belief: A Bayesian Epistemology Approach to Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.531/",
+"pdf": "https://aclanthology.org/2025.naacl-long.531.pdf",
+"sub": "long",
+"id": "NAACL2025-00531"
+},
+{
+"title": "Private Synthetic Text Generation with Diffusion Models",
+"url": "https://aclanthology.org/2025.naacl-long.532/",
+"pdf": "https://aclanthology.org/2025.naacl-long.532.pdf",
+"sub": "long",
+"id": "NAACL2025-00532"
+},
+{
+"title": "Mitigating Tail Narrowing in LLM Self-Improvement via Socratic-Guided Sampling",
+"url": "https://aclanthology.org/2025.naacl-long.533/",
+"pdf": "https://aclanthology.org/2025.naacl-long.533.pdf",
+"sub": "long",
+"id": "NAACL2025-00533"
+},
+{
+"title": "FactEval: Evaluating the Robustness of Fact Verification Systems in the Era of Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.534/",
+"pdf": "https://aclanthology.org/2025.naacl-long.534.pdf",
+"sub": "long",
+"id": "NAACL2025-00534"
+},
+{
+"title": "Analyzing Memorization in Large Language Models through the Lens of Model Attribution",
+"url": "https://aclanthology.org/2025.naacl-long.535/",
+"pdf": "https://aclanthology.org/2025.naacl-long.535.pdf",
+"sub": "long",
+"id": "NAACL2025-00535"
+},
+{
+"title": "Track-SQL: Enhancing Generative Language Models with Dual-Extractive Modules for Schema and Context Tracking in Multi-turn Text-to-SQL",
+"url": "https://aclanthology.org/2025.naacl-long.536/",
+"pdf": "https://aclanthology.org/2025.naacl-long.536.pdf",
+"sub": "long",
+"id": "NAACL2025-00536"
+},
+{
+"title": "Prototypical Extreme Multi-label Classification with a Dynamic Margin Loss",
+"url": "https://aclanthology.org/2025.naacl-long.537/",
+"pdf": "https://aclanthology.org/2025.naacl-long.537.pdf",
+"sub": "long",
+"id": "NAACL2025-00537"
+},
+{
+"title": "MCQG-SRefine: Multiple Choice Question Generation and Evaluation with Iterative Self-Critique, Correction, and Comparison Feedback",
+"url": "https://aclanthology.org/2025.naacl-long.538/",
+"pdf": "https://aclanthology.org/2025.naacl-long.538.pdf",
+"sub": "long",
+"id": "NAACL2025-00538"
+},
+{
+"title": "Main Predicate and Their Arguments as Explanation Signals For Intent Classification",
+"url": "https://aclanthology.org/2025.naacl-long.539/",
+"pdf": "https://aclanthology.org/2025.naacl-long.539.pdf",
+"sub": "long",
+"id": "NAACL2025-00539"
+},
+{
+"title": "Handling Missing Entities in Zero-Shot Named Entity Recognition: Integrated Recall and Retrieval Augmentation",
+"url": "https://aclanthology.org/2025.naacl-long.540/",
+"pdf": "https://aclanthology.org/2025.naacl-long.540.pdf",
+"sub": "long",
+"id": "NAACL2025-00540"
+},
+{
+"title": "KMI: A Dataset of Korean Motivational Interviewing Dialogues for Psychotherapy",
+"url": "https://aclanthology.org/2025.naacl-long.541/",
+"pdf": "https://aclanthology.org/2025.naacl-long.541.pdf",
+"sub": "long",
+"id": "NAACL2025-00541"
+},
+{
+"title": "Automatic Input Rewriting Improves Translation with Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.542/",
+"pdf": "https://aclanthology.org/2025.naacl-long.542.pdf",
+"sub": "long",
+"id": "NAACL2025-00542"
+},
+{
+"title": "HIGGS: Pushing the Limits of Large Language Model Quantization via the Linearity Theorem",
+"url": "https://aclanthology.org/2025.naacl-long.543/",
+"pdf": "https://aclanthology.org/2025.naacl-long.543.pdf",
+"sub": "long",
+"id": "NAACL2025-00543"
+},
+{
+"title": "The LLM Language Network: A Neuroscientific Approach for Identifying Causally Task-Relevant Units",
+"url": "https://aclanthology.org/2025.naacl-long.544/",
+"pdf": "https://aclanthology.org/2025.naacl-long.544.pdf",
+"sub": "long",
+"id": "NAACL2025-00544"
+},
+{
+"title": "MixLLM: Dynamic Routing in Mixed Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.545/",
+"pdf": "https://aclanthology.org/2025.naacl-long.545.pdf",
+"sub": "long",
+"id": "NAACL2025-00545"
+},
+{
+"title": "Continual Learning in Multilingual Sign Language Translation",
+"url": "https://aclanthology.org/2025.naacl-long.546/",
+"pdf": "https://aclanthology.org/2025.naacl-long.546.pdf",
+"sub": "long",
+"id": "NAACL2025-00546"
+},
+{
+"title": "Few-Shot Natural Language to First-Order Logic Translation via Code Generation",
+"url": "https://aclanthology.org/2025.naacl-long.547/",
+"pdf": "https://aclanthology.org/2025.naacl-long.547.pdf",
+"sub": "long",
+"id": "NAACL2025-00547"
+},
+{
+"title": "How Good Are LLMs for Literary Translation, Really? Literary Translation Evaluation with Humans and LLMs",
+"url": "https://aclanthology.org/2025.naacl-long.548/",
+"pdf": "https://aclanthology.org/2025.naacl-long.548.pdf",
+"sub": "long",
+"id": "NAACL2025-00548"
+},
+{
+"title": "PORT: Preference Optimization on Reasoning Traces",
+"url": "https://aclanthology.org/2025.naacl-long.549/",
+"pdf": "https://aclanthology.org/2025.naacl-long.549.pdf",
+"sub": "long",
+"id": "NAACL2025-00549"
+},
+{
+"title": "Guiding Through Complexity: What Makes Good Supervision for Hard Reasoning Tasks?",
+"url": "https://aclanthology.org/2025.naacl-long.550/",
+"pdf": "https://aclanthology.org/2025.naacl-long.550.pdf",
+"sub": "long",
+"id": "NAACL2025-00550"
+},
+{
+"title": "Fine-Grained Transfer Learning for Harmful Content Detection through Label-Specific Soft Prompt Tuning",
+"url": "https://aclanthology.org/2025.naacl-long.551/",
+"pdf": "https://aclanthology.org/2025.naacl-long.551.pdf",
+"sub": "long",
+"id": "NAACL2025-00551"
+},
+{
+"title": "A Systematic Examination of Preference Learning through the Lens of Instruction-Following",
+"url": "https://aclanthology.org/2025.naacl-long.552/",
+"pdf": "https://aclanthology.org/2025.naacl-long.552.pdf",
+"sub": "long",
+"id": "NAACL2025-00552"
+},
+{
+"title": "Lived Experience Not Found: LLMs Struggle to Align with Experts on Addressing Adverse Drug Reactions from Psychiatric Medication Use",
+"url": "https://aclanthology.org/2025.naacl-long.553/",
+"pdf": "https://aclanthology.org/2025.naacl-long.553.pdf",
+"sub": "long",
+"id": "NAACL2025-00553"
+},
+{
+"title": "Latent Factor Models Meets Instructions: Goal-conditioned Latent Factor Discovery without Task Supervision",
+"url": "https://aclanthology.org/2025.naacl-long.554/",
+"pdf": "https://aclanthology.org/2025.naacl-long.554.pdf",
+"sub": "long",
+"id": "NAACL2025-00554"
+},
+{
+"title": "LLM-Supported Natural Language to Bash Translation",
+"url": "https://aclanthology.org/2025.naacl-long.555/",
+"pdf": "https://aclanthology.org/2025.naacl-long.555.pdf",
+"sub": "long",
+"id": "NAACL2025-00555"
+},
+{
+"title": "REL-A.I.: An Interaction-Centered Approach To Measuring Human-LM Reliance",
+"url": "https://aclanthology.org/2025.naacl-long.556/",
+"pdf": "https://aclanthology.org/2025.naacl-long.556.pdf",
+"sub": "long",
+"id": "NAACL2025-00556"
+},
+{
+"title": "Eliciting Critical Reasoning in Retrieval-Augmented Generation via Contrastive Explanations",
+"url": "https://aclanthology.org/2025.naacl-long.557/",
+"pdf": "https://aclanthology.org/2025.naacl-long.557.pdf",
+"sub": "long",
+"id": "NAACL2025-00557"
+},
+{
+"title": "A Distributional Perspective on Word Learning in Neural Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.558/",
+"pdf": "https://aclanthology.org/2025.naacl-long.558.pdf",
+"sub": "long",
+"id": "NAACL2025-00558"
+},
+{
+"title": "Disentangling language change: sparse autoencoders quantify the semantic evolution of indigeneity in French",
+"url": "https://aclanthology.org/2025.naacl-long.559/",
+"pdf": "https://aclanthology.org/2025.naacl-long.559.pdf",
+"sub": "long",
+"id": "NAACL2025-00559"
+},
+{
+"title": "Planetarium: A Rigorous Benchmark for Translating Text to Structured Planning Languages",
+"url": "https://aclanthology.org/2025.naacl-long.560/",
+"pdf": "https://aclanthology.org/2025.naacl-long.560.pdf",
+"sub": "long",
+"id": "NAACL2025-00560"
+},
+{
+"title": "One fish, two fish, but not the whole sea: Alignment reduces language models’ conceptual diversity",
+"url": "https://aclanthology.org/2025.naacl-long.561/",
+"pdf": "https://aclanthology.org/2025.naacl-long.561.pdf",
+"sub": "long",
+"id": "NAACL2025-00561"
+},
+{
+"title": "Using Text-Based Causal Inference to Disentangle Factors Influencing Online Review Ratings",
+"url": "https://aclanthology.org/2025.naacl-long.562/",
+"pdf": "https://aclanthology.org/2025.naacl-long.562.pdf",
+"sub": "long",
+"id": "NAACL2025-00562"
+},
+{
+"title": "Unlearning as multi-task optimization: A normalized gradient difference approach with an adaptive learning rate",
+"url": "https://aclanthology.org/2025.naacl-long.563/",
+"pdf": "https://aclanthology.org/2025.naacl-long.563.pdf",
+"sub": "long",
+"id": "NAACL2025-00563"
+},
+{
+"title": "REFFLY: Melody-Constrained Lyrics Editing Model",
+"url": "https://aclanthology.org/2025.naacl-long.564/",
+"pdf": "https://aclanthology.org/2025.naacl-long.564.pdf",
+"sub": "long",
+"id": "NAACL2025-00564"
+},
+{
+"title": "Exploring Safety-Utility Trade-Offs in Personalized Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.565/",
+"pdf": "https://aclanthology.org/2025.naacl-long.565.pdf",
+"sub": "long",
+"id": "NAACL2025-00565"
+},
+{
+"title": "MultiChartQA: Benchmarking Vision-Language Models on Multi-Chart Problems",
+"url": "https://aclanthology.org/2025.naacl-long.566/",
+"pdf": "https://aclanthology.org/2025.naacl-long.566.pdf",
+"sub": "long",
+"id": "NAACL2025-00566"
+},
+{
+"title": "It Is Not Only the Negative that Deserves Attention! Understanding, Generation & Evaluation of (Positive) Moderation",
+"url": "https://aclanthology.org/2025.naacl-long.567/",
+"pdf": "https://aclanthology.org/2025.naacl-long.567.pdf",
+"sub": "long",
+"id": "NAACL2025-00567"
+},
+{
+"title": "Social Norms in Cinema: A Cross-Cultural Analysis of Shame, Pride and Prejudice",
+"url": "https://aclanthology.org/2025.naacl-long.568/",
+"pdf": "https://aclanthology.org/2025.naacl-long.568.pdf",
+"sub": "long",
+"id": "NAACL2025-00568"
+},
+{
+"title": "The Stochastic Parrot on LLM’s Shoulder: A Summative Assessment of Physical Concept Understanding",
+"url": "https://aclanthology.org/2025.naacl-long.569/",
+"pdf": "https://aclanthology.org/2025.naacl-long.569.pdf",
+"sub": "long",
+"id": "NAACL2025-00569"
+},
+{
+"title": "mHumanEval - A Multilingual Benchmark to Evaluate Large Language Models for Code Generation",
+"url": "https://aclanthology.org/2025.naacl-long.570/",
+"pdf": "https://aclanthology.org/2025.naacl-long.570.pdf",
+"sub": "long",
+"id": "NAACL2025-00570"
+},
+{
+"title": "What Do VLMs NOTICE? A Mechanistic Interpretability Pipeline for Gaussian-Noise-free Text-Image Corruption and Evaluation",
+"url": "https://aclanthology.org/2025.naacl-long.571/",
+"pdf": "https://aclanthology.org/2025.naacl-long.571.pdf",
+"sub": "long",
+"id": "NAACL2025-00571"
+},
+{
+"title": "Are explicit belief representations necessary? A comparison between Large Language Models and Bayesian probabilistic models",
+"url": "https://aclanthology.org/2025.naacl-long.572/",
+"pdf": "https://aclanthology.org/2025.naacl-long.572.pdf",
+"sub": "long",
+"id": "NAACL2025-00572"
+},
+{
+"title": "Self-Generated Critiques Boost Reward Modeling for Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.573/",
+"pdf": "https://aclanthology.org/2025.naacl-long.573.pdf",
+"sub": "long",
+"id": "NAACL2025-00573"
+},
+{
+"title": "Characterizing the Role of Similarity in the Property Inferences of Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.574/",
+"pdf": "https://aclanthology.org/2025.naacl-long.574.pdf",
+"sub": "long",
+"id": "NAACL2025-00574"
+},
+{
+"title": "SimRAG: Self-Improving Retrieval-Augmented Generation for Adapting Large Language Models to Specialized Domains",
+"url": "https://aclanthology.org/2025.naacl-long.575/",
+"pdf": "https://aclanthology.org/2025.naacl-long.575.pdf",
+"sub": "long",
+"id": "NAACL2025-00575"
+},
+{
+"title": "Learning to Substitute Words with Model-based Score Ranking",
+"url": "https://aclanthology.org/2025.naacl-long.576/",
+"pdf": "https://aclanthology.org/2025.naacl-long.576.pdf",
+"sub": "long",
+"id": "NAACL2025-00576"
+},
+{
+"title": "Multilingual Reasoning via Self-training",
+"url": "https://aclanthology.org/2025.naacl-long.577/",
+"pdf": "https://aclanthology.org/2025.naacl-long.577.pdf",
+"sub": "long",
+"id": "NAACL2025-00577"
+},
+{
+"title": "xLAM: A Family of Large Action Models to Empower AI Agent Systems",
+"url": "https://aclanthology.org/2025.naacl-long.578/",
+"pdf": "https://aclanthology.org/2025.naacl-long.578.pdf",
+"sub": "long",
+"id": "NAACL2025-00578"
+},
+{
+"title": "ProMQA: Question Answering Dataset for Multimodal Procedural Activity Understanding",
+"url": "https://aclanthology.org/2025.naacl-long.579/",
+"pdf": "https://aclanthology.org/2025.naacl-long.579.pdf",
+"sub": "long",
+"id": "NAACL2025-00579"
+},
+{
+"title": "Ethical Concern Identification in NLP: A Corpus of ACL Anthology Ethics Statements",
+"url": "https://aclanthology.org/2025.naacl-long.580/",
+"pdf": "https://aclanthology.org/2025.naacl-long.580.pdf",
+"sub": "long",
+"id": "NAACL2025-00580"
+},
+{
+"title": "AdaCAD: Adaptively Decoding to Balance Conflicts between Contextual and Parametric Knowledge",
+"url": "https://aclanthology.org/2025.naacl-long.581/",
+"pdf": "https://aclanthology.org/2025.naacl-long.581.pdf",
+"sub": "long",
+"id": "NAACL2025-00581"
+},
+{
+"title": "Are Multimodal LLMs Robust Against Adversarial Perturbations? RoMMath: A Systematic Evaluation on Multimodal Math Reasoning",
+"url": "https://aclanthology.org/2025.naacl-long.582/",
+"pdf": "https://aclanthology.org/2025.naacl-long.582.pdf",
+"sub": "long",
+"id": "NAACL2025-00582"
+},
+{
+"title": "LBC: Language-Based-Classifier for Out-Of-Variable Generalization",
+"url": "https://aclanthology.org/2025.naacl-long.583/",
+"pdf": "https://aclanthology.org/2025.naacl-long.583.pdf",
+"sub": "long",
+"id": "NAACL2025-00583"
+},
+{
+"title": "On the Impact of Fine-Tuning on Chain-of-Thought Reasoning",
+"url": "https://aclanthology.org/2025.naacl-long.584/",
+"pdf": "https://aclanthology.org/2025.naacl-long.584.pdf",
+"sub": "long",
+"id": "NAACL2025-00584"
+},
+{
+"title": "InfoPO: On Mutual Information Maximization for Large Language Model Alignment",
+"url": "https://aclanthology.org/2025.naacl-long.585/",
+"pdf": "https://aclanthology.org/2025.naacl-long.585.pdf",
+"sub": "long",
+"id": "NAACL2025-00585"
+},
+{
+"title": "Is In-Context Learning a Type of Error-Driven Learning? Evidence from the Inverse Frequency Effect in Structural Priming",
+"url": "https://aclanthology.org/2025.naacl-long.586/",
+"pdf": "https://aclanthology.org/2025.naacl-long.586.pdf",
+"sub": "long",
+"id": "NAACL2025-00586"
+},
+{
+"title": "Guiding Medical Vision-Language Models with Diverse Visual Prompts: Framework Design and Comprehensive Exploration of Prompt Variations",
+"url": "https://aclanthology.org/2025.naacl-long.587/",
+"pdf": "https://aclanthology.org/2025.naacl-long.587.pdf",
+"sub": "long",
+"id": "NAACL2025-00587"
+},
+{
+"title": "Analyzing and Improving Coherence of Large Language Models in Question Answering",
+"url": "https://aclanthology.org/2025.naacl-long.588/",
+"pdf": "https://aclanthology.org/2025.naacl-long.588.pdf",
+"sub": "long",
+"id": "NAACL2025-00588"
+},
+{
+"title": "ALinFiK: Learning to Approximate Linearized Future Influence Kernel for Scalable Third-Party LLM Data Valuation",
+"url": "https://aclanthology.org/2025.naacl-long.589/",
+"pdf": "https://aclanthology.org/2025.naacl-long.589.pdf",
+"sub": "long",
+"id": "NAACL2025-00589"
+},
+{
+"title": "E-Gen: Leveraging E-Graphs to Improve Continuous Representations of Symbolic Expressions",
+"url": "https://aclanthology.org/2025.naacl-long.590/",
+"pdf": "https://aclanthology.org/2025.naacl-long.590.pdf",
+"sub": "long",
+"id": "NAACL2025-00590"
+},
+{
+"title": "Robust and Unbounded Length Generalization in Autoregressive Transformer-Based Text-to-Speech",
+"url": "https://aclanthology.org/2025.naacl-long.591/",
+"pdf": "https://aclanthology.org/2025.naacl-long.591.pdf",
+"sub": "long",
+"id": "NAACL2025-00591"
+},
+{
+"title": "PromptOptMe: Error-Aware Prompt Compression for LLM-based MT Evaluation Metrics",
+"url": "https://aclanthology.org/2025.naacl-long.592/",
+"pdf": "https://aclanthology.org/2025.naacl-long.592.pdf",
+"sub": "long",
+"id": "NAACL2025-00592"
+},
+{
+"title": "AutoParLLM: GNN-guided Context Generation for Zero-Shot Code Parallelization using LLMs",
+"url": "https://aclanthology.org/2025.naacl-long.593/",
+"pdf": "https://aclanthology.org/2025.naacl-long.593.pdf",
+"sub": "long",
+"id": "NAACL2025-00593"
+},
+{
+"title": "Causally Modeling the Linguistic and Social Factors that Predict Email Response",
+"url": "https://aclanthology.org/2025.naacl-long.594/",
+"pdf": "https://aclanthology.org/2025.naacl-long.594.pdf",
+"sub": "long",
+"id": "NAACL2025-00594"
+},
+{
+"title": "AI-LieDar : Examine the Trade-off Between Utility and Truthfulness in LLM Agents",
+"url": "https://aclanthology.org/2025.naacl-long.595/",
+"pdf": "https://aclanthology.org/2025.naacl-long.595.pdf",
+"sub": "long",
+"id": "NAACL2025-00595"
+},
+{
+"title": "Beyond the Safety Bundle: Auditing the Helpful and Harmless Dataset",
+"url": "https://aclanthology.org/2025.naacl-long.596/",
+"pdf": "https://aclanthology.org/2025.naacl-long.596.pdf",
+"sub": "long",
+"id": "NAACL2025-00596"
+},
+{
+"title": "FollowIR: Evaluating and Teaching Information Retrieval Models to Follow Instructions",
+"url": "https://aclanthology.org/2025.naacl-long.597/",
+"pdf": "https://aclanthology.org/2025.naacl-long.597.pdf",
+"sub": "long",
+"id": "NAACL2025-00597"
+},
+{
+"title": "Few-shot Personalization of LLMs with Mis-aligned Responses",
+"url": "https://aclanthology.org/2025.naacl-long.598/",
+"pdf": "https://aclanthology.org/2025.naacl-long.598.pdf",
+"sub": "long",
+"id": "NAACL2025-00598"
+},
+{
+"title": "Prompting with Phonemes: Enhancing LLMs’ Multilinguality for Non-Latin Script Languages",
+"url": "https://aclanthology.org/2025.naacl-long.599/",
+"pdf": "https://aclanthology.org/2025.naacl-long.599.pdf",
+"sub": "long",
+"id": "NAACL2025-00599"
+},
+{
+"title": "SHADES: Towards a Multilingual Assessment of Stereotypes in Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.600/",
+"pdf": "https://aclanthology.org/2025.naacl-long.600.pdf",
+"sub": "long",
+"id": "NAACL2025-00600"
+},
+{
+"title": "Speculative Diffusion Decoding: Accelerating Language Generation through Diffusion",
+"url": "https://aclanthology.org/2025.naacl-long.601/",
+"pdf": "https://aclanthology.org/2025.naacl-long.601.pdf",
+"sub": "long",
+"id": "NAACL2025-00601"
+},
+{
+"title": "Bayelemabaga: Creating Resources for Bambara NLP",
+"url": "https://aclanthology.org/2025.naacl-long.602/",
+"pdf": "https://aclanthology.org/2025.naacl-long.602.pdf",
+"sub": "long",
+"id": "NAACL2025-00602"
+},
+{
+"title": "Single Ground Truth Is Not Enough: Adding Flexibility to Aspect-Based Sentiment Analysis Evaluation",
+"url": "https://aclanthology.org/2025.naacl-long.603/",
+"pdf": "https://aclanthology.org/2025.naacl-long.603.pdf",
+"sub": "long",
+"id": "NAACL2025-00603"
+},
+{
+"title": "DREAM: Disentangling Risks to Enhance Safety Alignment in Multimodal Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.604/",
+"pdf": "https://aclanthology.org/2025.naacl-long.604.pdf",
+"sub": "long",
+"id": "NAACL2025-00604"
+},
+{
+"title": "In-Context Learning with Long-Context Models: An In-Depth Exploration",
+"url": "https://aclanthology.org/2025.naacl-long.605/",
+"pdf": "https://aclanthology.org/2025.naacl-long.605.pdf",
+"sub": "long",
+"id": "NAACL2025-00605"
+},
+{
+"title": "Preference Consistency Matters: Enhancing Preference Learning in Language Models with Automated Self-Curation of Training Corpora",
+"url": "https://aclanthology.org/2025.naacl-long.606/",
+"pdf": "https://aclanthology.org/2025.naacl-long.606.pdf",
+"sub": "long",
+"id": "NAACL2025-00606"
+},
+{
+"title": "TurtleBench: A Visual Programming Benchmark in Turtle Geometry",
+"url": "https://aclanthology.org/2025.naacl-long.607/",
+"pdf": "https://aclanthology.org/2025.naacl-long.607.pdf",
+"sub": "long",
+"id": "NAACL2025-00607"
+},
+{
+"title": "Automatically Discovering How Misogyny is Framed on Social Media",
+"url": "https://aclanthology.org/2025.naacl-long.608/",
+"pdf": "https://aclanthology.org/2025.naacl-long.608.pdf",
+"sub": "long",
+"id": "NAACL2025-00608"
+},
+{
+"title": "Faithful, Unfaithful or Ambiguous? Multi-Agent Debate with Initial Stance for Summary Evaluation",
+"url": "https://aclanthology.org/2025.naacl-long.609/",
+"pdf": "https://aclanthology.org/2025.naacl-long.609.pdf",
+"sub": "long",
+"id": "NAACL2025-00609"
+},
+{
+"title": "ReIFE: Re-evaluating Instruction-Following Evaluation",
+"url": "https://aclanthology.org/2025.naacl-long.610/",
+"pdf": "https://aclanthology.org/2025.naacl-long.610.pdf",
+"sub": "long",
+"id": "NAACL2025-00610"
+},
+{
+"title": "Language Models Predict Empathy Gaps Between Social In-groups and Out-groups",
+"url": "https://aclanthology.org/2025.naacl-long.611/",
+"pdf": "https://aclanthology.org/2025.naacl-long.611.pdf",
+"sub": "long",
+"id": "NAACL2025-00611"
+},
+{
+"title": "HARP: Hesitation-Aware Reframing in Transformer Inference Pass",
+"url": "https://aclanthology.org/2025.naacl-long.612/",
+"pdf": "https://aclanthology.org/2025.naacl-long.612.pdf",
+"sub": "long",
+"id": "NAACL2025-00612"
+},
+{
+"title": "JAWAHER: A Multidialectal Dataset of Arabic Proverbs for LLM Benchmarking",
+"url": "https://aclanthology.org/2025.naacl-long.613/",
+"pdf": "https://aclanthology.org/2025.naacl-long.613.pdf",
+"sub": "long",
+"id": "NAACL2025-00613"
+},
+{
+"title": "EmojiPrompt: Generative Prompt Obfuscation for Privacy-Preserving Communication with Cloud-based LLMs",
+"url": "https://aclanthology.org/2025.naacl-long.614/",
+"pdf": "https://aclanthology.org/2025.naacl-long.614.pdf",
+"sub": "long",
+"id": "NAACL2025-00614"
+},
+{
+"title": "MICE for CATs: Model-Internal Confidence Estimation for Calibrating Agents with Tools",
+"url": "https://aclanthology.org/2025.naacl-long.615/",
+"pdf": "https://aclanthology.org/2025.naacl-long.615.pdf",
+"sub": "long",
+"id": "NAACL2025-00615"
+},
+{
+"title": "PAT: Parameter-Free Audio-Text Aligner to Boost Zero-Shot Audio Classification",
+"url": "https://aclanthology.org/2025.naacl-long.616/",
+"pdf": "https://aclanthology.org/2025.naacl-long.616.pdf",
+"sub": "long",
+"id": "NAACL2025-00616"
+},
+{
+"title": "Language Model Council: Democratically Benchmarking Foundation Models on Highly Subjective Tasks",
+"url": "https://aclanthology.org/2025.naacl-long.617/",
+"pdf": "https://aclanthology.org/2025.naacl-long.617.pdf",
+"sub": "long",
+"id": "NAACL2025-00617"
+},
+{
+"title": "SCIURus: Shared Circuits for Interpretable Uncertainty Representations in Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.618/",
+"pdf": "https://aclanthology.org/2025.naacl-long.618.pdf",
+"sub": "long",
+"id": "NAACL2025-00618"
+},
+{
+"title": "ProSE: Diffusion Priors for Speech Enhancement",
+"url": "https://aclanthology.org/2025.naacl-long.619/",
+"pdf": "https://aclanthology.org/2025.naacl-long.619.pdf",
+"sub": "long",
+"id": "NAACL2025-00619"
+},
+{
+"title": "Mastering the Craft of Data Synthesis for CodeLLMs",
+"url": "https://aclanthology.org/2025.naacl-long.620/",
+"pdf": "https://aclanthology.org/2025.naacl-long.620.pdf",
+"sub": "long",
+"id": "NAACL2025-00620"
+},
+{
+"title": "ParaICL: Towards Parallel In-Context Learning",
+"url": "https://aclanthology.org/2025.naacl-long.621/",
+"pdf": "https://aclanthology.org/2025.naacl-long.621.pdf",
+"sub": "long",
+"id": "NAACL2025-00621"
+},
+{
+"title": "CausalEval: Towards Better Causal Reasoning in Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.622/",
+"pdf": "https://aclanthology.org/2025.naacl-long.622.pdf",
+"sub": "long",
+"id": "NAACL2025-00622"
+},
+{
+"title": "Layer-Level Self-Exposure and Patch: Affirmative Token Mitigation for Jailbreak Attack Defense",
+"url": "https://aclanthology.org/2025.naacl-long.623/",
+"pdf": "https://aclanthology.org/2025.naacl-long.623.pdf",
+"sub": "long",
+"id": "NAACL2025-00623"
+},
+{
+"title": "DeCAP: Context-Adaptive Prompt Generation for Debiasing Zero-shot Question Answering in Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.624/",
+"pdf": "https://aclanthology.org/2025.naacl-long.624.pdf",
+"sub": "long",
+"id": "NAACL2025-00624"
+},
+{
+"title": "Reward-Guided Tree Search for Inference Time Alignment of Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.625/",
+"pdf": "https://aclanthology.org/2025.naacl-long.625.pdf",
+"sub": "long",
+"id": "NAACL2025-00625"
+},
+{
+"title": "Typographic Attacks in a Multi-Image Setting",
+"url": "https://aclanthology.org/2025.naacl-long.626/",
+"pdf": "https://aclanthology.org/2025.naacl-long.626.pdf",
+"sub": "long",
+"id": "NAACL2025-00626"
+},
+{
+"title": "Tonguescape: Exploring Language Models Understanding of Vowel Articulation",
+"url": "https://aclanthology.org/2025.naacl-long.627/",
+"pdf": "https://aclanthology.org/2025.naacl-long.627.pdf",
+"sub": "long",
+"id": "NAACL2025-00627"
+},
+{
+"title": "CoRAC: Integrating Selective API Document Retrieval with Question Semantic Intent for Code Question Answering",
+"url": "https://aclanthology.org/2025.naacl-long.628/",
+"pdf": "https://aclanthology.org/2025.naacl-long.628.pdf",
+"sub": "long",
+"id": "NAACL2025-00628"
+},
+{
+"title": "Pipeline Analysis for Developing Instruct LLMs in Low-Resource Languages: A Case Study on Basque",
+"url": "https://aclanthology.org/2025.naacl-long.629/",
+"pdf": "https://aclanthology.org/2025.naacl-long.629.pdf",
+"sub": "long",
+"id": "NAACL2025-00629"
+},
+{
+"title": "How to Make LLMs Forget: On Reversing In-Context Knowledge Edits",
+"url": "https://aclanthology.org/2025.naacl-long.630/",
+"pdf": "https://aclanthology.org/2025.naacl-long.630.pdf",
+"sub": "long",
+"id": "NAACL2025-00630"
+},
+{
+"title": "PerCul: A Story-Driven Cultural Evaluation of LLMs in Persian",
+"url": "https://aclanthology.org/2025.naacl-long.631/",
+"pdf": "https://aclanthology.org/2025.naacl-long.631.pdf",
+"sub": "long",
+"id": "NAACL2025-00631"
+},
+{
+"title": "Towards Sustainable NLP: Insights from Benchmarking Inference Energy in Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-long.632/",
+"pdf": "https://aclanthology.org/2025.naacl-long.632.pdf",
+"sub": "long",
+"id": "NAACL2025-00632"
+},
+{
+"title": "CSR-Bench: Benchmarking LLM Agents in Deployment of Computer Science Research Repositories",
+"url": "https://aclanthology.org/2025.naacl-long.633/",
+"pdf": "https://aclanthology.org/2025.naacl-long.633.pdf",
+"sub": "long",
+"id": "NAACL2025-00633"
+},
+{
+"title": "SALAD: Improving Robustness and Generalization through Contrastive Learning with Structure-Aware and LLM-Driven Augmented Data",
+"url": "https://aclanthology.org/2025.naacl-long.634/",
+"pdf": "https://aclanthology.org/2025.naacl-long.634.pdf",
+"sub": "long",
+"id": "NAACL2025-00634"
+},
+{
+"title": "Rationale-Guided Retrieval Augmented Generation for Medical Question Answering",
+"url": "https://aclanthology.org/2025.naacl-long.635/",
+"pdf": "https://aclanthology.org/2025.naacl-long.635.pdf",
+"sub": "long",
+"id": "NAACL2025-00635"
+},
+{
+"title": "Prototype Conditioned Generative Replay for Continual Learning in NLP",
+"url": "https://aclanthology.org/2025.naacl-long.636/",
+"pdf": "https://aclanthology.org/2025.naacl-long.636.pdf",
+"sub": "long",
+"id": "NAACL2025-00636"
+},
+{
+"title": "KODIS: A Multicultural Dispute Resolution Dialogue Corpus",
+"url": "https://aclanthology.org/2025.naacl-long.637/",
+"pdf": "https://aclanthology.org/2025.naacl-long.637.pdf",
+"sub": "long",
+"id": "NAACL2025-00637"
+},
+{
+"title": "Complete Chess Games Enable LLM Become A Chess Master",
+"url": "https://aclanthology.org/2025.naacl-short.1/",
+"pdf": "https://aclanthology.org/2025.naacl-short.1.pdf",
+"sub": "short",
+"id": "NAACL2025-00638"
+},
+{
+"title": "Predicting the Target Word of Game-playing Conversations using a Low-Rank Dialect Adapter for Decoder Models",
+"url": "https://aclanthology.org/2025.naacl-short.2/",
+"pdf": "https://aclanthology.org/2025.naacl-short.2.pdf",
+"sub": "short",
+"id": "NAACL2025-00639"
+},
+{
+"title": "ChaI-TeA: A Benchmark for Evaluating Autocompletion of Interactions with LLM-based Chatbots",
+"url": "https://aclanthology.org/2025.naacl-short.3/",
+"pdf": "https://aclanthology.org/2025.naacl-short.3.pdf",
+"sub": "short",
+"id": "NAACL2025-00640"
+},
+{
+"title": "Cross-Lingual Transfer Learning for Speech Translation",
+"url": "https://aclanthology.org/2025.naacl-short.4/",
+"pdf": "https://aclanthology.org/2025.naacl-short.4.pdf",
+"sub": "short",
+"id": "NAACL2025-00641"
+},
+{
+"title": "Reverse Question Answering: Can an LLM Write a Question so Hard (or Bad) that it Can’t Answer?",
+"url": "https://aclanthology.org/2025.naacl-short.5/",
+"pdf": "https://aclanthology.org/2025.naacl-short.5.pdf",
+"sub": "short",
+"id": "NAACL2025-00642"
+},
+{
+"title": "Personalized Help for Optimizing Low-Skilled Users’ Strategy",
+"url": "https://aclanthology.org/2025.naacl-short.6/",
+"pdf": "https://aclanthology.org/2025.naacl-short.6.pdf",
+"sub": "short",
+"id": "NAACL2025-00643"
+},
+{
+"title": "Local Prompt Optimization",
+"url": "https://aclanthology.org/2025.naacl-short.7/",
+"pdf": "https://aclanthology.org/2025.naacl-short.7.pdf",
+"sub": "short",
+"id": "NAACL2025-00644"
+},
+{
+"title": "Cross-lingual Transfer of Reward Models in Multilingual Alignment",
+"url": "https://aclanthology.org/2025.naacl-short.8/",
+"pdf": "https://aclanthology.org/2025.naacl-short.8.pdf",
+"sub": "short",
+"id": "NAACL2025-00645"
+},
+{
+"title": "Inference-Time Selective Debiasing to Enhance Fairness in Text Classification Models",
+"url": "https://aclanthology.org/2025.naacl-short.9/",
+"pdf": "https://aclanthology.org/2025.naacl-short.9.pdf",
+"sub": "short",
+"id": "NAACL2025-00646"
+},
+{
+"title": "Automatic Evaluation of Healthcare LLMs Beyond Question-Answering",
+"url": "https://aclanthology.org/2025.naacl-short.10/",
+"pdf": "https://aclanthology.org/2025.naacl-short.10.pdf",
+"sub": "short",
+"id": "NAACL2025-00647"
+},
+{
+"title": "STRUX: An LLM for Decision-Making with Structured Explanations",
+"url": "https://aclanthology.org/2025.naacl-short.11/",
+"pdf": "https://aclanthology.org/2025.naacl-short.11.pdf",
+"sub": "short",
+"id": "NAACL2025-00648"
+},
+{
+"title": "Improving Vietnamese-English Cross-Lingual Retrieval for Legal and General Domains",
+"url": "https://aclanthology.org/2025.naacl-short.12/",
+"pdf": "https://aclanthology.org/2025.naacl-short.12.pdf",
+"sub": "short",
+"id": "NAACL2025-00649"
+},
+{
+"title": "Computational Discovery of Chiasmus in Ancient Religious Text",
+"url": "https://aclanthology.org/2025.naacl-short.13/",
+"pdf": "https://aclanthology.org/2025.naacl-short.13.pdf",
+"sub": "short",
+"id": "NAACL2025-00650"
+},
+{
+"title": "Characterizing the Effects of Translation on Intertextuality using Multilingual Embedding Spaces",
+"url": "https://aclanthology.org/2025.naacl-short.14/",
+"pdf": "https://aclanthology.org/2025.naacl-short.14.pdf",
+"sub": "short",
+"id": "NAACL2025-00651"
+},
+{
+"title": "LLM2: Let Large Language Models Harness System 2 Reasoning",
+"url": "https://aclanthology.org/2025.naacl-short.15/",
+"pdf": "https://aclanthology.org/2025.naacl-short.15.pdf",
+"sub": "short",
+"id": "NAACL2025-00652"
+},
+{
+"title": "Context-Efficient Retrieval with Factual Decomposition",
+"url": "https://aclanthology.org/2025.naacl-short.16/",
+"pdf": "https://aclanthology.org/2025.naacl-short.16.pdf",
+"sub": "short",
+"id": "NAACL2025-00653"
+},
+{
+"title": "Sports and Women’s Sports: Gender Bias in Text Generation with Olympic Data",
+"url": "https://aclanthology.org/2025.naacl-short.17/",
+"pdf": "https://aclanthology.org/2025.naacl-short.17.pdf",
+"sub": "short",
+"id": "NAACL2025-00654"
+},
+{
+"title": "Alligators All Around: Mitigating Lexical Confusion in Low-resource Machine Translation",
+"url": "https://aclanthology.org/2025.naacl-short.18/",
+"pdf": "https://aclanthology.org/2025.naacl-short.18.pdf",
+"sub": "short",
+"id": "NAACL2025-00655"
+},
+{
+"title": "PROM: Pivoted and Regulated Optimization for Multilingual Instruction Learning",
+"url": "https://aclanthology.org/2025.naacl-short.19/",
+"pdf": "https://aclanthology.org/2025.naacl-short.19.pdf",
+"sub": "short",
+"id": "NAACL2025-00656"
+},
+{
+"title": "Concept-Reversed Winograd Schema Challenge: Evaluating and Improving Robust Reasoning in Large Language Models via Abstraction",
+"url": "https://aclanthology.org/2025.naacl-short.20/",
+"pdf": "https://aclanthology.org/2025.naacl-short.20.pdf",
+"sub": "short",
+"id": "NAACL2025-00657"
+},
+{
+"title": "Defense against Prompt Injection Attacks via Mixture of Encodings",
+"url": "https://aclanthology.org/2025.naacl-short.21/",
+"pdf": "https://aclanthology.org/2025.naacl-short.21.pdf",
+"sub": "short",
+"id": "NAACL2025-00658"
+},
+{
+"title": "Watching the AI Watchdogs: A Fairness and Robustness Analysis of AI Safety Moderation Classifiers",
+"url": "https://aclanthology.org/2025.naacl-short.22/",
+"pdf": "https://aclanthology.org/2025.naacl-short.22.pdf",
+"sub": "short",
+"id": "NAACL2025-00659"
+},
+{
+"title": "CoRAG: Collaborative Retrieval-Augmented Generation",
+"url": "https://aclanthology.org/2025.naacl-short.23/",
+"pdf": "https://aclanthology.org/2025.naacl-short.23.pdf",
+"sub": "short",
+"id": "NAACL2025-00660"
+},
+{
+"title": "Is It Navajo? Accurate Language Detection for Endangered Athabaskan Languages",
+"url": "https://aclanthology.org/2025.naacl-short.24/",
+"pdf": "https://aclanthology.org/2025.naacl-short.24.pdf",
+"sub": "short",
+"id": "NAACL2025-00661"
+},
+{
+"title": "Don’t Touch My Diacritics",
+"url": "https://aclanthology.org/2025.naacl-short.25/",
+"pdf": "https://aclanthology.org/2025.naacl-short.25.pdf",
+"sub": "short",
+"id": "NAACL2025-00662"
+},
+{
+"title": "Pretrained Image-Text Models are Secretly Video Captioners",
+"url": "https://aclanthology.org/2025.naacl-short.26/",
+"pdf": "https://aclanthology.org/2025.naacl-short.26.pdf",
+"sub": "short",
+"id": "NAACL2025-00663"
+},
+{
+"title": "Reverse Modeling in Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-short.27/",
+"pdf": "https://aclanthology.org/2025.naacl-short.27.pdf",
+"sub": "short",
+"id": "NAACL2025-00664"
+},
+{
+"title": "Preserving Multilingual Quality While Tuning Query Encoder on English Only",
+"url": "https://aclanthology.org/2025.naacl-short.28/",
+"pdf": "https://aclanthology.org/2025.naacl-short.28.pdf",
+"sub": "short",
+"id": "NAACL2025-00665"
+},
+{
+"title": "Using Contextually Aligned Online Reviews to Measure LLMs’ Performance Disparities Across Language Varieties",
+"url": "https://aclanthology.org/2025.naacl-short.29/",
+"pdf": "https://aclanthology.org/2025.naacl-short.29.pdf",
+"sub": "short",
+"id": "NAACL2025-00666"
+},
+{
+"title": "Towards Federated Low-Rank Adaptation of Language Models with Rank Heterogeneity",
+"url": "https://aclanthology.org/2025.naacl-short.30/",
+"pdf": "https://aclanthology.org/2025.naacl-short.30.pdf",
+"sub": "short",
+"id": "NAACL2025-00667"
+},
+{
+"title": "Related Knowledge Perturbation Matters: Rethinking Multiple Pieces of Knowledge Editing in Same-Subject",
+"url": "https://aclanthology.org/2025.naacl-short.31/",
+"pdf": "https://aclanthology.org/2025.naacl-short.31.pdf",
+"sub": "short",
+"id": "NAACL2025-00668"
+},
+{
+"title": "STEP: Staged Parameter-Efficient Pre-training for Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-short.32/",
+"pdf": "https://aclanthology.org/2025.naacl-short.32.pdf",
+"sub": "short",
+"id": "NAACL2025-00669"
+},
+{
+"title": "Language Models Encode Numbers Using Digit Representations in Base 10",
+"url": "https://aclanthology.org/2025.naacl-short.33/",
+"pdf": "https://aclanthology.org/2025.naacl-short.33.pdf",
+"sub": "short",
+"id": "NAACL2025-00670"
+},
+{
+"title": "A Systematic Study of Cross-Layer KV Sharing for Efficient LLM Inference",
+"url": "https://aclanthology.org/2025.naacl-short.34/",
+"pdf": "https://aclanthology.org/2025.naacl-short.34.pdf",
+"sub": "short",
+"id": "NAACL2025-00671"
+},
+{
+"title": "AMPS: ASR with Multimodal Paraphrase Supervision",
+"url": "https://aclanthology.org/2025.naacl-short.35/",
+"pdf": "https://aclanthology.org/2025.naacl-short.35.pdf",
+"sub": "short",
+"id": "NAACL2025-00672"
+},
+{
+"title": "Taxi1500: A Dataset for Multilingual Text Classification in 1500 Languages",
+"url": "https://aclanthology.org/2025.naacl-short.36/",
+"pdf": "https://aclanthology.org/2025.naacl-short.36.pdf",
+"sub": "short",
+"id": "NAACL2025-00673"
+},
+{
+"title": "GameTox: A Comprehensive Dataset and Analysis for Enhanced Toxicity Detection in Online Gaming Communities",
+"url": "https://aclanthology.org/2025.naacl-short.37/",
+"pdf": "https://aclanthology.org/2025.naacl-short.37.pdf",
+"sub": "short",
+"id": "NAACL2025-00674"
+},
+{
+"title": "FaithBench: A Diverse Hallucination Benchmark for Summarization by Modern LLMs",
+"url": "https://aclanthology.org/2025.naacl-short.38/",
+"pdf": "https://aclanthology.org/2025.naacl-short.38.pdf",
+"sub": "short",
+"id": "NAACL2025-00675"
+},
+{
+"title": "Debate-Feedback: A Multi-Agent Framework for Efficient Legal Judgment Prediction",
+"url": "https://aclanthology.org/2025.naacl-short.39/",
+"pdf": "https://aclanthology.org/2025.naacl-short.39.pdf",
+"sub": "short",
+"id": "NAACL2025-00676"
+},
+{
+"title": "Great Memory, Shallow Reasoning: Limits of kNN-LMs",
+"url": "https://aclanthology.org/2025.naacl-short.40/",
+"pdf": "https://aclanthology.org/2025.naacl-short.40.pdf",
+"sub": "short",
+"id": "NAACL2025-00677"
+},
+{
+"title": "Repetition Neurons: How Do Language Models Produce Repetitions?",
+"url": "https://aclanthology.org/2025.naacl-short.41/",
+"pdf": "https://aclanthology.org/2025.naacl-short.41.pdf",
+"sub": "short",
+"id": "NAACL2025-00678"
+},
+{
+"title": "STAR: Spectral Truncation and Rescale for Model Merging",
+"url": "https://aclanthology.org/2025.naacl-short.42/",
+"pdf": "https://aclanthology.org/2025.naacl-short.42.pdf",
+"sub": "short",
+"id": "NAACL2025-00679"
+},
+{
+"title": "Task-driven Layerwise Additive Activation Intervention",
+"url": "https://aclanthology.org/2025.naacl-short.43/",
+"pdf": "https://aclanthology.org/2025.naacl-short.43.pdf",
+"sub": "short",
+"id": "NAACL2025-00680"
+},
+{
+"title": "Scaling Multi-Document Event Summarization: Evaluating Compression vs. Full-Text Approaches",
+"url": "https://aclanthology.org/2025.naacl-short.44/",
+"pdf": "https://aclanthology.org/2025.naacl-short.44.pdf",
+"sub": "short",
+"id": "NAACL2025-00681"
+},
+{
+"title": "Black-Box Visual Prompt Engineering for Mitigating Object Hallucination in Large Vision Language Models",
+"url": "https://aclanthology.org/2025.naacl-short.45/",
+"pdf": "https://aclanthology.org/2025.naacl-short.45.pdf",
+"sub": "short",
+"id": "NAACL2025-00682"
+},
+{
+"title": "A Layered Debating Multi-Agent System for Similar Disease Diagnosis",
+"url": "https://aclanthology.org/2025.naacl-short.46/",
+"pdf": "https://aclanthology.org/2025.naacl-short.46.pdf",
+"sub": "short",
+"id": "NAACL2025-00683"
+},
+{
+"title": "The Geometry of Numerical Reasoning: Language Models Compare Numeric Properties in Linear Subspaces",
+"url": "https://aclanthology.org/2025.naacl-short.47/",
+"pdf": "https://aclanthology.org/2025.naacl-short.47.pdf",
+"sub": "short",
+"id": "NAACL2025-00684"
+},
+{
+"title": "AlignFreeze: Navigating the Impact of Realignment on the Layers of Multilingual Models Across Diverse Languages",
+"url": "https://aclanthology.org/2025.naacl-short.48/",
+"pdf": "https://aclanthology.org/2025.naacl-short.48.pdf",
+"sub": "short",
+"id": "NAACL2025-00685"
+},
+{
+"title": "FLIQA-AD: a Fusion Model with Large Language Model for Better Diagnose and MMSE Prediction of Alzheimer’s Disease",
+"url": "https://aclanthology.org/2025.naacl-short.49/",
+"pdf": "https://aclanthology.org/2025.naacl-short.49.pdf",
+"sub": "short",
+"id": "NAACL2025-00686"
+},
+{
+"title": "Transform Retrieval for Textual Entailment in RAG",
+"url": "https://aclanthology.org/2025.naacl-short.50/",
+"pdf": "https://aclanthology.org/2025.naacl-short.50.pdf",
+"sub": "short",
+"id": "NAACL2025-00687"
+},
+{
+"title": "How do Multimodal Foundation Models Encode Text and Speech? An Analysis of Cross-Lingual and Cross-Modal Representations",
+"url": "https://aclanthology.org/2025.naacl-short.51/",
+"pdf": "https://aclanthology.org/2025.naacl-short.51.pdf",
+"sub": "short",
+"id": "NAACL2025-00688"
+},
+{
+"title": "Explore the Reasoning Capability of LLMs in the Chess Testbed",
+"url": "https://aclanthology.org/2025.naacl-short.52/",
+"pdf": "https://aclanthology.org/2025.naacl-short.52.pdf",
+"sub": "short",
+"id": "NAACL2025-00689"
+},
+{
+"title": "Auto-Cypher: Improving LLMs on Cypher generation via LLM-supervised generation-verification framework",
+"url": "https://aclanthology.org/2025.naacl-short.53/",
+"pdf": "https://aclanthology.org/2025.naacl-short.53.pdf",
+"sub": "short",
+"id": "NAACL2025-00690"
+},
+{
+"title": "Leveraging Moment Injection for Enhanced Semi-supervised Natural Language Inference with Large Language Models",
+"url": "https://aclanthology.org/2025.naacl-short.54/",
+"pdf": "https://aclanthology.org/2025.naacl-short.54.pdf",
+"sub": "short",
+"id": "NAACL2025-00691"
+},
+{
+"title": "A Fair Comparison without Translationese: English vs. Target-language Instructions for Multilingual LLMs",
+"url": "https://aclanthology.org/2025.naacl-short.55/",
+"pdf": "https://aclanthology.org/2025.naacl-short.55.pdf",
+"sub": "short",
+"id": "NAACL2025-00692"
+},
+{
+"title": "Evaluating Multimodal Generative AI with Korean Educational Standards",
+"url": "https://aclanthology.org/2025.naacl-short.56/",
+"pdf": "https://aclanthology.org/2025.naacl-short.56.pdf",
+"sub": "short",
+"id": "NAACL2025-00693"
+},
+{
+"title": "ScratchEval: Are GPT-4o Smarter than My Child? Evaluating Large Multimodal Models with Visual Programming Challenges",
+"url": "https://aclanthology.org/2025.naacl-short.57/",
+"pdf": "https://aclanthology.org/2025.naacl-short.57.pdf",
+"sub": "short",
+"id": "NAACL2025-00694"
+},
+{
+"title": "Interpret and Control Dense Retrieval with Sparse Latent Features",
+"url": "https://aclanthology.org/2025.naacl-short.58/",
+"pdf": "https://aclanthology.org/2025.naacl-short.58.pdf",
+"sub": "short",
+"id": "NAACL2025-00695"
+},
+{
+"title": "DART: An AIGT Detector using AMR of Rephrased Text",
+"url": "https://aclanthology.org/2025.naacl-short.59/",
+"pdf": "https://aclanthology.org/2025.naacl-short.59.pdf",
+"sub": "short",
+"id": "NAACL2025-00696"
+},
+{
+"title": "Scaling Graph-Based Dependency Parsing with Arc Vectorization and Attention-Based Refinement",
+"url": "https://aclanthology.org/2025.naacl-short.60/",
+"pdf": "https://aclanthology.org/2025.naacl-short.60.pdf",
+"sub": "short",
+"id": "NAACL2025-00697"
+},
+{
+"title": "Language Models “Grok” to Copy",
+"url": "https://aclanthology.org/2025.naacl-short.61/",
+"pdf": "https://aclanthology.org/2025.naacl-short.61.pdf",
+"sub": "short",
+"id": "NAACL2025-00698"
+},
+{
+"title": "Evaluating LLMs for Quotation Attribution in Literary Texts: A Case Study of LLaMa3",
+"url": "https://aclanthology.org/2025.naacl-short.62/",
+"pdf": "https://aclanthology.org/2025.naacl-short.62.pdf",
+"sub": "short",
+"id": "NAACL2025-00699"
+},
+{
+"title": "Beyond Literal Token Overlap: Token Alignability for Multilinguality",
+"url": "https://aclanthology.org/2025.naacl-short.63/",
+"pdf": "https://aclanthology.org/2025.naacl-short.63.pdf",
+"sub": "short",
+"id": "NAACL2025-00700"
+},
+{
+"title": "IdentifyMe: A Challenging Long-Context Mention Resolution Benchmark for LLMs",
+"url": "https://aclanthology.org/2025.naacl-short.64/",
+"pdf": "https://aclanthology.org/2025.naacl-short.64.pdf",
+"sub": "short",
+"id": "NAACL2025-00701"
+},
+{
+"title": "kNN Retrieval for Simple and Effective Zero-Shot Multi-speaker Text-to-Speech",
+"url": "https://aclanthology.org/2025.naacl-short.65/",
+"pdf": "https://aclanthology.org/2025.naacl-short.65.pdf",
+"sub": "short",
+"id": "NAACL2025-00702"
+},
+{
+"title": "CORD: Balancing COnsistency and Rank Distillation for Robust Retrieval-Augmented Generation",
+"url": "https://aclanthology.org/2025.naacl-short.66/",
+"pdf": "https://aclanthology.org/2025.naacl-short.66.pdf",
+"sub": "short",
+"id": "NAACL2025-00703"
+},
+{
+"title": "GraphLSS: Integrating Lexical, Structural, and Semantic Features for Long Document Extractive Summarization",
+"url": "https://aclanthology.org/2025.naacl-short.67/",
+"pdf": "https://aclanthology.org/2025.naacl-short.67.pdf",
+"sub": "short",
+"id": "NAACL2025-00704"
+},
+{
+"title": "Step-by-Step Fact Verification System for Medical Claims with Explainable Reasoning",
+"url": "https://aclanthology.org/2025.naacl-short.68/",
+"pdf": "https://aclanthology.org/2025.naacl-short.68.pdf",
+"sub": "short",
+"id": "NAACL2025-00705"
+},
+{
+"title": "Developing multilingual speech synthesis system for Ojibwe, Mi’kmaq, and Maliseet",
+"url": "https://aclanthology.org/2025.naacl-short.69/",
+"pdf": "https://aclanthology.org/2025.naacl-short.69.pdf",
+"sub": "short",
+"id": "NAACL2025-00706"
+},
+{
+"title": "Bottom-Up Synthesis of Knowledge-Grounded Task-Oriented Dialogues with Iteratively Self-Refined Prompts",
+"url": "https://aclanthology.org/2025.naacl-short.70/",
+"pdf": "https://aclanthology.org/2025.naacl-short.70.pdf",
+"sub": "short",
+"id": "NAACL2025-00707"
+},
+{
+"title": "Sociodemographic Prompting is Not Yet an Effective Approach for Simulating Subjective Judgments with LLMs",
+"url": "https://aclanthology.org/2025.naacl-short.71/",
+"pdf": "https://aclanthology.org/2025.naacl-short.71.pdf",
+"sub": "short",
+"id": "NAACL2025-00708"
+},
+{
+"title": "Identifying Power Relations in Conversations using Multi-Agent Social Reasoning",
+"url": "https://aclanthology.org/2025.naacl-short.72/",
+"pdf": "https://aclanthology.org/2025.naacl-short.72.pdf",
+"sub": "short",
+"id": "NAACL2025-00709"
+},
+{
+"title": "Examining Spanish Counseling with MIDAS: a Motivational Interviewing Dataset in Spanish",
+"url": "https://aclanthology.org/2025.naacl-short.73/",
+"pdf": "https://aclanthology.org/2025.naacl-short.73.pdf",
+"sub": "short",
+"id": "NAACL2025-00710"
+},
+{
+"title": "Self-Debiasing Large Language Models: Zero-Shot Recognition and Reduction of Stereotypes",
+"url": "https://aclanthology.org/2025.naacl-short.74/",
+"pdf": "https://aclanthology.org/2025.naacl-short.74.pdf",
+"sub": "short",
+"id": "NAACL2025-00711"
+},
+{
+"title": "EqualizeIR: Mitigating Linguistic Biases in Retrieval Models",
+"url": "https://aclanthology.org/2025.naacl-short.75/",
+"pdf": "https://aclanthology.org/2025.naacl-short.75.pdf",
+"sub": "short",
+"id": "NAACL2025-00712"
+},
+{
+"title": "Do Audio-Language Models Understand Linguistic Variations?",
+"url": "https://aclanthology.org/2025.naacl-short.76/",
+"pdf": "https://aclanthology.org/2025.naacl-short.76.pdf",
+"sub": "short",
+"id": "NAACL2025-00713"
+},
+{
+"title": "Giving the Old a Fresh Spin: Quality Estimation-Assisted Constrained Decoding for Automatic Post-Editing",
+"url": "https://aclanthology.org/2025.naacl-short.77/",
+"pdf": "https://aclanthology.org/2025.naacl-short.77.pdf",
+"sub": "short",
+"id": "NAACL2025-00714"
+},
+{
+"title": "RuleR: Improving LLM Controllability by Rule-based Data Recycling",
+"url": "https://aclanthology.org/2025.naacl-short.78/",
+"pdf": "https://aclanthology.org/2025.naacl-short.78.pdf",
+"sub": "short",
+"id": "NAACL2025-00715"
+},
+{
+"title": "MixRevDetect: Towards Detecting AI-Generated Content in Hybrid Peer Reviews.",
+"url": "https://aclanthology.org/2025.naacl-short.79/",
+"pdf": "https://aclanthology.org/2025.naacl-short.79.pdf",
+"sub": "short",
+"id": "NAACL2025-00716"
+},
+{
+"title": "DiscoGraMS: Enhancing Movie Screen-Play Summarization using Movie Character-Aware Discourse Graph",
+"url": "https://aclanthology.org/2025.naacl-short.80/",
+"pdf": "https://aclanthology.org/2025.naacl-short.80.pdf",
+"sub": "short",
+"id": "NAACL2025-00717"
+},
+{
+"title": "Capturing Human Cognitive Styles with Language: Towards an Experimental Evaluation Paradigm",
+"url": "https://aclanthology.org/2025.naacl-short.81/",
+"pdf": "https://aclanthology.org/2025.naacl-short.81.pdf",
+"sub": "short",
+"id": "NAACL2025-00718"
+}
+]

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>만든 방법 | AI 학회 2026</title><meta name="description" content="학회 선정 기준, 자료 출처, 계산 방법과 한계">
+<link rel="stylesheet" href="style.css"></head><body>
+<main class="wrap"><div class="prose"><h1>만든 방법과 한계</h1>
+<h2>학회 선정</h2><p><a href="https://gist.github.com/Pusnow/6eb933355b5cb8d31ef1abcb3c3e1206">국내 기관별 우수 학회 목록</a>의 평균 점수와 <a href="http://aideadlines.org/">aideadlines</a>의 분야 분류를 함께 보고 골랐습니다. 머신러닝 5곳, 컴퓨터비전 5곳, 자연어처리 5곳, 음성 2곳입니다. 컴퓨터비전에서는 그래픽스(SIGGRAPH)와 멀티미디어(MM) 학회를 빼고 비전 전문 학회인 WACV를 넣었습니다.</p>
+<h2>일정과 채택률</h2><p>aideadlines가 원본으로 쓰는 <a href="https://github.com/ccfddl/ccf-deadlines">ccf-deadlines</a>의 2022~2027년 기록입니다. 여러 번 투고를 받는 학회는 그해 마지막 정규 투고 마감을 대표 날짜로 삼았습니다.</p>
+<h2>논문</h2><p>본 학회(main) 논문만 다룹니다. ACL·NAACL·EACL은 long과 short를 합쳤고 Findings는 뺐습니다. AAAI는 기술 트랙만 넣었습니다. 2026년은 내려받을 수 있는 논문 전체를, 2022~2025년은 학회와 연도마다 약 300편(AAAI는 400~500편)을 무작위로 뽑아 분석했습니다.</p>
+<p>공식 PDF를 자동으로 받을 수 없는 경우에는 제목이 같은 arXiv 공개본을 썼습니다. NeurIPS 2026, AAAI와 ICASSP 전체, ICLR 2022~2023, MICCAI 2022~2023이 여기에 해당합니다. arXiv에 올라온 논문만 들어가므로 이 학회들의 값은 전체를 고르게 대표하지 않을 수 있습니다.</p></div>
+<div class="scroll" id="t"></div><p class="muted">각 칸은 분석한 논문 수 / 채택 목록의 논문 수입니다. *는 arXiv 공개본 기준입니다.</p>
+<div class="prose"><h2>세는 방법</h2><ul><li>본문은 첫 쪽부터 참고문헌 제목 앞까지입니다. 부록은 넣지 않습니다.</li><li>단어와 문장은 문단 글만 셉니다. 표와 그림 안의 글자, 캡션, 수식, 제목은 뺍니다.</li><li>섹션은 Introduction 제목과 같은 글꼴·크기의 최상위 제목만 셉니다.</li><li>도식과 표는 본문에 나온 캡션 번호로 셉니다.</li><li>참고문헌은 번호나 내어쓰기로 항목을 구분해 셉니다. 저자와 연도로 인용하는 학회에서는 오차가 더 큽니다.</li></ul>
+<h2>본문 쪽수</h2><p>첫 쪽부터 참고문헌이 시작되는 쪽까지 셌습니다. 최종본에는 감사의 글 등이 들어가므로 투고 규정의 쪽수보다 1쪽쯤 많게 나올 수 있습니다.</p>
+<h2>섹션 구성</h2><p>최상위 섹션을 제목의 낱말에 따라 서론, 관련 연구, 방법·본론, 실험·결과 등 11개 유형으로 나눴습니다. 모델 이름처럼 논문 고유의 제목은 '방법·본론'에 넣었습니다. 섹션별 평균 단어 수는 그 섹션이 있는 논문만으로 계산합니다. 윤리 성명, 감사의 글, AI 사용 고지처럼 규정상 붙는 항목은 섹션 수에서 뺐습니다.</p>
+<h2>투고 규칙</h2><p>2026년 12월 24일에 각 학회의 공식 페이지를 읽고 우리말로 요약했습니다. 2027년 안내가 없는 항목은 가장 최근 회차의 규칙을 쓰고 연도를 표시했습니다. 공식 페이지에서 찾지 못한 항목은 '명시 없음'으로 적었습니다. 규칙은 언제든 바뀔 수 있으니 투고 전에 출처를 확인하세요.</p>
+<h2>주제와 지도</h2><p>제목과 초록의 핵심어 규칙으로 24개 주제를 정하고, 규칙만으로 불확실한 논문은 확실한 논문을 학습한 분류기가 배정했습니다. 논문 한 편에 주제 하나만 붙이므로 여러 분야에 걸친 논문은 한쪽으로만 잡힙니다.<span id="acc"></span> 지도는 제목과 초록의 단어 구성(TF-IDF)을 UMAP으로 펼친 것입니다. 가까운 논문은 비슷한 말을 쓴다는 뜻이며, 축 자체에는 의미가 없습니다.</p>
+<p>사이트의 모양은 <a href="https://jalammar.github.io/neurips_2026/">What is NeurIPS 2026 asking?</a>을 참고했습니다.</p></div></main>
+<script type="module">
+import {$,el,site,chrome,YRS} from './app.js';
+chrome();const S=await site();
+$('#t').append(el('table',{},el('thead',{},el('tr',{},el('th',{},'학회'),YRS.map(y=>el('th',{},y+'년')))),el('tbody',{},S.order.map(v=>el('tr',{},el('td',{},v),YRS.map(y=>{const s=S.stats[v]?.[y];return el('td',{},s?`${s.used.toLocaleString()} / ${s.listed.toLocaleString()}${s.source==='arXiv'?'*':''}`:'–')}))))));
+if(S.topic_check)$('#acc').textContent=` ${S.topic_check}`;
+</script></body></html>

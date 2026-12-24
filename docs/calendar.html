@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>일정 | AI 학회 2026</title><meta name="description" content="17개 AI 학회의 투고 마감과 개최 시기, 2022~2027"><meta property="og:title" content="일정 | AI 학회 2026"><meta property="og:description" content="17개 AI 학회의 투고 마감과 개최 시기, 2022~2027">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0e15'/%3E%3Ccircle cx='11' cy='19' r='5' fill='%23f0a35a'/%3E%3Ccircle cx='21' cy='12' r='4' fill='%23338ced'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css"></head><body>
+<main class="wrap"><h1>투고와 개최 일정</h1><p class="lede">2022~2026년 기록을 한 해 위에 겹쳤습니다. 점이 모여 있으면 매년 비슷한 때에 원고를 받는다는 뜻입니다.</p>
+<div class="bar"><div class="pills" id="f"></div></div><div class="card"><div class="scroll" id="s"></div><div id="l" style="margin-top:12px"></div></div>
+<p class="note">ACL 계열 학회는 ARR(ACL Rolling Review)에 먼저 투고해 심사를 받은 뒤, 학회에 심사 결과를 제출(commitment)합니다. 여기의 투고 마감은 그 회차가 받는 마지막 ARR 투고일입니다.</p>
+<h2 style="margin-top:52px">학회별 주기</h2><div class="scroll" id="t"></div><h2 style="margin-top:52px">2027년 회차</h2><div class="scroll" id="n"></div></main>
+<script type="module">
+import {$,el,site,chrome,yearStrip,stripLegend,YRS,md,range} from './app.js';
+chrome();const S=await site();let f='';$('#l').append(stripLegend());
+function draw(){$('#f').replaceChildren(...[['','모든 분야'],...S.fields].map(([k,n])=>el('button',{class:'pill','aria-pressed':k===f?'true':'false',onclick:()=>{f=k;draw()}},n)));
+ const vs=S.order.filter(v=>!f||S.cycles[v].field===f),P=v=>S.cycles[v].editions.filter(e=>e.year<=2026);
+ $('#s').replaceChildren(yearStrip(vs.map(v=>({name:v,ed:P(v)}))));
+ const lead=v=>{const a=P(v).map(e=>(new Date(e.start)-new Date(e.submit))/864e5/30.4).sort((x,y)=>x-y);return a.length?a[a.length>>1].toFixed(1)+'개월':'–'};
+ $('#t').replaceChildren(el('table',{},el('thead',{},el('tr',{},el('th',{},'학회'),el('th',{class:'tl'},'개최 주기'),YRS.map(y=>el('th',{class:'tl'},y+' 투고 → 개최')),el('th',{},'투고~개최'))),el('tbody',{},vs.map(v=>el('tr',{},el('td',{},el('a',{href:'venues.html#'+v},v)),el('td',{class:'tl'},S.cycles[v].freq),YRS.map(y=>{const e=S.cycles[v].editions.find(e=>e.year===y);return el('td',{class:'tl'},e?`${e.submit.slice(2,4)}년 ${md(e.submit)} → ${md(e.start)}`:'–')}),el('td',{},lead(v)))))));
+ $('#n').replaceChildren(el('table',{},el('thead',{},el('tr',{},['학회','초록 마감','논문 마감','결과 발표','개최','장소'].map((t,i)=>el('th',{class:i?'tl':''},t)))),el('tbody',{},vs.map(v=>[v,S.cycles[v].editions.find(e=>e.year===2027)]).filter(x=>x[1]).sort((a,b)=>a[1].submit<b[1].submit?-1:1).map(([v,e])=>el('tr',{},el('td',{},el('a',{href:e.link,target:'_blank',rel:'noopener'},v)),el('td',{class:'tl'},e.abstract||'–'),el('td',{class:'tl'},e.submit),el('td',{class:'tl'},e.decision||'–'),el('td',{class:'tl'},range(e.start,e.end)),el('td',{class:'w'},e.place))))));}
+draw();
+</script></body></html>

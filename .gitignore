@@ -1,0 +1,12 @@
+# 논문 PDF와 중간 산출물은 레포에 올리지 않는다
+papers/
+cache/
+.venv/
+__pycache__/
+*.pdf
+*.parquet
+.DS_Store
+.claude/
+data/rules/
+대기_기록.md
+받지못한_논문.csv
